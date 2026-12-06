@@ -1,82 +1,113 @@
-# Choosing the Right AI Metric: Accuracy, Precision, Recall and More
+# Choosing the Right AI Metric: A Detective's Guide to Accuracy, Precision and Recall
 
-A model gets **92% accuracy**. Sounds impressive. But what if it misses most of the cases you actually care about?
+Your AI model is **92% accurate**. The team is happy. Someone is ordering cake.
 
-A score is useful only when it answers the right question. Let's make the questions easy to remember.
+Then you discover it missed most of the cases it was supposed to find. Maybe pause the cake.
 
-![A friendly robot sorts emails while a person sees a 92 percent score; some spam gets through and an innocent message is caught.](metrics-spam-illustration.png)
+A single score cannot tell the whole story. Let's meet the metrics as different questions a detective might ask.
 
-## First, four possible outcomes
+![A robot detective checks all cases, examines flagged cases, chases missed cases and discovers an innocent case caught in a net.](metrics-detective-comic.png)
 
-Imagine a system that flags something as “positive.” The positive class could mean a spam email, an infected person, or a defective part. The meaning depends on the task.
+*Top left: all decisions. Top right: flagged cases. Bottom left: missed cases. Bottom right: a false alarm.*
 
-| | Actually positive | Actually negative |
+## First: what are we trying to find?
+
+Call the thing we want to detect the **positive class**. It could be spam, an infection or a defective part. A “positive” is a label—it does not mean good news.
+
+Every decision falls into one of four groups:
+
+| | **Actually positive** | **Actually negative** |
 |---|---|---|
-| **Predicted positive** | ✅ True positive: correctly flagged | 🚨 False positive: false alarm |
-| **Predicted negative** | ❌ False negative: missed case | ✅ True negative: correctly cleared |
+| **AI says positive** | ✅ Found it (**true positive**) | 🚨 False alarm (**false positive**) |
+| **AI says negative** | 🕵️ Missed it (**false negative**) | ✅ Correctly cleared (**true negative**) |
 
-Different metrics look at different parts of this table. That's why no single number tells the whole story.
+Keep this map nearby. Each metric simply looks at a different group of cases.
 
-## Five metrics, five questions
+## 1. Accuracy: “How often was I right?”
 
-### Accuracy: How often was the model right?
+> **Correct decisions ÷ all decisions**
 
-**Correct predictions ÷ all predictions.**
+It counts both correctly found positives and correctly cleared negatives.
 
-Accuracy counts both correctly flagged and correctly cleared cases. It can be useful when classes are reasonably balanced and mistakes have similar consequences. It can hide problems when positive cases are rare.
+Think of an exam score: how many answers were correct overall? Useful—but if one class is rare, a model can score well while barely finding it.
 
-### Precision: When the model raised an alarm, how often was it right?
+## 2. Precision: “When I raised an alarm, was I right?”
 
-**True positives ÷ all predicted positives.**
+> **True positives ÷ all predicted positives**
 
-High precision means fewer false alarms among the cases flagged. Pay attention to precision when acting on a false alarm is costly.
+Look only at the cases the AI **flagged**. How many really were positive?
 
-### Recall: Of all the real positive cases, how many did it find?
+**Memory trick:** Precision checks the detective's *accusations*. False accusations lower precision.
 
-**True positives ÷ all actual positives.**
+## 3. Recall: “How many of the real cases did I find?”
 
-Recall is also called the **true positive rate** or **sensitivity**. Pay attention to it when missing a positive case could be costly.
+> **True positives ÷ all actual positives**
 
-### False positive rate: How often were actual negatives wrongly flagged?
+Look at **all the real positive cases**, including the ones the AI missed. How many did it find?
 
-**False positives ÷ all actual negatives.**
+**Memory trick:** Recall checks the detective's *search*. Escaped cases lower recall. Recall is also called sensitivity or true positive rate.
 
-FPR tells us how often the model raises an alarm on cases that were actually negative. Precision and FPR both involve false alarms, but their denominators differ: precision looks at *all flagged cases*; FPR looks at *all actual negatives*.
+### Precision vs recall: same detective, different question
 
-### F1 score: How well are precision and recall balanced?
+| Ask about… | Question | Metric |
+|---|---|---|
+| **Cases flagged by the AI** | “How many flags were right?” | **Precision** |
+| **Cases that really were positive** | “How many did we find?” | **Recall** |
 
-F1 is the **harmonic mean** of precision and recall: **2 × precision × recall ÷ (precision + recall)**. It gives a useful single summary when both matter, but it does not tell you the false positive rate or the costs of different errors.
+The numerator is the same—correctly found cases—but the group you divide by is different.
 
-## Example 1: A spam filter with 92% accuracy
+## 4. False positive rate: “How often did I trouble an innocent case?”
 
-Suppose 100 emails arrive: **10 spam and 90 genuine**. The filter catches 3 spam emails, misses 7 and incorrectly flags 1 genuine email as spam. So it correctly clears 89 genuine emails.
+> **False positives ÷ all actual negatives**
 
-| | Actually spam | Actually genuine |
+Look at cases that were **actually negative**. What fraction did the AI wrongly flag?
+
+Precision and false positive rate both care about false alarms, but compare different groups. Precision asks how reliable flags are; FPR asks how often negative cases get flagged.
+
+## 5. F1 score: “How are precision and recall doing together?”
+
+F1 combines precision and recall using their **harmonic mean**. It is useful when both finding positives and making reliable flags matter.
+
+A single F1 score does not show the false positive rate or the real-world cost of each error. Keep the individual metrics nearby.
+
+> **F1 = 2 × precision × recall ÷ (precision + recall)**
+
+## Example 1: The 92% accurate spam filter
+
+Now for the cake. We test a filter on **100 emails**: 10 are spam and 90 are genuine. It catches 3 spam emails, misses 7 and wrongly flags 1 genuine email.
+
+| | **Actually spam** | **Actually genuine** |
 |---|---:|---:|
-| **Flagged as spam** | 3 | 1 |
-| **Not flagged** | 7 | 89 |
+| **Flagged as spam** | 3 caught | 1 false alarm |
+| **Not flagged** | 7 missed | 89 correctly cleared |
 
 - **Accuracy:** (3 + 89) ÷ 100 = **92%**
-- **Precision:** 3 ÷ 4 = **75%**
-- **Recall:** 3 ÷ 10 = **30%**
-- **False positive rate:** 1 ÷ 90 ≈ **1.1%**
-- **F1:** 2 × 3 ÷ (2 × 3 + 1 + 7) ≈ **42.9%**
+- **Precision:** 3 ÷ 4 flagged = **75%**
+- **Recall:** 3 ÷ 10 actual spam = **30%**
+- **False positive rate:** 1 ÷ 90 genuine = **about 1.1%**
+- **F1 score:** **about 42.9%**
 
-The accuracy looks good, yet the filter misses **7 of the 10 spam emails**. A trophy for 92% accuracy would be a little premature.
+The filter is often right overall, but **7 out of 10 spam emails escape**. Whether that is acceptable depends on the job and the cost of mistakes.
 
 ## Example 2: COVID screening
 
-Suppose 10 people have an infection. A screening system flags 2, and both are truly infected; it misses the other 8.
+Suppose 10 people are infected. A screening system reports 2 positives, both correct; it misses the other 8.
 
-- **Precision:** 2 ÷ 2 = **100%**
-- **Recall:** 2 ÷ 10 = **20%**
+**Precision = 2 / 2 = 100%**: every positive result was right.
 
-Every positive result was correct, but most infected people were missed. If the purpose is to find as many infected people as possible, recall deserves close attention. Precision also matters because false positives can have consequences. This is a hypothetical example, not medical advice or a claim about a particular test.
+**Recall = 2 / 10 = 20%**: most infected people were missed.
 
-## How do you choose?
+If the goal is to catch as many infections as possible, recall deserves close attention. False positives can also have consequences, so precision matters too. This is a hypothetical illustration, not a claim about a particular test or medical advice.
 
-Ask what the model is for, what each mistake costs, and how common the positive cases are. Then examine **more than one metric**, using a representative evaluation dataset and a clearly stated decision threshold. Changing the threshold can change both missed cases and false alarms.
+## Which metric should I choose?
 
-**The best score is the one that helps you make the right decision—not merely the largest percentage on the slide.**
+Start with the mistake that matters:
+
+- **Missing a positive is costly?** Pay close attention to recall.
+- **Acting on a wrong alarm is costly?** Examine precision and false positive rate.
+- **Need a summary of precision and recall?** Consider F1, alongside the individual metrics.
+- **Classes balanced and errors similarly costly?** Accuracy can be useful too.
+
+Use a representative test set and state the decision threshold: changing the threshold can change missed cases and false alarms. The point is to use **the right combination of metrics for the decision**.
 
 Further reading: [Google Machine Learning Crash Course: Classification metrics](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall).
