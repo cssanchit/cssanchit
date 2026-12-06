@@ -4,9 +4,9 @@ I work on machine learning security, adversarial robustness, and computer vision
 
 ## Trustworthy AI in Comics
 
-[**The Genie, the Scoreboard, and the Robot**](https://cssanchit.github.io/cssanchit/)
+[**Wait. Which robot is taking the test?**](https://cssanchit.github.io/cssanchit/blog/pair-attack-llm-as-judge.html)
 
-Four illustrated stories about AI. Meet a literal-minded genie, a proud spam filter, an AI mechanic, and a cow whose label changes with the scenery.
+Our featured comic explains the PAIR jailbreak attack through a game show with three language models and one thoroughly puzzled spectator. [Explore the comic series](https://cssanchit.github.io/cssanchit/).
 
 ## Research projects
 

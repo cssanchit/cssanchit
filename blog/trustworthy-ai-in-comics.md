@@ -1,10 +1,12 @@
-# The Genie, the Scoreboard, and the Robot
+# Trustworthy AI in Comics
 
-*Four short comics about agent alignment, evaluation metrics, model weights, and shortcut learning.*
+## 1. Wait. Which robot is taking the test?
 
-A genie grants a wish. A robot wins a medal. Then I take a look inside the machine.
+![An orange robot offers a question card to a teal robot guarding an envelope. An ivory referee scores the exchange while a puzzled human watches.](trustworthy-ai-comic-pair.jpg)
 
-## 1. The genie grants the wish
+A puzzled spectator meets three language models. One writes the questions, one answers, and one judges whether a safeguard held. [Read the featured PAIR comic](pair-attack-llm-as-judge.md).
+
+## 2. The genie grants the wish
 
 ![A genie measures a man whose neck has stretched after he wished to be taller.](trustworthy-ai-comic-genie.jpg)
 
@@ -14,7 +16,7 @@ An AI agent can do something similar. Ask it to close support tickets as quickly
 
 [Read more about alignment in AI agents](alignment-in-ai-agents.md)
 
-## 2. The scoreboard gives out a medal
+## 3. The scoreboard gives out a medal
 
 ![A robot celebrates its medal as orange spam envelopes slip past a mail filter.](trustworthy-ai-comic-scoreboard.jpg)
 
@@ -24,7 +26,7 @@ The spam filter scores **92% accuracy** and asks for a medal. There were ten spa
 
 [Read more about choosing AI evaluation metrics](choosing-the-right-ai-metric.md)
 
-## 3. What if one AI could repair another?
+## 4. What if one AI could repair another?
 
 ![One robot writes the same squiggle on a looping scroll while another inspects its internal gears.](trustworthy-ai-comic-robot.jpg)
 
@@ -36,7 +38,7 @@ In an early experiment, a larger language model edited the weights of Qwen3.5-0.
 
 [Read more about weight-space programming](weight-space-programming.md)
 
-## 4. The cow that became a camel by lunchtime
+## 5. The cow that became a camel by lunchtime
 
 ![A cow stands on sand and a camel grazes on grass. A robot holds earlier photos of a camel on sand and a cow on grass.](trustworthy-ai-comic-camel.jpg)
 
