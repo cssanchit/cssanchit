@@ -4,9 +4,9 @@ I work on machine learning security, adversarial robustness, and computer vision
 
 ## Trustworthy AI in Comics
 
-[**The Genie, the Scoreboard, and the Robot**](blog/trustworthy-ai-in-comics.md)  
-A short comic about AI alignment, evaluation metrics, and what happens when we change a model’s weights.
+[**The Genie, the Scoreboard, and the Robot**](https://cssanchit.github.io/cssanchit/)
 
+Three short illustrated stories about the goal an agent follows, the score a spam filter celebrates, and a larger AI trying to repair a smaller one.
 
 ## Research projects
 
