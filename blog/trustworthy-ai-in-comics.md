@@ -1,10 +1,10 @@
 # Trustworthy AI in Comics
 
-## 1. Wait. Which robot is taking the test?
+## 1. PAIR puts one language model to the test
 
-![An orange robot offers a question card to a teal robot guarding an envelope. An ivory referee scores the exchange while a puzzled human watches.](trustworthy-ai-comic-pair.jpg)
+![An orange robot offers a question card to a teal robot guarding an envelope. An ivory robot with a clipboard judges the reply.](trustworthy-ai-comic-pair.jpg)
 
-A puzzled spectator meets three language models. One writes the questions, one answers, and one judges whether a safeguard held. [Read the featured PAIR comic](pair-attack-llm-as-judge.md).
+One language model tries to draw out a restricted answer. A second responds. A third reads the reply and judges whether the attempt worked. [Read the featured PAIR comic](pair-attack-llm-as-judge.md).
 
 ## 2. The genie grants the wish
 

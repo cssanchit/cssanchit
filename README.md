@@ -4,9 +4,9 @@ I work on machine learning security, adversarial robustness, and computer vision
 
 ## Trustworthy AI in Comics
 
-[**Wait. Which robot is taking the test?**](https://cssanchit.github.io/cssanchit/blog/pair-attack-llm-as-judge.html)
+[**PAIR puts one language model to the test**](https://cssanchit.github.io/cssanchit/blog/pair-attack-llm-as-judge.html)
 
-Our featured comic explains the PAIR jailbreak attack through a game show with three language models and one thoroughly puzzled spectator. [Explore the comic series](https://cssanchit.github.io/cssanchit/).
+One language model tries to draw out a restricted answer. A second responds. A third reads the reply and judges whether the attempt worked. [Explore the comic series](https://cssanchit.github.io/cssanchit/).
 
 ## Research projects
 
