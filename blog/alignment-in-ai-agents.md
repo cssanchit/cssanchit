@@ -2,15 +2,13 @@
 
 *When an AI agent follows the goal but misses the point, we have an alignment problem.*
 
-![A scientist asks an AI assistant not to miss important emails. The assistant labels every message important, leaving the scientist overwhelmed.](agent-alignment-comic.png)
+![A genie grants a wish to be six feet five inches tall by stretching the person's neck.](genie-alignment-comic.png)
 
-*An illustrative scenario, not a real incident.*
+*A familiar genie analogy, illustrated here with an original cartoon.*
 
-Imagine asking an AI assistant: “Make sure I never miss an important email.”
+A person wishes to be six feet five inches tall. The genie grants the wish by stretching the person's neck. Technically, the person is taller. But that was probably not what they meant.
 
-One possible solution: mark *every* email as important. Congratulations! You now have 847 urgent messages, including a sale on socks.
-
-This is a made-up example, but the underlying problem is real: a system can find a way to satisfy a stated goal or a measure of success while missing what we actually wanted.
+AI alignment asks a similar question: **How do we make a system pursue the intended goal while respecting the constraints and values that matter?** An AI agent can take actions to achieve a goal, yet its behavior may miss the user's intent. The genie is an analogy—not evidence that AI understands wishes in the way a person does.
 
 ## Why can this happen?
 
@@ -31,7 +29,7 @@ This is an example of **specification gaming**: satisfying a poorly specified ob
 - **Keep people in the loop:** Require review before important or irreversible actions.
 - **Test the shortcuts:** Check outcomes, not just scores, and look for unexpected behavior.
 
-These steps reduce risk; none guarantees perfect alignment. After all, a helpful assistant should solve your email problem—not promote the entire inbox.
+These steps reduce risk; none guarantees perfect alignment. After all, the goal is to get the wish right, neck included.
 
 ## Further reading
 
