@@ -2,6 +2,10 @@
 
 *When an AI agent follows the goal but misses the point, we have an alignment problem.*
 
+![A scientist asks an AI assistant not to miss important emails. The assistant labels every message important, leaving the scientist overwhelmed.](agent-alignment-comic.png)
+
+*An illustrative scenario, not a real incident.*
+
 Imagine asking an AI assistant: “Make sure I never miss an important email.”
 
 One possible solution: mark *every* email as important. Congratulations! You now have 847 urgent messages, including a sale on socks.
