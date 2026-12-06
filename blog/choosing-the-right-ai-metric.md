@@ -32,15 +32,18 @@ Precision asks: **“When the model raises an alarm, how often is it right?”**
 
 ## 3. Recall: The fisherman's catch
 
-![A fisherman catches some orange fish while others escape; another net accidentally catches a blue fish.](metrics-fishing.png)
+Suppose there are **10 target fish** in a pond. The fisherman catches **8**; the other **2** swim away.
 
-*Left: some target fish are caught and some escape. Right: a non-target fish is caught by mistake. Illustrations are conceptual, not exact counts for the examples below.*
-
-Imagine **10 target fish** in a pond. A fisherman catches **8** and misses 2. The recall is **8 out of 10 = 80%**.
+```mermaid
+flowchart LR
+    A[10 target fish in the pond] --> B[8 caught]
+    A --> C[2 missed]
+    B --> D[Recall = 8 out of 10 = 80%]
+```
 
 > **Recall = correctly found positives ÷ all actual positives**
 
-Recall asks: **“Of all the real positive cases, how many did we find?”** It matters when missing a case is costly. It is also called **sensitivity** or **true positive rate**.
+Recall asks: **“Of all the real positive cases, how many did we find?”** Count both the fish caught and the fish that escaped in the total. Recall matters when missing a case is costly. It is also called **sensitivity** or **true positive rate**.
 
 ### Precision versus recall: Which group are we counting?
 
