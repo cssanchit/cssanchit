@@ -18,7 +18,7 @@ An AI agent can do something similar. Ask it to close support tickets as quickly
 
 ![A robot celebrates its medal as orange spam envelopes slip past a mail filter.](trustworthy-ai-comic-scoreboard.jpg)
 
-The spam filter scores **99% accuracy**. Time for a medal? Suppose just 1 of 100 emails is spam. The filter can reach 99% accuracy by letting everything through.
+The spam filter scores **92% accuracy** and asks for a medal. There were ten spam emails in the test. Seven of them went straight to the inbox.
 
 **Recall** asks how much of the spam we caught. **Precision** asks how much of what we flagged really was spam. Which one matters more depends on what it costs to miss spam or block a legitimate message.
 

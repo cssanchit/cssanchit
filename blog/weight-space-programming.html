@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Weight-space programming explained: Can one AI repair another? | Sanchit Gupta</title>
+<meta name="description" content="An illustrated guide to weight-space programming and an early experiment in which a larger AI directly edited a smaller model’s weights."><link rel="canonical" href="https://cssanchit.github.io/cssanchit/blog/weight-space-programming.html"><meta property="og:type" content="article"><meta property="og:title" content="Weight-space programming explained: Can one AI repair another? | Sanchit Gupta"><meta property="og:description" content="An illustrated guide to weight-space programming and an early experiment in which a larger AI directly edited a smaller model’s weights."><meta property="og:url" content="https://cssanchit.github.io/cssanchit/blog/weight-space-programming.html"><meta property="og:image" content="https://cssanchit.github.io/cssanchit/blog/trustworthy-ai-comic-robot.jpg"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "url": "https://cssanchit.github.io/cssanchit/blog/weight-space-programming.html", "headline": "Weight-space programming explained: Can one AI repair another?", "description": "An illustrated guide to weight-space programming and an early experiment in which a larger AI directly edited a smaller model\u2019s weights.", "author": {"@type": "Person", "name": "Sanchit Gupta", "url": "https://github.com/cssanchit"}, "image": "https://cssanchit.github.io/cssanchit/blog/trustworthy-ai-comic-robot.jpg", "inLanguage": "en"}</script>
+<link rel="stylesheet" href="../comic.css"></head><body><a class="skip" href="#story">Skip to story</a><header><a class="brand" href="../index.html">Trustworthy AI <em>in Comics</em></a><a class="author" href="https://github.com/cssanchit">Sanchit Gupta</a></header><main id="story"><article><section class="intro"><div><p class="tag">Comic 3 of 3 / Weight-space programming</p><h1>Can one AI repair another?</h1><p class="dek">A small model gets stuck on repeat. A bigger model gets to look inside.</p></div><img src="trustworthy-ai-comic-robot.jpg" alt="One robot inspects the gears of another as it writes the same squiggle over and over."></section><div class="prose"><blockquote>
+<p>“Are you nearly done?”<br />
+“Let me double-check.”<br />
+Three metres of paper later… “Let me double-check.”</p>
+</blockquote>
+<p>Imagine you could hand that roll to a much more capable AI and say, <strong>“Can you fix the little one?”</strong></p>
+<p>A neural network has <strong>weights</strong>, the numbers it learns during training. Together they shape how it responds. In <strong>weight-space programming</strong>, the larger model can use tools to inspect the smaller model, choose which numbers to change and write the edits directly. The smaller model then gets another turn on its own.</p>
+<h2>A real robot would have run out of paper</h2>
+<p>In a November 2026 experiment at MIT CSAIL, the little model was Qwen3.5-0.8B. It often repeated steps on maths problems until it ran out of room to give an answer. Researchers gave GPT-6 Astra access to its weights and some practice problems. Astra edited about <strong>0.016% of Qwen’s weights</strong> without retraining it. <a href="https://rikiyat.github.io/blog/weight-space-programming/">Read the experiment</a></p>
+<p>How would you score the repair? A model that blurts out “seven” every time also finishes quickly. The researchers checked how often Qwen ran out of room and how often it got the answer right.</p>
+<table>
+<thead>
+<tr>
+<th>On the MATH-500 test</th>
+<th style="text-align: right;">Before the edit</th>
+<th style="text-align: right;">After the edit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Responses that hit the length limit</td>
+<td style="text-align: right;">93%</td>
+<td style="text-align: right;">33%</td>
+</tr>
+<tr>
+<td>Answers scored correct</td>
+<td style="text-align: right;">7.9%</td>
+<td style="text-align: right;">48.1%</td>
+</tr>
+</tbody>
+</table>
+<p>The same team tried editing another small model, Gemma 3 270M. It usually finished its answers but made arithmetic and algebra mistakes. Its maths score barely moved. <a href="https://rikiyat.github.io/blog/weight-space-programming/">See both results</a></p>
+<h2>Could a larger AI repair smaller ones?</h2>
+<p>That’s a possible future direction. An engineer could show a larger model a recurring failure, ask it to edit the smaller model’s weights, and test the result. The most revealing test might be a problem the little model <strong>already gets right</strong>. Does it still get it right after the repair?</p></div></article><nav aria-label="Continue reading"><a class="next" href="../index.html"><div><p class="tag">Back to the series</p><h2>The Genie, the Scoreboard, and the Robot</h2><p>Visit the series and pick a story to share.</p></div><span>→</span></a><a class="all" href="../index.html">Browse all three stories</a></nav></main><footer><a href="https://github.com/cssanchit">Sanchit Gupta on GitHub</a></footer></body></html>

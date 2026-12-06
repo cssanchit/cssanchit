@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Precision vs. recall explained with a spam filter | Sanchit Gupta</title>
+<meta name="description" content="Count 100 emails with a suspiciously proud spam filter to understand accuracy, precision, recall, false positives and F1."><link rel="canonical" href="https://cssanchit.github.io/cssanchit/blog/choosing-the-right-ai-metric.html"><meta property="og:type" content="article"><meta property="og:title" content="Precision vs. recall explained with a spam filter | Sanchit Gupta"><meta property="og:description" content="Count 100 emails with a suspiciously proud spam filter to understand accuracy, precision, recall, false positives and F1."><meta property="og:url" content="https://cssanchit.github.io/cssanchit/blog/choosing-the-right-ai-metric.html"><meta property="og:image" content="https://cssanchit.github.io/cssanchit/blog/trustworthy-ai-comic-scoreboard.jpg"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "url": "https://cssanchit.github.io/cssanchit/blog/choosing-the-right-ai-metric.html", "headline": "Precision vs. recall explained with a spam filter", "description": "Count 100 emails with a suspiciously proud spam filter to understand accuracy, precision, recall, false positives and F1.", "author": {"@type": "Person", "name": "Sanchit Gupta", "url": "https://github.com/cssanchit"}, "image": "https://cssanchit.github.io/cssanchit/blog/trustworthy-ai-comic-scoreboard.jpg", "inLanguage": "en"}</script>
+<link rel="stylesheet" href="../comic.css"></head><body><a class="skip" href="#story">Skip to story</a><header><a class="brand" href="../index.html">Trustworthy AI <em>in Comics</em></a><a class="author" href="https://github.com/cssanchit">Sanchit Gupta</a></header><main id="story"><article><section class="intro"><div><p class="tag">Comic 2 of 3 / AI evaluation metrics</p><h1>The spam filter that wanted a medal</h1><p class="dek">It got 92 emails right out of 100. Guess how many spam emails it caught.</p></div><img src="trustworthy-ai-comic-scoreboard.jpg" alt="A robot holds a medal as spam slips past its filter."></section><div class="prose"><p>The new spam filter wants a medal. “I got 92 out of 100 emails right.”</p>
+<p>“Great. How many of the ten spam emails did you catch?”</p>
+<p>“Three. Is the medal already engraved?”</p>
+<h2>Four emails went to spam. What was in the folder?</h2>
+<p>Three were spam. One was a perfectly good email. Meanwhile, seven spam emails sailed into the inbox. Here’s the whole test, all 100 emails accounted for.</p>
+<table>
+<thead>
+<tr>
+<th>Where the filter sent it</th>
+<th style="text-align: right;">Actual spam</th>
+<th style="text-align: right;">Genuine email</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spam folder</td>
+<td style="text-align: right;"><strong>3</strong> caught</td>
+<td style="text-align: right;"><strong>1</strong> false alarm</td>
+</tr>
+<tr>
+<td>Inbox</td>
+<td style="text-align: right;"><strong>7</strong> missed</td>
+<td style="text-align: right;"><strong>89</strong> delivered</td>
+</tr>
+</tbody>
+</table>
+<p>Those four counts make up a <strong>confusion matrix</strong>. The filter’s medal is for <strong>accuracy</strong>. It caught 3 spam emails and correctly delivered 89 genuine ones. That really is <strong>92 correct out of 100</strong>.</p>
+<h2>Precision and recall start in different places</h2>
+<p><strong>For precision, open the spam folder.</strong> You have four emails in front of you. Three belong there. When the filter flags an email, how often is it right? <strong>3 out of 4 = 75% precision.</strong> A careful detective asks a similar question about the people they accuse.</p>
+<p><strong>For recall, follow the ten spam emails.</strong> Three ended up in the spam folder. Seven got away. Of all the spam that arrived, how much did the filter catch? <strong>3 out of 10 = 30% recall.</strong> Picture a net in a pond. To judge the catch, you have to count the fish that escaped, too.</p>
+<figure class="counts"><figcaption>Follow the same three caught spam emails</figcaption><div><strong>Precision</strong><span class="dots" aria-hidden="true"><i class="caught"></i><i class="caught"></i><i class="caught"></i><i></i></span><small>3 caught · 1 genuine email flagged</small></div><div><strong>Recall</strong><span class="dots" aria-hidden="true"><i class="caught"></i><i class="caught"></i><i class="caught"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><small>3 caught · 7 spam emails missed</small></div></figure><p>The same three emails count as successes both times. What changes is the group you start counting from.</p>
+<h2>What about false alarms and F1?</h2>
+<p>Suppose you’re waiting for a job offer. You might care most about what happens to <strong>genuine emails</strong>. Of the 90 that arrived, one went to spam. That makes the <strong>false positive rate</strong> 1 out of 90, or <strong>about 1.1%</strong>. The same mistake also appears in precision, where it’s one of the four flagged messages.</p>
+<p><strong>F1</strong> combines precision and recall in a way that gives the lower score more influence. Technically, it’s their harmonic mean. With 75% precision and 30% recall, this filter scores <strong>about 43% on F1</strong>. You can see why the robot led with accuracy.</p>
+<h2>Which metric would you ask for?</h2>
+<p>Imagine a screening exercise with ten infected people. The system flags two people, both of whom are infected. <strong>Precision is 100%. Recall is 20%.</strong> If the goal is to find infections, eight people who needed follow-up slipped through.</p>
+<p>Back at the inbox, ask what costs more in your situation. Fishing a job offer out of the spam folder? Start with precision and the false positive rate. Clearing scams out of the inbox? Start with recall. Then check both kinds of error at the setting you plan to use. <a href="https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall">Google’s guide to classification metrics</a></p></div></article><nav aria-label="Continue reading"><a class="next" href="weight-space-programming.html"><div><p class="tag">Read the next comic</p><h2>Can one AI repair another?</h2><p>A small model gets stuck on repeat. A bigger model gets to look inside.</p></div><span>→</span></a><a class="all" href="../index.html">Browse all three stories</a></nav></main><footer><a href="https://github.com/cssanchit">Sanchit Gupta on GitHub</a></footer></body></html>
