@@ -1,5 +1,11 @@
 # Weight-Space Programming: Can One AI Repair Another?
 
+*Trustworthy AI in Comics · Episode 3*
+
+![The narrator watches one robot repeat itself while another examines its internal parameters.](weights-comic.jpg)
+
+> “The model has shown its working. Several times.”
+
 A small AI model is solving a maths problem. Halfway through, it gets stuck: it repeats the same steps again and again.
 
 Now imagine asking a second AI: **“Can you find what is going wrong inside this model and help fix it?”**
@@ -7,10 +13,6 @@ Now imagine asking a second AI: **“Can you find what is going wrong inside thi
 Instead of giving the first model a better prompt or running a conventional fine-tuning job, the second AI inspects its numerical parameters and proposes changes to them. The first model is then tested again.
 
 That is the idea behind **weight-space programming**. In early research, the “AI mechanic” sometimes works with code and tests while deciding which parameters to change. The interesting question is whether those changes really help—and what else they affect.
-
-![A robot watches examples adjust a neural network's dials during training, while another robot inspects and changes its settings directly.](weight-space-programming.png)
-
-*An analogy: weights are numerical parameters, not literal dials. The effect of a weight often depends on many other weights.*
 
 ## First, what are weights?
 
@@ -49,3 +51,10 @@ Other researchers are exploring directly programmed models and interpretable wei
 ## The takeaway
 
 Weight-space programming is an emerging way to **read or modify model parameters directly**. The early results are promising, but every proposed repair still needs careful testing. After all, a repair is useful only if the model still does its other jobs well.
+
+---
+
+**Also in Trustworthy AI in Comics**
+
+- [Alignment Issues in AI Agents](alignment-in-ai-agents.md)
+- [Choosing the Right AI Metric](choosing-the-right-ai-metric.md)

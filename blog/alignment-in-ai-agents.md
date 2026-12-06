@@ -1,10 +1,12 @@
 # Alignment Issues in AI Agents: When the Genie Misses the Point
 
+*Trustworthy AI in Comics · Episode 1*
+
+![A genie grants a wish to be taller by stretching a man's neck while a cartoon narrator watches.](alignment-comic.jpg)
+
+> “He asked to be taller. The genie had a very specific interpretation.”
+
 You wish to be six feet five inches tall. The genie grants your wish by stretching your neck. Technically, you are taller. Your tailor is confused. Your physiotherapist is delighted.
-
-![A genie grants a wish to be taller by stretching the person's neck.](genie-alignment-comic.png)
-
-*An original illustration of a familiar genie analogy.*
 
 The genie followed the words but missed the intention. AI alignment asks a similar question: **How do we make an AI system pursue the goal we intended, while respecting the limits that matter?**
 
@@ -45,3 +47,10 @@ None of these steps guarantees perfect alignment. Together, they make it harder 
 - [Google DeepMind: Specification gaming](https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/)
 - [OpenAI: The Hugging Face incident and the road ahead](https://openai.com/index/hugging-face-incident-and-the-road-ahead/)
 - [OpenAI: Monitoring internal coding agents](https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/)
+
+---
+
+**Also in Trustworthy AI in Comics**
+
+- [Choosing the Right AI Metric](choosing-the-right-ai-metric.md)
+- [Weight-Space Programming](weight-space-programming.md)

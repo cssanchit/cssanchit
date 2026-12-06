@@ -1,14 +1,16 @@
 # AI Metrics Made Simple: Accuracy, Precision, Recall, F1 and False Alarms
 
+*Trustworthy AI in Comics · Episode 2*
+
+![A robot celebrates an accuracy score, then notices spam envelopes slipping past the filter.](metrics-comic.jpg)
+
+> “Before we hang that medal, has anyone checked what got through?”
+
 **“My model is 92% accurate!”**
 
 Sounds good. But what if it misses most of the cases it was built to find?
 
 A model can look good on one score and still make costly mistakes. Each metric answers a different question. Let's meet them through a teacher, a detective and a fisherman.
-
-![A teacher marks an exam; a detective examines a group containing suspects and an innocent person.](metrics-exam-detective.png)
-
-*Left: How many answers were right? Right: How many accusations were right?*
 
 ## 1. Accuracy: The exam score
 
@@ -121,3 +123,10 @@ Use a representative test set, state the decision threshold and look at the metr
 A useful model is not the one with the biggest number. It is the one that makes the right trade-offs for the job.
 
 Further reading: [Google Machine Learning Crash Course: Classification metrics](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall).
+
+---
+
+**Also in Trustworthy AI in Comics**
+
+- [Alignment Issues in AI Agents](alignment-in-ai-agents.md)
+- [Weight-Space Programming](weight-space-programming.md)
