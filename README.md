@@ -1,5 +1,7 @@
 # Sanchit Gupta
 
+[Blog: Notes on AI](https://cssanchit.github.io/)
+
 I work on machine learning security, adversarial robustness, and computer vision. My research includes face verification, malware detection, and robustness evaluation under image corruptions.
 
 ## Research projects
