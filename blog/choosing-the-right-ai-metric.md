@@ -28,7 +28,9 @@ A detective points at **4 suspects**. Later, **3 are confirmed guilty** and 1 is
 
 > **Precision = correct positive predictions ÷ all positive predictions**
 
-Precision asks: **“When the model raises an alarm, how often is it right?”** It matters when following a wrong alarm is costly.
+Precision asks: **“When the model raises an alarm, how often is it right?”** It matters when a wrong accusation or false alarm is costly.
+
+Imagine the detective says: “I would rather be careful than accuse an innocent person.” The detective may raise an accusation only when the evidence is strong. That can reduce false accusations, but it may also mean some guilty suspects are not identified. **Precision focuses on avoiding wrong accusations; recall tells us how many guilty suspects were found.**
 
 ## 3. Recall: The fisherman's catch
 
