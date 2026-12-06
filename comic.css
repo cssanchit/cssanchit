@@ -20,7 +20,7 @@ h3{font-size:1.55rem;margin:.35em 0}
 .dek{color:var(--muted);font-size:clamp(1.05rem,1.8vw,1.28rem);line-height:1.5}
 .button{display:inline-flex;align-items:center;gap:1rem;padding:.65em 1.1em;color:white;background:var(--teal);text-decoration:none;font-weight:700;border-radius:4px}
 .contents{padding-bottom:55px;border-top:1px solid var(--line)}
-.stories{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.stories{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
 .card{display:block;color:var(--ink);text-decoration:none}
 .card img{aspect-ratio:1.73;object-fit:cover}
 .card div{padding-top:14px}

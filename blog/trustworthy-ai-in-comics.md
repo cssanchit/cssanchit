@@ -1,6 +1,6 @@
 # The Genie, the Scoreboard, and the Robot
 
-*Three short comics about AI alignment, evaluation metrics, and model weights.*
+*Four short comics about agent alignment, evaluation metrics, model weights, and shortcut learning.*
 
 A genie grants a wish. A robot wins a medal. Then I take a look inside the machine.
 
@@ -36,6 +36,14 @@ In an early experiment, a larger language model edited the weights of Qwen3.5-0.
 
 [Read more about weight-space programming](weight-space-programming.md)
 
+## 4. The cow that became a camel by lunchtime
+
+![A cow stands on sand and a camel grazes on grass. A robot holds earlier photos of a camel on sand and a cow on grass.](trustworthy-ai-comic-camel.jpg)
+
+Daisy the cow steps onto the sand. The robot photographer files her picture under “Camels.” Daisy would like a word. There are two ways to ace a test full of camels on sand and cows on grass. Which one did the robot learn?
+
+[Try the background-swap puzzle](shortcut-learning-spurious-correlation.md)
+
 ---
 
-The next time an AI system looks impressive, ask three questions. **What goal did we give it? What did we measure? Could a targeted edit fix the behaviour?**
+The next time an AI system looks impressive, ask four questions. **What goal did we give it? What did we measure? Could a targeted edit fix the behaviour? Which clue did the model use?**

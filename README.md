@@ -6,7 +6,7 @@ I work on machine learning security, adversarial robustness, and computer vision
 
 [**The Genie, the Scoreboard, and the Robot**](https://cssanchit.github.io/cssanchit/)
 
-Three short illustrated stories about the goal an agent follows, the score a spam filter celebrates, and a larger AI trying to repair a smaller one.
+Four illustrated stories about AI. Meet a literal-minded genie, a proud spam filter, an AI mechanic, and a cow whose label changes with the scenery.
 
 ## Research projects
 
