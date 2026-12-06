@@ -1,6 +1,6 @@
 # Sanchit Gupta
 
-[Blog: Notes on AI](https://github.com/cssanchit/cssanchit/blob/main/blog/alignment-in-ai-agents.md)
+[Blog: Alignment Issues in AI Agents](https://github.com/cssanchit/cssanchit/blob/main/blog/alignment-in-ai-agents.md)
 
 I work on machine learning security, adversarial robustness, and computer vision. My research includes face verification, malware detection, and robustness evaluation under image corruptions.
 
