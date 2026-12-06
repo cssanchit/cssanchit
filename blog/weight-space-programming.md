@@ -6,6 +6,12 @@
 
 > “The model has shown its working. Several times.”
 
+## A possible future direction
+
+**Could a bigger AI fix a smaller AI by editing its weights directly?**
+
+Think of the second robot as the more capable model. It gets access to the smaller model’s **weights**, the learned numbers that shape its behaviour. It can inspect them, choose some to change, and test what the smaller model does after the edit. In one early experiment, this reduced repetitive loops in Qwen3.5-0.8B on a math benchmark without retraining it. The same research found that direct edits did little for a different small model whose main problem was ordinary reasoning errors. [Read the research](https://rikiyat.github.io/blog/weight-space-programming/)
+
 A small AI model is solving a maths problem. Halfway through, it gets stuck: it repeats the same steps again and again.
 
 Now imagine asking a second AI: **“Can you find what is going wrong inside this model and help fix it?”**

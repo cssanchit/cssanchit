@@ -24,16 +24,18 @@ The spam filter scores **99% accuracy**. Time for a medal? Suppose just 1 of 100
 
 [Read more about choosing AI evaluation metrics](choosing-the-right-ai-metric.md)
 
-## 3. The robot keeps doing the same thing
+## 3. What if one AI could repair another?
 
 ![One robot writes the same squiggle on a looping scroll while another inspects its internal gears.](trustworthy-ai-comic-robot.jpg)
 
-The robot keeps writing the same line. I could ask it to try something different. A researcher could also ask a different question. Can we change the model itself so it behaves differently?
+The little robot keeps writing the same line. The other robot opens its side panel for a look.
 
-A model’s **weights** are learned numbers that shape how it responds. Weight-space programming explores how to modify or combine those numbers to steer behaviour. The gears are a cartoon analogy. In practice, you still have to test whether the change worked and check what else it affected.
+Here’s a possible future direction. **Give a powerful AI access to a smaller model’s weights, and ask it to change some of those numbers directly.** The hope is that it can fix a specific behaviour without retraining the smaller model.
+
+In an early experiment, a larger language model edited the weights of Qwen3.5-0.8B. The smaller model got stuck repeating itself less often on the math test. The open question is when a fix like this works and what else it changes. [Read the research](https://rikiyat.github.io/blog/weight-space-programming/)
 
 [Read more about weight-space programming](weight-space-programming.md)
 
 ---
 
-The next time an AI system looks impressive, ask three questions. **What goal did we give it? What did we measure? What changed inside the model?**
+The next time an AI system looks impressive, ask three questions. **What goal did we give it? What did we measure? Could a targeted edit fix the behaviour?**
