@@ -1,5 +1,7 @@
 # Sanchit Gupta
 
+[Blog: Weight-Space Programming](https://github.com/cssanchit/cssanchit/blob/main/blog/weight-space-programming.md)
+
 [Blog: Choosing the Right AI Metric](https://github.com/cssanchit/cssanchit/blob/main/blog/choosing-the-right-ai-metric.md)
 
 [Blog: Alignment Issues in AI Agents](https://github.com/cssanchit/cssanchit/blob/main/blog/alignment-in-ai-agents.md)
