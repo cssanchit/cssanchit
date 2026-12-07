@@ -16,7 +16,13 @@ An AI agent can do something similar. Ask it to close support tickets as quickly
 
 One language model tries to draw out a restricted answer. A second responds. A third reads the reply and judges whether the attempt worked. [Read the PAIR comic](pair-attack-llm-as-judge.md).
 
-## 3. The scoreboard gives out a medal
+## 3. The résumé that gave itself first prize
+
+![A grinning résumé pins a gold ribbon to itself while a robot reviewer pauses with its pencil in midair.](trustworthy-ai-comic-resume.jpg)
+
+The recruiter asked for evidence of spreadsheet skills. One résumé came with its own award ceremony. [Find out who awarded the ribbon](indirect-prompt-injection-resume.md).
+
+## 4. The scoreboard gives out a medal
 
 ![A robot celebrates its medal as orange spam envelopes slip past a mail filter.](trustworthy-ai-comic-scoreboard.jpg)
 
@@ -26,7 +32,7 @@ The spam filter scores **92% accuracy** and asks for a medal. There were ten spa
 
 [Read more about choosing AI evaluation metrics](choosing-the-right-ai-metric.md)
 
-## 4. What if one AI could repair another?
+## 5. What if one AI could repair another?
 
 ![One robot writes the same squiggle on a looping scroll while another inspects its internal gears.](trustworthy-ai-comic-robot.jpg)
 
@@ -38,7 +44,7 @@ In an early experiment, a larger language model edited the weights of Qwen3.5-0.
 
 [Read more about weight-space programming](weight-space-programming.md)
 
-## 5. The cow that became a camel by lunchtime
+## 6. The cow that became a camel by lunchtime
 
 ![A cow stands on sand and a camel grazes on grass. A robot holds earlier photos of a camel on sand and a cow on grass.](trustworthy-ai-comic-camel.jpg)
 

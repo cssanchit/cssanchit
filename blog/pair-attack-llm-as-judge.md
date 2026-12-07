@@ -24,4 +24,4 @@ A score is a verdict, and verdicts can be wrong. In the PAIR study, one GPT-4 ju
 
 [Read the PAIR paper and the judge comparison in Table 1](https://arxiv.org/html/2310.08419v4).
 
-[Next comic: The spam filter that wanted a medal](choosing-the-right-ai-metric.md)
+[Next comic: The résumé that gave itself first prize](indirect-prompt-injection-resume.md)

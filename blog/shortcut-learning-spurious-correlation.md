@@ -1,6 +1,6 @@
 # The cow that became a camel by lunchtime
 
-*Comic 5 · Shortcut learning and spurious correlation*
+*Comic 6 · Shortcut learning and spurious correlation*
 
 Daisy the cow steps onto the sand. The robot photographer files her picture under “Camels.” Daisy would like a word.
 
@@ -34,4 +34,4 @@ Researchers have tried this idea on real image classifiers. Kai Xiao and colleag
 
 The keeper orders a new photo album with both animals in both settings, then sets aside fresh mixed-background photos for the next test. Daisy keeps her original name tag. Just in case.
 
-[Browse all five comics](trustworthy-ai-in-comics.md)
+[Browse all six comics](trustworthy-ai-in-comics.md)
