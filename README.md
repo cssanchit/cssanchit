@@ -6,7 +6,7 @@ I work on machine learning security, adversarial robustness, and computer vision
 
 [**The genie who took a wish literally**](https://cssanchit.github.io/cssanchit/blog/alignment-in-ai-agents.html)
 
-A wish comes true, and an AI alignment problem comes into focus. [Explore all six comics](https://cssanchit.github.io/cssanchit/).
+A wish comes true, and an AI alignment problem comes into focus. [Explore all eight comics](https://cssanchit.github.io/cssanchit/).
 
 ## Research projects
 

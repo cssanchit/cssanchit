@@ -52,6 +52,18 @@ In an early experiment, a larger language model edited the weights of Qwen3.5-0.
 
 [Read more about weight-space programming](weight-space-programming.md)
 
+## 7. The Paper That Nobody Wrote
+
+![A librarian offers a giant yellow highlighter to a robot carrying a bibliography that trails across the floor.](trustworthy-ai-comic-library.jpg)
+
+Three authors, a page number and a very long bibliography. All the librarian wants is one sentence she can highlight. [Read the comic](ai-hallucinations-citations-rag.md).
+
+## 8. One Smudge, Two Predictions
+
+![A robot photographer polishes a smudged filter while a red bicycle poses on a country lane.](trustworthy-ai-comic-bicycle.jpg)
+
+It’s picture day for a bicycle. The photographer has two jobs: keep the bike still and move one smudge. [Read the comic](imagenet-lc-localized-image-corruption.md).
+
 ---
 
 The next time an AI system looks impressive, ask four questions. **What goal did we give it? What did we measure? Could a targeted edit fix the behaviour? Which clue did the model use?**

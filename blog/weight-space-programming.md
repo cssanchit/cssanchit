@@ -27,4 +27,4 @@ The same team tried editing another small model, Gemma 3 270M. It usually finish
 
 That’s a possible future direction. An engineer could show a larger model a recurring failure, ask it to edit the smaller model’s weights, and test the result. The most revealing test might be a problem the little model **already gets right**. Does it still get it right after the repair?
 
-[Browse all six comics](trustworthy-ai-in-comics.md)
+[Next comic: The Paper That Nobody Wrote](ai-hallucinations-citations-rag.md)
