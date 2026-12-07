@@ -1,22 +1,22 @@
 # One Smudge, Two Predictions
 
-*Comic 8 · Image robustness*
+*Comic 8 · How AI sees pictures*
 
-It’s picture day for a bicycle. The photographer has two jobs: keep the bike still and move one smudge.
+One bike. One blurry spot. Move it from the sky to the front wheel. Would an AI still see a bike?
 
-![A robot photographer polishes a smudged filter while a red bicycle poses on a country lane.](trustworthy-ai-comic-bicycle.jpg)
+![A robot cleans its camera while a red bike waits for its photo.](trustworthy-ai-comic-bicycle.jpg)
 
-<p>“Which side is your good side?” the robot photographer asks.</p>
-<p>“The one with both wheels,” says the bicycle.</p>
-<p>One portrait later, the robot spots a smudge over a cloud. The bicycle approves. Then the robot slides the very same smudge down over its front wheel.</p>
-<blockquote><p>“Hang on,” says the bicycle. “The cloud didn’t need those spokes. I do.”</p></blockquote>
-<h2>Place your bet</h2>
-<p>Imagine an AI has to label this picture. Which smudge would you bet is more likely to change its answer? Switch between the two and see which clues you lose.</p>
-<p><a href="https://cssanchit.github.io/cssanchit/blog/imagenet-lc-localized-image-corruption.html#smudge-demo">Move the smudge in the interactive comic</a>.</p>
-<details><summary>See the bicycle’s bet</summary><p>“Front wheel. I’ve spent years growing those spokes.” It’s a reasonable bet. With the sky blurred, both wheels are sharp. With the front wheel blurred, some of its fine detail disappears. The frame and back wheel could still give the bicycle away. To find out what a particular model predicts, we’d have to run it on both versions.</p></details>
-<h2>What the smudge tells us</h2>
-<p>A test report could describe both pictures exactly the same way: “One small patch of blur.” Yet the two patches hide different evidence. When testing image recognition, ask <strong>where did the damage land?</strong> alongside <strong>how severe was it?</strong></p>
-<p>That question motivated our <strong>ImageNet-LC</strong> benchmark. An object detector first locates an object in a photo. We apply changes such as blur inside the detected region and evaluate how well classifiers still recognise the object. That lets us test what happens when the part we care about is the part that gets damaged. <a href="https://doi.org/10.1007/978-3-032-31397-3_26">Read the ImageNet-LC paper</a>.</p>
-<p>The robot offers a retake. The bicycle has one request. “Next time, wipe the lens.”</p>
+<p>“Which side is your good side?” asks the robot with the camera.</p>
+<p>“The one with both wheels,” says the bike.</p>
+<p>The robot takes a photo. There’s a blurry spot over a cloud. The bike likes the photo just fine. Then the robot moves the spot over the front wheel.</p>
+<blockquote><p>“Hey!” says the bike. “I was using that wheel.”</p></blockquote>
+<h2>Where would you put the blur?</h2>
+<p>Imagine an AI trying to name what’s in the picture. Which spot would make its job harder? Try both.</p>
+<p><a href="https://cssanchit.github.io/cssanchit/blog/imagenet-lc-localized-image-corruption.html#smudge-demo">Try both spots in the comic</a>.</p>
+<details><summary>See what the bike thinks</summary><p>“Blur the cloud, please.” With the cloud blurred, you can still see every spoke. Blur the wheel and the spokes get fuzzy. The AI might still spot the bike from its frame or back wheel. We’d have to test it on both pictures to know.</p></details>
+<p><strong>The blur is the same size in both pictures. What it hides can change the AI’s answer.</strong></p>
+<h2>How we test this</h2>
+<p>We built a test called <strong>ImageNet-LC</strong>. First, a tool finds an object in a photo. Then we change part of the picture where the object is, for example by adding blur. We check whether an AI can still name the object. <a href="https://doi.org/10.1007/978-3-032-31397-3_26">Read our paper</a>.</p>
+<p>“One more photo?” asks the robot. “Sure,” says the bike. “Wipe the lens first.”</p>
 
 [Browse all eight comics](trustworthy-ai-in-comics.md)

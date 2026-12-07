@@ -54,15 +54,15 @@ In an early experiment, a larger language model edited the weights of Qwen3.5-0.
 
 ## 7. The Paper That Nobody Wrote
 
-![A librarian offers a giant yellow highlighter to a robot carrying a bibliography that trails across the floor.](trustworthy-ai-comic-library.jpg)
+![A librarian holds a big yellow pen. A robot carries a list of papers so long it spills onto the floor.](trustworthy-ai-comic-library.jpg)
 
-Three authors, a page number and a very long bibliography. All the librarian wants is one sentence she can highlight. [Read the comic](ai-hallucinations-citations-rag.md).
+The AI says a cat can help a library get its books back. The librarian has one question. “Where does it say that?” [Read the comic](ai-hallucinations-citations-rag.md).
 
 ## 8. One Smudge, Two Predictions
 
-![A robot photographer polishes a smudged filter while a red bicycle poses on a country lane.](trustworthy-ai-comic-bicycle.jpg)
+![A robot cleans its camera while a red bike waits for its photo.](trustworthy-ai-comic-bicycle.jpg)
 
-It’s picture day for a bicycle. The photographer has two jobs: keep the bike still and move one smudge. [Read the comic](imagenet-lc-localized-image-corruption.md).
+One bike. One blurry spot. Move it from the sky to the front wheel. Would an AI still see a bike? [Read the comic](imagenet-lc-localized-image-corruption.md).
 
 ---
 
