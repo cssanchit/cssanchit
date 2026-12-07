@@ -4,9 +4,9 @@ I work on machine learning security, adversarial robustness, and computer vision
 
 ## Trustworthy AI in Comics
 
-[**PAIR puts one language model to the test**](https://cssanchit.github.io/cssanchit/blog/pair-attack-llm-as-judge.html)
+[**The genie who took a wish literally**](https://cssanchit.github.io/cssanchit/blog/alignment-in-ai-agents.html)
 
-One language model tries to draw out a restricted answer. A second responds. A third reads the reply and judges whether the attempt worked. [Explore the comic series](https://cssanchit.github.io/cssanchit/).
+A wish comes true, and an AI alignment problem comes into focus. [Explore all five comics](https://cssanchit.github.io/cssanchit/).
 
 ## Research projects
 

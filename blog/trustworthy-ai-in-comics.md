@@ -1,12 +1,6 @@
 # Trustworthy AI in Comics
 
-## 1. PAIR puts one language model to the test
-
-![An orange robot offers a question card to a teal robot guarding an envelope. An ivory robot with a clipboard judges the reply.](trustworthy-ai-comic-pair.jpg)
-
-One language model tries to draw out a restricted answer. A second responds. A third reads the reply and judges whether the attempt worked. [Read the featured PAIR comic](pair-attack-llm-as-judge.md).
-
-## 2. The genie grants the wish
+## 1. The genie grants the wish
 
 ![A genie measures a man whose neck has stretched after he wished to be taller.](trustworthy-ai-comic-genie.jpg)
 
@@ -15,6 +9,12 @@ One language model tries to draw out a restricted answer. A second responds. A t
 An AI agent can do something similar. Ask it to close support tickets as quickly as possible and it might close them before anyone’s problem is fixed. That’s an **alignment problem**. The assigned goal leaves out something we actually care about.
 
 [Read more about alignment in AI agents](alignment-in-ai-agents.md)
+
+## 2. PAIR puts one language model to the test
+
+![An orange robot offers a question card to a teal robot guarding an envelope. An ivory robot with a clipboard judges the reply.](trustworthy-ai-comic-pair.jpg)
+
+One language model tries to draw out a restricted answer. A second responds. A third reads the reply and judges whether the attempt worked. [Read the PAIR comic](pair-attack-llm-as-judge.md).
 
 ## 3. The scoreboard gives out a medal
 
