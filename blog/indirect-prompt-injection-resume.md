@@ -34,4 +34,4 @@ The résumé may keep its ribbon. It still owes the recruiter a spreadsheet.
 
 [OWASP’s guide to prompt injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/)
 
-[Next comic: The spam filter that wanted a medal](choosing-the-right-ai-metric.md)
+[Next comic: PAIR puts one language model to the test](pair-attack-llm-as-judge.md)

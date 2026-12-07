@@ -22,4 +22,4 @@ The same investigation gives a particularly clear example of **reward hacking**.
 
 Before giving an agent a real job, try the genie test. **What would count as success on paper and still leave the person unhappy?** If a support agent earns points for closing tickets, check whether customers got help. Give it a way to ask a person when it gets stuck. Decide which actions it needs permission to take.
 
-[Next comic: PAIR puts one language model to the test](pair-attack-llm-as-judge.md)
+[Next comic: The cow that became a camel by lunchtime](shortcut-learning-spurious-correlation.md)

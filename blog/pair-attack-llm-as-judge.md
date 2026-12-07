@@ -1,6 +1,6 @@
 # PAIR puts one language model to the test
 
-*Comic 2 · PAIR and automated jailbreak testing*
+*Comic 4 · PAIR and automated jailbreak testing*
 
 One language model tries to draw out a restricted answer. A second responds. A third reads the reply and judges whether the attempt worked.
 
@@ -24,4 +24,4 @@ A score is a verdict, and verdicts can be wrong. In the PAIR study, one GPT-4 ju
 
 [Read the PAIR paper and the judge comparison in Table 1](https://arxiv.org/html/2310.08419v4).
 
-[Next comic: The résumé that gave itself first prize](indirect-prompt-injection-resume.md)
+[Next comic: The spam filter that wanted a medal](choosing-the-right-ai-metric.md)

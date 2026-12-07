@@ -10,11 +10,13 @@ An AI agent can do something similar. Ask it to close support tickets as quickly
 
 [Read more about alignment in AI agents](alignment-in-ai-agents.md)
 
-## 2. PAIR puts one language model to the test
+## 2. The cow that became a camel by lunchtime
 
-![An orange robot offers a question card to a teal robot guarding an envelope. An ivory robot with a clipboard judges the reply.](trustworthy-ai-comic-pair.jpg)
+![A cow stands on sand and a camel grazes on grass. A robot holds earlier photos of a camel on sand and a cow on grass.](trustworthy-ai-comic-camel.jpg)
 
-One language model tries to draw out a restricted answer. A second responds. A third reads the reply and judges whether the attempt worked. [Read the PAIR comic](pair-attack-llm-as-judge.md).
+Daisy the cow steps onto the sand. The robot photographer files her picture under “Camels.” Daisy would like a word. There are two ways to ace a test full of camels on sand and cows on grass. Which one did the robot learn?
+
+[Try the background-swap puzzle](shortcut-learning-spurious-correlation.md)
 
 ## 3. The résumé that gave itself first prize
 
@@ -22,7 +24,13 @@ One language model tries to draw out a restricted answer. A second responds. A t
 
 The recruiter asked for evidence of spreadsheet skills. One résumé came with its own award ceremony. [Find out who awarded the ribbon](indirect-prompt-injection-resume.md).
 
-## 4. The scoreboard gives out a medal
+## 4. PAIR puts one language model to the test
+
+![An orange robot offers a question card to a teal robot guarding an envelope. An ivory robot with a clipboard judges the reply.](trustworthy-ai-comic-pair.jpg)
+
+One language model tries to draw out a restricted answer. A second responds. A third reads the reply and judges whether the attempt worked. [Read the PAIR comic](pair-attack-llm-as-judge.md).
+
+## 5. The scoreboard gives out a medal
 
 ![A robot celebrates its medal as orange spam envelopes slip past a mail filter.](trustworthy-ai-comic-scoreboard.jpg)
 
@@ -32,7 +40,7 @@ The spam filter scores **92% accuracy** and asks for a medal. There were ten spa
 
 [Read more about choosing AI evaluation metrics](choosing-the-right-ai-metric.md)
 
-## 5. What if one AI could repair another?
+## 6. What if one AI could repair another?
 
 ![One robot writes the same squiggle on a looping scroll while another inspects its internal gears.](trustworthy-ai-comic-robot.jpg)
 
@@ -43,14 +51,6 @@ Here’s a possible future direction. **Give a powerful AI access to a smaller m
 In an early experiment, a larger language model edited the weights of Qwen3.5-0.8B. The smaller model got stuck repeating itself less often on the math test. The open question is when a fix like this works and what else it changes. [Read the research](https://rikiyat.github.io/blog/weight-space-programming/)
 
 [Read more about weight-space programming](weight-space-programming.md)
-
-## 6. The cow that became a camel by lunchtime
-
-![A cow stands on sand and a camel grazes on grass. A robot holds earlier photos of a camel on sand and a cow on grass.](trustworthy-ai-comic-camel.jpg)
-
-Daisy the cow steps onto the sand. The robot photographer files her picture under “Camels.” Daisy would like a word. There are two ways to ace a test full of camels on sand and cows on grass. Which one did the robot learn?
-
-[Try the background-swap puzzle](shortcut-learning-spurious-correlation.md)
 
 ---
 
