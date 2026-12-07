@@ -19,4 +19,4 @@ The AI says a cat can help a library get its books back. The librarian has one q
 <p>“But I checked the link!” says Dev. The librarian hands him a pen. <strong>“Good. Can you underline the part about late books?”</strong></p>
 <p>Biscuit’s story is made up. Researchers have caught ChatGPT giving people made-up papers, too. <a href="https://doi.org/10.1038/s41598-023-41032-5">Read their study</a>.</p>
 
-[Next comic: One Smudge, Two Predictions](imagenet-lc-localized-image-corruption.md)
+[Next comic: The Rock That Blinked](imagenet-lc-localized-image-corruption.md)

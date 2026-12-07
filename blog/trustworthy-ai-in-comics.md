@@ -58,11 +58,11 @@ In an early experiment, a larger language model edited the weights of Qwen3.5-0.
 
 The AI says a cat can help a library get its books back. The librarian has one question. “Where does it say that?” [Read the comic](ai-hallucinations-citations-rag.md).
 
-## 8. One Smudge, Two Predictions
+## 8. The Rock That Blinked
 
-![A robot cleans its camera while a red bike waits for its photo.](trustworthy-ai-comic-bicycle.jpg)
+![A little bird sits on a rock beside a robot looking the other way with binoculars.](trustworthy-ai-comic-bird.jpg)
 
-One bike. One blurry spot. Move it from the sky to the front wheel. Would an AI still see a bike? [Read the comic](imagenet-lc-localized-image-corruption.md).
+A robot goes birdwatching. It counts three rocks. Then one of them blinks. [Read the comic](imagenet-lc-localized-image-corruption.md).
 
 ---
 

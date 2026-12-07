@@ -1,77 +1,25 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ImageNet-LC explained: why the location of image blur matters | Sanchit Gupta</title>
-<meta name="description" content="Move a blurry spot from the sky to a bike wheel. See how the clues change and how ImageNet-LC tests whether AI can still spot an object."><link rel="canonical" href="https://cssanchit.github.io/cssanchit/blog/imagenet-lc-localized-image-corruption.html">
-<meta property="og:type" content="article"><meta property="og:title" content="ImageNet-LC explained: why the location of image blur matters | Sanchit Gupta"><meta property="og:description" content="Move a blurry spot from the sky to a bike wheel. See how the clues change and how ImageNet-LC tests whether AI can still spot an object."><meta property="og:url" content="https://cssanchit.github.io/cssanchit/blog/imagenet-lc-localized-image-corruption.html"><meta property="og:image" content="https://cssanchit.github.io/cssanchit/blog/trustworthy-ai-comic-bicycle.jpg"><meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "url": "https://cssanchit.github.io/cssanchit/blog/imagenet-lc-localized-image-corruption.html", "headline": "One Smudge, Two Predictions", "description": "Move a blurry spot from the sky to a bike wheel. See how the clues change and how ImageNet-LC tests whether AI can still spot an object.", "author": {"@type": "Person", "name": "Sanchit Gupta", "url": "https://github.com/cssanchit"}, "image": "https://cssanchit.github.io/cssanchit/blog/trustworthy-ai-comic-bicycle.jpg", "inLanguage": "en"}</script><link rel="stylesheet" href="../comic.css"><style>
-.bike-lab{min-inline-size:0;margin:1.5rem 0;padding:1rem;border:1px solid #a6b1a5;border-radius:6px;background:#fbf8ef;color:#203637}
-.bike-lab legend{padding:0 .35rem;font-weight:700}
-.bike-lab .bike-choice{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
-.bike-lab label{display:inline-block;cursor:pointer;min-height:44px;box-sizing:border-box;margin:0 .3rem .8rem 0;padding:.42rem .85rem;border:1px solid #617571;border-radius:4px;background:white;color:#23403b;font:600 .97rem/1.8 system-ui,sans-serif}
-.bike-lab .bike-choice:checked+label{background:#185d51;color:white;border-color:#185d51}
-.bike-lab .bike-choice:focus-visible+label{outline:3px solid #b84617;outline-offset:3px}
-.bike-lab svg{display:block;width:100%;height:auto;border:1px solid #304545;box-sizing:border-box}
-.bike-lab .bike-wheel-blur{display:none}
-#bike-on-wheel:checked~svg .bike-sky-blur{display:none}
-#bike-on-wheel:checked~svg .bike-wheel-blur{display:inline}
-</style></head><body><a class="skip" href="#story">Skip to story</a><header><a class="brand" href="../index.html">Trustworthy AI <em>in Comics</em></a><a class="author" href="https://github.com/cssanchit">Sanchit Gupta</a></header><main id="story"><article><section class="intro"><div><p class="tag">Comic 8 of 8 / How AI sees pictures</p><h1>One Smudge, Two Predictions</h1><p class="dek">One bike. One blurry spot. Move it from the sky to the front wheel. Would an AI still see a bike?</p></div><img src="trustworthy-ai-comic-bicycle.jpg" alt="A robot cleans its camera while a red bike waits for its photo."></section><div class="prose"><p>“Which side is your good side?” asks the robot with the camera.</p>
-<p>“The one with both wheels,” says the bike.</p>
-<p>The robot takes a photo. There’s a blurry spot over a cloud. The bike likes the photo just fine. Then the robot moves the spot over the front wheel.</p>
-<blockquote><p>“Hey!” says the bike. “I was using that wheel.”</p></blockquote>
-<h2>Where would you put the blur?</h2>
-<p>Imagine an AI trying to name what’s in the picture. Which spot would make its job harder? Try both.</p>
-<div id="smudge-demo">
-<fieldset class="bike-lab">
-<legend>Move the blurry spot</legend>
-<input class="bike-choice" id="bike-on-sky" name="bike-blur-position" type="radio" value="sky" checked><label for="bike-on-sky">Over the sky</label>
-<input class="bike-choice" id="bike-on-wheel" name="bike-blur-position" type="radio" value="wheel"><label for="bike-on-wheel">Over the front wheel</label>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 355" role="img" aria-labelledby="bike-svg-title bike-svg-desc">
-<title id="bike-svg-title">One bicycle, two places to put a smudge</title>
-<desc id="bike-svg-desc">A dotted square shows where the blur is. Choose the sky or the front wheel. The rest of the picture stays sharp.</desc>
-<defs>
-  <pattern id="bike-sky-dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r=".85" fill="#648b85" opacity=".45"/></pattern>
-  <pattern id="bike-road-dots" width="18" height="12" patternUnits="userSpaceOnUse"><path d="M3 7l1.8-.5m7 3 1 .3" stroke="#856c51" stroke-width="1.2" opacity=".55"/></pattern>
-  <filter id="bike-smudge" filterUnits="userSpaceOnUse" x="-30" y="-30" width="780" height="415"><feGaussianBlur stdDeviation="9"/></filter>
-  <clipPath id="bike-sky-clip"><rect x="446" y="15" width="134" height="134"/></clipPath>
-  <clipPath id="bike-wheel-clip"><rect x="446" y="188" width="134" height="134"/></clipPath>
-  <g id="bike-cloud" fill="#faf3dc" stroke="#789792" stroke-width="2" stroke-linejoin="round"><path d="M0 18q6-8 20-8 3-15 21-13 8-15 26-11 13 2 17 15 18-6 27 10 13 0 17 7z"/><path d="M24 13h24m10-7h17" fill="none" stroke-width="1.2"/></g>
-  <g id="bike-wheel">
-    <circle r="63" fill="none" stroke="#293d3d" stroke-width="10"/><circle r="58" fill="none" stroke="#cbbb9e" stroke-width="2"/>
-    <g stroke="#5f6c64" stroke-width="1.8">
-      <path d="M0-58v116M-58 0H58M-41-41l82 82M-41 41l82-82M-22-54l44 108M-54-22l108 44M-54 22L54-22M-22 54L22-54"/>
-    </g><circle r="6" fill="#bec4b9" stroke="#293d3d" stroke-width="2"/>
-  </g>
-  <g id="bike-scene">
-    <rect width="720" height="355" fill="#c8e0d8"/><rect width="720" height="180" fill="url(#bike-sky-dots)"/>
-    <circle cx="125" cy="58" r="26" fill="#efb956"/>
-    <use href="#bike-cloud" transform="translate(10 90) scale(.73)"/><use href="#bike-cloud" transform="translate(427 67) scale(1.15)"/><use href="#bike-cloud" transform="translate(235 40) scale(.53)"/>
-    <path d="M0 174Q80 129 164 160T332 164Q398 142 461 164T592 163Q672 134 720 153V227H0z" fill="#93b5a1"/>
-    <path d="M0 192Q90 156 184 179T375 181Q469 153 554 182T720 173V232H0z" fill="#648e79"/>
-    <path d="M0 202Q138 191 249 199T507 199T720 194V244H0z" fill="#c5bf90"/>
-    <path d="M0 232Q162 221 339 225T720 221V355H0z" fill="#e9d3a8"/><rect y="239" width="720" height="116" fill="url(#bike-road-dots)"/>
-    <ellipse cx="371" cy="324" rx="192" ry="7" fill="#a99170" opacity=".45"/>
-    <use href="#bike-wheel" transform="translate(222 255)"/><use href="#bike-wheel" transform="translate(513 255)"/>
-    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M222 255l74-76 49 83-123-7 74-76 159 1-110 82m110-82 12 19 46 56" stroke="#203f40" stroke-width="11"/>
-      <path d="M222 255l74-76 49 83-123-7 74-76 159 1-110 82m110-82 12 19 46 56" stroke="#b64629" stroke-width="6"/>
-      <path d="M296 179l-12-24m171 25-7-25 24-13" stroke="#324644" stroke-width="7"/>
-      <path d="M470 142l18-3" stroke="#553c2f" stroke-width="8"/>
-      <path d="M263 151q15-6 39 0l-5 5h-30z" fill="#83533a" stroke="#3e3a34" stroke-width="3"/>
-      <circle cx="345" cy="262" r="11" fill="#d2aa60" stroke="#354d48" stroke-width="3"/>
-      <path d="M345 262l12 15m-2 0h11m-21-15-12-15m-7 0h10" stroke="#344742" stroke-width="4"/>
-      <path d="M448 156q47 15 43 48" stroke="#354d48" stroke-width="2"/>
-    </g>
-  </g>
-</defs>
-<use href="#bike-scene"/>
-<g class="bike-sky-blur"><g clip-path="url(#bike-sky-clip)"><use href="#bike-scene" filter="url(#bike-smudge)"/></g>
-<rect x="446" y="15" width="134" height="134" fill="none" stroke="#263c3e" stroke-width="2" stroke-dasharray="7 5"/></g>
-<g class="bike-wheel-blur"><g clip-path="url(#bike-wheel-clip)"><use href="#bike-scene" filter="url(#bike-smudge)"/></g>
-<rect x="446" y="188" width="134" height="134" fill="none" stroke="#263c3e" stroke-width="2" stroke-dasharray="7 5"/></g>
-</svg>
-</fieldset>
-</div>
-<details><summary>See what the bike thinks</summary><p>“Blur the cloud, please.” With the cloud blurred, you can still see every spoke. Blur the wheel and the spokes get fuzzy. The AI might still spot the bike from its frame or back wheel. We’d have to test it on both pictures to know.</p></details>
-<p><strong>The blur is the same size in both pictures. What it hides can change the AI’s answer.</strong></p>
-<h2>How we test this</h2>
-<p>We built a test called <strong>ImageNet-LC</strong>. First, a tool finds an object in a photo. Then we change part of the picture where the object is, for example by adding blur. We check whether an AI can still name the object. <a href="https://doi.org/10.1007/978-3-032-31397-3_26">Read our paper</a>.</p>
-<p>“One more photo?” asks the robot. “Sure,” says the bike. “Wipe the lens first.”</p>
-</div></article><nav aria-label="Continue reading"><a class="next" href="../index.html"><div><p class="tag">Back to the series</p><h2>Trustworthy AI in Comics</h2></div><span>→</span></a></nav></main><footer><a href="https://github.com/cssanchit">Sanchit Gupta on GitHub</a></footer></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Can AI see a camouflaged bird? The ImageNet-LC test | Sanchit Gupta</title>
+<meta name="description" content="Can you spot the bird on the rock? Compare the same photo before and after camouflage, and see how ImageNet-LC tests whether AI can still recognise a bird."><link rel="canonical" href="https://cssanchit.github.io/cssanchit/blog/imagenet-lc-localized-image-corruption.html">
+<meta property="og:type" content="article"><meta property="og:title" content="Can AI see a camouflaged bird? The ImageNet-LC test | Sanchit Gupta"><meta property="og:description" content="Can you spot the bird on the rock? Compare the same photo before and after camouflage, and see how ImageNet-LC tests whether AI can still recognise a bird."><meta property="og:url" content="https://cssanchit.github.io/cssanchit/blog/imagenet-lc-localized-image-corruption.html"><meta property="og:image" content="https://cssanchit.github.io/cssanchit/blog/trustworthy-ai-comic-bird.jpg"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "url": "https://cssanchit.github.io/cssanchit/blog/imagenet-lc-localized-image-corruption.html", "headline": "The Rock That Blinked", "description": "Can you spot the bird on the rock? Compare the same photo before and after camouflage, and see how ImageNet-LC tests whether AI can still recognise a bird.", "author": {"@type": "Person", "name": "Sanchit Gupta", "url": "https://github.com/cssanchit"}, "image": "https://cssanchit.github.io/cssanchit/blog/trustworthy-ai-comic-bird.jpg", "inLanguage": "en"}</script><link rel="stylesheet" href="../comic.css"><style>
+.bird-compare{min-inline-size:0;margin:1.3em 0 2em;padding:1em;border:1px solid #b9c9bd;border-radius:8px;background:#eef2e9;text-align:center}
+.bird-compare legend{padding:0 .35em;font-weight:700;color:#233d36}
+.bird-compare input{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.bird-compare label{display:inline-flex;align-items:center;min-height:44px;cursor:pointer;padding:.35em .85em;margin:.15em .15em .6em;border:1px solid #557168;border-radius:5px;color:#23413a;background:white;font-weight:650}
+.bird-compare input:checked+label{color:white;background:#155a4c}.bird-compare input:focus-visible+label{outline:3px solid #aa411c;outline-offset:3px}
+.bird-compare figure{margin:.35em auto;max-width:20rem}.bird-compare img{display:block;width:min(100%,12rem);height:auto;aspect-ratio:168/206;object-fit:fill;background:#253335;margin:auto;border:2px solid #233d36}
+.bird-compare figcaption{margin:.5em 0 0;font-size:.94em;line-height:1.4}
+.bird-compare .bird-clean{display:none}#view-original:checked~.bird-camo{display:none}#view-original:checked~.bird-clean{display:block}
+</style></head><body><a class="skip" href="#story">Skip to story</a><header><a class="brand" href="../index.html">Trustworthy AI <em>in Comics</em></a><a class="author" href="https://github.com/cssanchit">Sanchit Gupta</a></header><main id="story"><article><section class="intro"><div><p class="tag">Comic 8 of 8 / How AI sees pictures</p><h1>The Rock That Blinked</h1><p class="dek">A robot goes birdwatching. It counts three rocks. Then one of them blinks.</p></div><img src="trustworthy-ai-comic-bird.jpg" alt="A little bird sits on a rock beside a robot looking the other way with binoculars."></section><div class="prose"><blockquote><p>“Did that rock just blink?” asks the robot.</p><p>“Twice,” says the bird.</p></blockquote>
+<h2>Can you spot the bird?</h2>
+<p>Start with the camouflage photo. Guess where the bird is, then switch to the original. Look at its head and back. What helped you see it?</p><div id="smudge-demo"><fieldset class="bird-compare" id="spot-the-bird"><legend>Choose a photo</legend>
+<input id="view-camo" name="bird-photo" type="radio" checked><label for="view-camo">With camouflage</label>
+<input id="view-original" name="bird-photo" type="radio"><label for="view-original">Original photo</label>
+<figure class="bird-camo"><img src="imagenet-lc-bird-camouflage.png" alt="The area around the bird blends into the water and rock."><figcaption>With camouflage. Where would you point?</figcaption></figure>
+<figure class="bird-clean"><img src="imagenet-lc-bird-original.png" alt="A small bird stands on a rock. Its pale head and dark wing stand out."><figcaption>Original photo. Now look in the same spot again.</figcaption></figure>
+</fieldset></div><h2>Would an AI still call it a bird?</h2>
+<p>In the original photo, the bird stands out against the water and rock. In the edited photo, its colours and markings blend into the scene. <strong>The bird is in the same place. The clues that help you see it are harder to find.</strong></p>
+<p>That’s one test in <strong>ImageNet-LC</strong>. First, a tool draws a box around the bird in the original photo. We add camouflage inside that box and leave the rest of the photo alone. Then we ask an AI to name what’s in each picture. Can it still get the bird right?</p>
+<p>We tried this with many photos and 12 AI models. A model called <strong>DeiT</strong> made the fewest mistakes on the camouflage test.</p>
+<p>The robot makes a note for its next trip. “Count the rocks. Wait for a blink. Count again.”</p>
+<p>These two photos come from the ImageNet-LC paper. <a href="https://doi.org/10.1007/978-3-032-31397-3_26">Read the paper</a> · <a href="https://www.kaggle.com/datasets/sanchitgupta10/imagenet-pc">Explore the dataset</a>.</p></div></article><nav aria-label="Continue reading"><a class="next" href="../index.html"><div><p class="tag">Back to the series</p><h2>Trustworthy AI in Comics</h2></div><span>→</span></a></nav></main><footer><a href="https://github.com/cssanchit">Sanchit Gupta on GitHub</a></footer></body></html>

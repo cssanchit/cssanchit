@@ -1,22 +1,26 @@
-# One Smudge, Two Predictions
+# The Rock That Blinked
 
 *Comic 8 · How AI sees pictures*
 
-One bike. One blurry spot. Move it from the sky to the front wheel. Would an AI still see a bike?
+A robot goes birdwatching. It counts three rocks. Then one of them blinks.
 
-![A robot cleans its camera while a red bike waits for its photo.](trustworthy-ai-comic-bicycle.jpg)
+![A little bird sits on a rock beside a robot looking the other way with binoculars.](trustworthy-ai-comic-bird.jpg)
 
-<p>“Which side is your good side?” asks the robot with the camera.</p>
-<p>“The one with both wheels,” says the bike.</p>
-<p>The robot takes a photo. There’s a blurry spot over a cloud. The bike likes the photo just fine. Then the robot moves the spot over the front wheel.</p>
-<blockquote><p>“Hey!” says the bike. “I was using that wheel.”</p></blockquote>
-<h2>Where would you put the blur?</h2>
-<p>Imagine an AI trying to name what’s in the picture. Which spot would make its job harder? Try both.</p>
-<p><a href="https://cssanchit.github.io/cssanchit/blog/imagenet-lc-localized-image-corruption.html#smudge-demo">Try both spots in the comic</a>.</p>
-<details><summary>See what the bike thinks</summary><p>“Blur the cloud, please.” With the cloud blurred, you can still see every spoke. Blur the wheel and the spokes get fuzzy. The AI might still spot the bike from its frame or back wheel. We’d have to test it on both pictures to know.</p></details>
-<p><strong>The blur is the same size in both pictures. What it hides can change the AI’s answer.</strong></p>
-<h2>How we test this</h2>
-<p>We built a test called <strong>ImageNet-LC</strong>. First, a tool finds an object in a photo. Then we change part of the picture where the object is, for example by adding blur. We check whether an AI can still name the object. <a href="https://doi.org/10.1007/978-3-032-31397-3_26">Read our paper</a>.</p>
-<p>“One more photo?” asks the robot. “Sure,” says the bike. “Wipe the lens first.”</p>
+<blockquote><p>“Did that rock just blink?” asks the robot.</p><p>“Twice,” says the bird.</p></blockquote>
+<h2>Can you spot the bird?</h2>
+<p>Start with the camouflage photo. Guess where the bird is, then switch to the original. Look at its head and back. What helped you see it?</p>
+
+![The edited bird photo with camouflage](imagenet-lc-bird-camouflage.png)
+
+<details><summary>Show the original photo</summary><p><img src="imagenet-lc-bird-original.png" alt="A small bird stands on a rock. Its pale head and dark wing stand out."></p></details>
+
+[Switch between both photos](https://cssanchit.github.io/cssanchit/blog/imagenet-lc-localized-image-corruption.html#spot-the-bird).
+
+<h2>Would an AI still call it a bird?</h2>
+<p>In the original photo, the bird stands out against the water and rock. In the edited photo, its colours and markings blend into the scene. <strong>The bird is in the same place. The clues that help you see it are harder to find.</strong></p>
+<p>That’s one test in <strong>ImageNet-LC</strong>. First, a tool draws a box around the bird in the original photo. We add camouflage inside that box and leave the rest of the photo alone. Then we ask an AI to name what’s in each picture. Can it still get the bird right?</p>
+<p>We tried this with many photos and 12 AI models. A model called <strong>DeiT</strong> made the fewest mistakes on the camouflage test.</p>
+<p>The robot makes a note for its next trip. “Count the rocks. Wait for a blink. Count again.”</p>
+<p>These two photos come from the ImageNet-LC paper. <a href="https://doi.org/10.1007/978-3-032-31397-3_26">Read the paper</a> · <a href="https://www.kaggle.com/datasets/sanchitgupta10/imagenet-pc">Explore the dataset</a>.</p>
 
 [Browse all eight comics](trustworthy-ai-in-comics.md)
