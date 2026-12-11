@@ -8,6 +8,12 @@ I work on machine learning security, adversarial robustness, and computer vision
 >
 > **[Start the face verification project →](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-Face-Verification)**
 
+## 🎓 Student project: Generative AI and trustworthy AI
+
+> Explore Transformers, BERT, fine-tuning, safety and explainability through guided lessons and Colab experiments.
+>
+> **[Start the GenAI intern project →](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI)**
+
 ## Trustworthy AI in Comics
 
 [**The genie who took a wish literally**](https://cssanchit.github.io/cssanchit/blog/alignment-in-ai-agents.html)
