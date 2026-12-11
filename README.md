@@ -19,6 +19,12 @@ A benchmark for evaluating object-centric robustness under localized corruptions
 **REMEDII — Malware detection**  
 Research on malware detection under adversarial examples using iterative adversarial training. [Paper](https://dl.acm.org/doi/10.1007/978-3-031-80020-7_14) · [Code](https://github.com/cssanchit/REMEDII-Malware-Detection)
 
+## Student project: Face verification and adversarial attacks
+
+Looking for a 2–3 month summer or winter project? Follow this self-paced learning path to understand face verification and adversarial attacks, run hands-on experiments, and explore a research contribution.
+
+[Start the face verification project](https://github.com/cssanchit/face-verification-learning)
+
 ## Selected publications
 
 - **Improving Transferable Adversarial Attacks via Source-Separated and Mirror-Fused Objectives for Face Verification.** Accepted at ICISS 2026. [Code](https://github.com/cssanchit/face-recognition-transfer-attacks)
