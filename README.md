@@ -2,6 +2,12 @@
 
 I work on machine learning security, adversarial robustness, and computer vision. My research includes face verification, malware detection, and robustness evaluation under image corruptions.
 
+## 🎓 Student project: Face verification and adversarial attacks
+
+> **Looking for a 2–3 month summer or winter project?** Learn face verification and adversarial attacks, run hands-on experiments, and explore a research contribution at your own pace.
+>
+> **[Start the face verification project →](https://github.com/cssanchit/face-verification-learning)**
+
 ## Trustworthy AI in Comics
 
 [**The genie who took a wish literally**](https://cssanchit.github.io/cssanchit/blog/alignment-in-ai-agents.html)
@@ -18,12 +24,6 @@ A benchmark for evaluating object-centric robustness under localized corruptions
 
 **REMEDII — Malware detection**  
 Research on malware detection under adversarial examples using iterative adversarial training. [Paper](https://dl.acm.org/doi/10.1007/978-3-031-80020-7_14) · [Code](https://github.com/cssanchit/REMEDII-Malware-Detection)
-
-## Student project: Face verification and adversarial attacks
-
-Looking for a 2–3 month summer or winter project? Follow this self-paced learning path to understand face verification and adversarial attacks, run hands-on experiments, and explore a research contribution.
-
-[Start the face verification project](https://github.com/cssanchit/face-verification-learning)
 
 ## Selected publications
 
