@@ -6,7 +6,7 @@ I work on machine learning security, adversarial robustness, and computer vision
 
 > **Looking for a 2–3 month summer or winter project?** Learn face verification and adversarial attacks, run hands-on experiments, and explore a research contribution at your own pace.
 >
-> **[Start the face verification project →](https://github.com/cssanchit/face-verification-learning)**
+> **[Start the face verification project →](https://github.com/cssanchit/Intern-Project)**
 
 ## Trustworthy AI in Comics
 
