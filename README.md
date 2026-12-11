@@ -4,7 +4,7 @@ I work on machine learning security, adversarial robustness, and computer vision
 
 ## 🎓 Student project: Face verification and adversarial attacks
 
-> **Looking for a 2–3 month summer or winter project?** Learn face verification and adversarial attacks, run hands-on experiments, and explore a research contribution at your own pace.
+> A structured student project covering face verification, adversarial attacks, experimental evaluation, and an optional research contribution.
 >
 > **[Start the face verification project →](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-Face-Verification)**
 
