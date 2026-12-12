@@ -18,10 +18,6 @@ A benchmark for evaluating object-centric robustness under localized corruptions
 **REMEDII — Malware detection**  
 Research on malware detection under adversarial examples using iterative adversarial training. [Paper](https://dl.acm.org/doi/10.1007/978-3-031-80020-7_14) · [Code](https://github.com/cssanchit/REMEDII-Malware-Detection)
 
-## Trustworthy AI in Comics
-
-[The genie who took a wish literally](https://cssanchit.github.io/cssanchit/blog/alignment-in-ai-agents.html) illustrates how an AI agent can follow an instruction and still miss the intent. [Browse all eight comics](https://cssanchit.github.io/cssanchit/).
-
 ## Selected publications
 
 - **Improving Transferable Adversarial Attacks via Source-Separated and Mirror-Fused Objectives for Face Verification.** Accepted at ICISS 2026. [Code](https://github.com/cssanchit/face-recognition-transfer-attacks)
