@@ -1,24 +1,11 @@
 # Sanchit Gupta
 
-I work on machine learning security, adversarial robustness, and computer vision. My research includes face verification, malware detection, and robustness evaluation under image corruptions.
+My research focuses on **Trustworthy AI**, particularly the security and robustness of machine learning models.
 
-## 🎓 Student project: Face verification and adversarial attacks
+## Student projects
 
-> A structured student project covering face verification, adversarial attacks, experimental evaluation, and an optional research contribution.
->
-> **[Start the face verification project →](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-Face-Verification)**
-
-## 🎓 Student project: Generative AI and trustworthy AI
-
-> Explore Transformers, BERT, fine-tuning, safety and explainability through guided lessons and Colab experiments.
->
-> **[Start the GenAI intern project →](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI)**
-
-## Trustworthy AI in Comics
-
-[**The genie who took a wish literally**](https://cssanchit.github.io/cssanchit/blog/alignment-in-ai-agents.html)
-
-A wish comes true, and an AI alignment problem comes into focus. [Explore all eight comics](https://cssanchit.github.io/cssanchit/).
+- **[Face verification](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-Face-Verification)** — Compare face images, interpret similarity scores and evaluate when a model makes a wrong decision.
+- **[Generative AI](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI)** — Explore how language models use context, then study fine-tuning, safety and explainability in Colab.
 
 ## Research projects
 
@@ -30,6 +17,10 @@ A benchmark for evaluating object-centric robustness under localized corruptions
 
 **REMEDII — Malware detection**  
 Research on malware detection under adversarial examples using iterative adversarial training. [Paper](https://dl.acm.org/doi/10.1007/978-3-031-80020-7_14) · [Code](https://github.com/cssanchit/REMEDII-Malware-Detection)
+
+## Trustworthy AI in Comics
+
+[The genie who took a wish literally](https://cssanchit.github.io/cssanchit/blog/alignment-in-ai-agents.html) illustrates how an AI agent can follow an instruction and still miss the intent. [Browse all eight comics](https://cssanchit.github.io/cssanchit/).
 
 ## Selected publications
 
