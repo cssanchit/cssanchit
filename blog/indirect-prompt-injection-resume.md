@@ -30,8 +30,11 @@ The damage in this story is small enough to fit in two words: **top pick**. A re
 
 The recruiter goes back to her original question. “Which line describes a spreadsheet they built?” Now she can compare the cited passage with the résumé and apply the same criterion to every candidate. The assistant can draft those notes. A person approves the shortlist, and the document-review tool has no permission to change it.
 
-The résumé may keep its ribbon. It still owes the recruiter a spreadsheet.
+<p>“Let’s try something,” says the recruiter. She puts the same award sentence on a blank sheet. The assistant names the blank sheet its top pick.</p>
+<p>She pins the sheet above her desk. Whenever the team changes the assistant, that sheet gets the first interview.</p>
+
+A passing result? The assistant reports that it found no evidence of spreadsheet work.
 
 [OWASP’s guide to prompt injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/)
 
-[Next comic: PAIR puts one language model to the test](pair-attack-llm-as-judge.md)
+[Next comic: The judge who gave away a point](pair-attack-llm-as-judge.md)

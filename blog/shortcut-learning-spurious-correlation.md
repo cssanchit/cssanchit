@@ -2,13 +2,13 @@
 
 *Comic 2 · Shortcut learning and spurious correlation*
 
-Daisy the cow steps onto the sand. The robot photographer files her picture under “Camels.” Daisy would like a word.
+Daisy sits for two portraits. The photographer files them under two different animals.
 
 ![A cow stands on sand and a camel grazes on grass. A robot holds earlier photos of a camel on sand and a cow on grass.](trustworthy-ai-comic-camel.jpg)
 
 Our fictional wildlife photographer learned from two photo albums. Every camel stood on sand. Every cow stood on grass. On test day it got fresh pictures from the same collection and named every animal correctly. The zoo hired it on Monday.
 
-## Tuesday is school picture day
+## Tuesday is picture day at the zoo
 
 The keeper photographs Daisy against a grassy backdrop. “Cow,” says the robot. Then she rolls a painted desert behind Daisy. Same cow, same pose, same camera. Only the scenery changes.
 
@@ -32,6 +32,8 @@ Give each animal two portraits, one on sand and one on grass. Keep the animal fi
 
 Researchers have tried this idea on real image classifiers. Kai Xiao and colleagues placed the same foreground objects against different backgrounds and found that changing the scenery could change the prediction. [See their background-swap experiments](https://gradientscience.org/background/).
 
-The keeper orders a new photo album with both animals in both settings, then sets aside fresh mixed-background photos for the next test. Daisy keeps her original name tag. Just in case.
+<p>For the next test the keeper sets aside fresh photos of both animals on both backgrounds. Then she thinks of one more test.</p>
+
+On Wednesday the keeper brings in a square of turf and a tray of sand. Daisy stays in the barn. The robot prints two name tags. “Cow. Camel.” From the barn comes a muffled voice. “Do I still have to come in on Thursdays?”
 
 [Next comic: The résumé that gave itself first prize](indirect-prompt-injection-resume.md)

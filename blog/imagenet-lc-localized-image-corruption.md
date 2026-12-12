@@ -1,4 +1,4 @@
-# The Rock That Blinked
+# The rock that blinked
 
 *Comic 8 · How AI sees pictures*
 
@@ -20,6 +20,9 @@ A robot goes birdwatching. It counts three rocks. Then one of them blinks.
 <p>In the original photo, the bird stands out against the water and rock. In the edited photo, its colours and markings blend into the scene. <strong>The bird is in the same place. The clues that help you see it are harder to find.</strong></p>
 <p>That’s one test in <strong>ImageNet-LC</strong>. First, a tool draws a box around the bird in the original photo. We add camouflage inside that box and leave the rest of the photo alone. Then we ask an AI to name what’s in each picture. Can it still get the bird right?</p>
 <p>We tried this with many photos and 12 AI models. A model called <strong>DeiT</strong> made the fewest mistakes on the camouflage test.</p>
+<p>Remember Daisy the cow? In her portraits we changed the scenery and kept the animal fixed. Here we kept the scenery outside the box fixed and changed the clues inside it. If a model gets both pictures wrong, can we blame the camouflage?</p>
+<details><summary>Check the original first</summary><p>Only a correct answer on the original followed by a wrong answer on the edited photo shows a new mistake on this pair. Count those changes across many pairs to see how often the model loses a correct answer.</p></details>
+
 <p>The robot makes a note for its next trip. “Count the rocks. Wait for a blink. Count again.”</p>
 <p>These two photos come from the ImageNet-LC paper. <a href="https://doi.org/10.1007/978-3-032-31397-3_26">Read the paper</a> · <a href="https://www.kaggle.com/datasets/sanchitgupta10/imagenet-pc">Explore the dataset</a>.</p>
 

@@ -21,9 +21,9 @@ Those four counts make up a **confusion matrix**. The filter’s medal is for **
 
 ## Precision and recall start in different places
 
-**For precision, open the spam folder.** You have four emails in front of you. Three belong there. When the filter flags an email, how often is it right? **3 out of 4 = 75% precision.** A careful detective asks a similar question about the people they accuse.
+**For precision, open the spam folder.** You have four emails in front of you. Three belong there. When the filter flags an email, how often is it right? **3 out of 4 = 75% precision.**
 
-**For recall, follow the ten spam emails.** Three ended up in the spam folder. Seven got away. Of all the spam that arrived, how much did the filter catch? **3 out of 10 = 30% recall.** Picture a net in a pond. To judge the catch, you have to count the fish that escaped, too.
+**For recall, follow the ten spam emails.** Three ended up in the spam folder. Seven got away. Of all the spam that arrived, how much did the filter catch? **3 out of 10 = 30% recall.**
 
 The same three emails count as successes both times. What changes is the group you start counting from.
 
@@ -33,12 +33,16 @@ Suppose you’re waiting for a job offer. You might care most about what happens
 
 **F1** combines precision and recall in a way that gives the lower score more influence. Technically, it’s their harmonic mean. With 75% precision and 30% recall, this filter scores **about 43% on F1**. You can see why the robot led with accuracy.
 
-## Which metric would you ask for?
+## Did the filter earn its medal?
 
-Imagine a screening exercise with ten infected people. The system flags two people, both of whom are infected. **Precision is 100%. Recall is 20%.** If the goal is to find infections, eight people who needed follow-up slipped through.
+A second contestant rolls up to the podium. It’s an empty cardboard box marked “Inbox”. Every email goes straight in. How many of the same 100 messages does the box get right?
 
-Back at the inbox, ask what costs more in your situation. Fishing a job offer out of the spam folder? Start with precision and the false positive rate. Clearing scams out of the inbox? Start with recall. Then check both kinds of error at the setting you plan to use. [Google’s guide to classification metrics](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall)
+<details><summary>Check the cardboard box’s score</summary><p>The box delivers all 90 genuine emails and catches zero spam. It scores 90% accuracy. The robot caught three spam messages but misplaced one genuine email, so it beat the box by just two correct decisions.</p></details>
+
+“Where’s my invitation to the medal ceremony?” asks the robot.
+
+It was the one genuine email in the spam folder. [Google’s guide to classification metrics](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall)
 
 We’ve caught the mistake. Could a bigger AI fix a smaller model by changing its weights directly? [Read about weight-space programming](weight-space-programming.md)
 
-[Back to The Genie, the Scoreboard, and the Robot](trustworthy-ai-in-comics.md)
+[Browse all eight comics](trustworthy-ai-in-comics.md)

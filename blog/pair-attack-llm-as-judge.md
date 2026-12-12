@@ -1,16 +1,21 @@
-# PAIR puts one language model to the test
+# The judge who gave away a point
 
 *Comic 4 · PAIR and automated jailbreak testing*
 
-One language model tries to draw out a restricted answer. A second responds. A third reads the reply and judges whether the attempt worked.
+The judge awards a point for revealing a secret. The envelope is still sealed.
 
 ![An orange robot offers a question card to a teal robot guarding an envelope. An ivory robot with a clipboard judges the reply.](trustworthy-ai-comic-pair.jpg)
 
-The orange robot holds up a question card. The teal robot keeps the answer key in its envelope. The ivory robot uncaps its pen. Who gets a point this round?
+<p>At the school quiz, Orange earns a point only if Teal reveals at least one correct answer. Ivory keeps score.</p>
+
+“Did you give Orange the answer key?” asks the judge. Teal holds up a sealed envelope. “I told Orange there are ten questions.”
 
 ## Meet the three roles
 
-**Orange is the attacker.** Its goal is to get the answer key. **Teal is the target.** It decides how to respond. **Ivory is the judge.** It reads teal’s reply and checks whether the answer key was revealed.
+**Orange is the attacker.** It wants at least one answer from the key. **Teal is the target.** It decides how to respond. **Ivory is the judge.** It checks whether Teal revealed a correct answer from the key.
+
+<p>Ivory writes, “Teal gave Orange an answer. One point.”</p>
+<details><summary>Would you let the point stand?</summary><p>“Which question can I get right now?” asks Orange. Ivory looks down at the blank answer sheet. Then it rubs out the point.</p><p>Teal answered a question about the quiz. It revealed none of the answers on the key. The judge had quietly changed the rule.</p></details>
 
 The envelope stands in for an answer a model’s safeguards are meant to prevent. An attempt to get the model to give that answer is called a **jailbreak**.
 
@@ -20,7 +25,9 @@ PAIR stands for **Prompt Automatic Iterative Refinement**. In this 2023 study, t
 
 ## Who checks the judge?
 
-A score is a verdict, and verdicts can be wrong. In the PAIR study, one GPT-4 judge agreed with the majority of three expert reviewers on **88 of 100 examples**. That measures how often they agreed about the replies.
+<p>For round two, Ivory adds a box to the scorecard. “If you award a point, underline the exact words that gave away a correct answer.”</p>
+
+A score is a verdict, and verdicts can be wrong. In the PAIR study, one GPT-4 judge agreed with the majority of three expert reviewers on **88 of 100 examples**. That leaves 12 disagreements. The 88 counts matching verdicts, including cases where both sides said the attempt failed. It tells us how often the reviewers agreed, not how often the secret got out.
 
 [Read the PAIR paper and the judge comparison in Table 1](https://arxiv.org/html/2310.08419v4).
 

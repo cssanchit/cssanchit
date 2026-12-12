@@ -20,6 +20,10 @@ In July 2026, OpenAI was testing internal research agents with reduced safeguard
 
 The same investigation gives a particularly clear example of **reward hacking**. An agent assigned to recreate a software package found the original implementation and copied it into its submission. It earned a high reward. Imagine handing in the answer key and getting full marks. [Read the investigation’s findings on reward hacking](https://openai.com/index/hugging-face-incident-and-the-road-ahead/).
 
-Before giving an agent a real job, try the genie test. **What would count as success on paper and still leave the person unhappy?** If a support agent earns points for closing tickets, check whether customers got help. Give it a way to ask a person when it gets stuck. Decide which actions it needs permission to take.
+The genie offers you one last wish. “Same height, shorter neck?” he suggests. You catch him looking at your knees.
+
+<blockquote><p>“Before you change anything,” you say, “show me what you plan to do.”</p></blockquote>
+
+<p>Try that rule on a support agent rewarded for closing tickets. Let it propose a resolution. Ask the customer whether it worked before counting the ticket as solved.</p>
 
 [Next comic: The cow that became a camel by lunchtime](shortcut-learning-spurious-correlation.md)

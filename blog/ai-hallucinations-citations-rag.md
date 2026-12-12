@@ -1,4 +1,4 @@
-# The Paper That Nobody Wrote
+# The paper that nobody wrote
 
 *Comic 7 · Checking AI answers*
 
@@ -17,6 +17,8 @@ The AI says a cat can help a library get its books back. The librarian has one q
 <details><summary>Would you give Biscuit the job?</summary><p>The report counts new cards. It says nothing about late books. Biscuit does have one thing for his job application now. A photo.</p></details>
 <p>When an AI looks up documents and uses them to answer, that’s called <strong>RAG</strong> (retrieval-augmented generation). It can find the right page and still read it wrong.</p>
 <p>“But I checked the link!” says Dev. The librarian hands him a pen. <strong>“Good. Can you underline the part about late books?”</strong></p>
+<p>Dev crosses out “cuts late returns in half” on the application. He writes the one claim he can underline. “Visited the library in May.” Biscuit signs with a paw.</p>
+
 <p>Biscuit’s story is made up. Researchers have caught ChatGPT giving people made-up papers, too. <a href="https://doi.org/10.1038/s41598-023-41032-5">Read their study</a>.</p>
 
-[Next comic: The Rock That Blinked](imagenet-lc-localized-image-corruption.md)
+[Next comic: The rock that blinked](imagenet-lc-localized-image-corruption.md)

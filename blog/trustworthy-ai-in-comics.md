@@ -14,7 +14,7 @@ An AI agent can do something similar. Ask it to close support tickets as quickly
 
 ![A cow stands on sand and a camel grazes on grass. A robot holds earlier photos of a camel on sand and a cow on grass.](trustworthy-ai-comic-camel.jpg)
 
-Daisy the cow steps onto the sand. The robot photographer files her picture under “Camels.” Daisy would like a word. There are two ways to ace a test full of camels on sand and cows on grass. Which one did the robot learn?
+Daisy sits for two portraits. The photographer files them under two different animals. There are two ways to ace a test full of camels on sand and cows on grass. Which one did the robot learn?
 
 [Try the background-swap puzzle](shortcut-learning-spurious-correlation.md)
 
@@ -24,11 +24,11 @@ Daisy the cow steps onto the sand. The robot photographer files her picture unde
 
 The recruiter asked for evidence of spreadsheet skills. One résumé came with its own award ceremony. [Find out who awarded the ribbon](indirect-prompt-injection-resume.md).
 
-## 4. PAIR puts one language model to the test
+## 4. The judge who gave away a point
 
 ![An orange robot offers a question card to a teal robot guarding an envelope. An ivory robot with a clipboard judges the reply.](trustworthy-ai-comic-pair.jpg)
 
-One language model tries to draw out a restricted answer. A second responds. A third reads the reply and judges whether the attempt worked. [Read the PAIR comic](pair-attack-llm-as-judge.md).
+The judge awards a point for revealing a secret. The envelope is still sealed. [Read the PAIR comic](pair-attack-llm-as-judge.md).
 
 ## 5. The scoreboard gives out a medal
 
@@ -52,13 +52,13 @@ In an early experiment, a larger language model edited the weights of Qwen3.5-0.
 
 [Read more about weight-space programming](weight-space-programming.md)
 
-## 7. The Paper That Nobody Wrote
+## 7. The paper that nobody wrote
 
 ![A librarian holds a big yellow pen. A robot carries a list of papers so long it spills onto the floor.](trustworthy-ai-comic-library.jpg)
 
 The AI says a cat can help a library get its books back. The librarian has one question. “Where does it say that?” [Read the comic](ai-hallucinations-citations-rag.md).
 
-## 8. The Rock That Blinked
+## 8. The rock that blinked
 
 ![A little bird sits on a rock beside a robot looking the other way with binoculars.](trustworthy-ai-comic-bird.jpg)
 

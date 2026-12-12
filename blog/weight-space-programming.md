@@ -23,8 +23,12 @@ How would you score the repair? A model that blurts out “seven” every time a
 
 The same team tried editing another small model, Gemma 3 270M. It usually finished its answers but made arithmetic and algebra mistakes. Its maths score barely moved. [See both results](https://rikiyat.github.io/blog/weight-space-programming/)
 
-## Could a larger AI repair smaller ones?
+## What would you test before signing the repair slip?
 
-That’s a possible future direction. An engineer could show a larger model a recurring failure, ask it to edit the smaller model’s weights, and test the result. The most revealing test might be a problem the little model **already gets right**. Does it still get it right after the repair?
+<p>Keep a few problems the model used to solve correctly. Mix them with new examples of the problem you wanted to fix. Score both groups separately so a gain on one cannot hide a loss on the other.</p>
 
-[Next comic: The Paper That Nobody Wrote](ai-hallucinations-citations-rag.md)
+<p>Back in the imaginary repair shop, the mechanic gives the robot two sums. It used to get the first one right. On the second, it used to run out of paper.</p>
+
+“I finished both!” says the robot. “You did,” says the mechanic. “And you got the hard one right. But since when is two plus two five?” She reaches for the repair slip. “Let me double-check.”
+
+[Next comic: The paper that nobody wrote](ai-hallucinations-citations-rag.md)
