@@ -1,14 +1,36 @@
 # The rock that blinked
 
-*Comic 8 · How AI sees pictures*
+*Tinku, Piku & Their Robots · 8 of 8 · ImageNet-LC · Visual robustness*
 
-A robot goes birdwatching. It counts three rocks. Then one of them blinks.
+One last outing before sunset. Three rocks, two robots and a very patient bird.
 
-![A little bird sits on a rock beside a robot looking the other way with binoculars.](trustworthy-ai-comic-bird.jpg)
+[Read panel by panel](https://cssanchit.github.io/cssanchit/blog/imagenet-lc-localized-image-corruption.html)
 
-<blockquote><p>“Did that rock just blink?” asks the robot.</p><p>“Twice,” says the bird.</p></blockquote>
-<h2>Can you spot the bird?</h2>
-<p>Start with the camouflage photo. Guess where the bird is, then switch to the original. Look at its head and back. What helped you see it?</p>
+![The siblings watch GappuBot scan the lakeshore with binoculars.](art/bird.webp)
+
+**Panel 1** · The siblings watch GappuBot scan the lakeshore with binoculars.
+
+- **GappuBot** Three rocks. Zero birds.
+- **Tinku** Didi, the middle rock just blinked.
+
+**Panel 2** · A grey bird blends into a grey rock by the water.
+
+- **Piku** Are you sure?
+- **Tinku** I was. Then I blinked.
+
+**Panel 3** · Piku and Tinku compare two pictures of a bird with Tarku.
+
+- **Tarku 2.0** I made the bird blend in. Same shore. Same spot.
+- **Piku** Remember Daisy? That time we changed the scenery.
+
+**Panel 4** · A little bird lands on GappuBot’s binoculars as the siblings laugh.
+
+- **GappuBot** Still no birds.
+- **Tinku** Any changes at all?
+- **GappuBot** The binoculars are heavier.
+
+<h2>Can you find the bird?</h2>
+<p>Pick a spot in the camouflage photo. Switch to the original, then switch back. Which clue can you see now that you missed the first time?</p>
 
 ![The edited bird photo with camouflage](imagenet-lc-bird-camouflage.png)
 
@@ -16,14 +38,21 @@ A robot goes birdwatching. It counts three rocks. Then one of them blinks.
 
 [Switch between both photos](https://cssanchit.github.io/cssanchit/blog/imagenet-lc-localized-image-corruption.html#spot-the-bird).
 
-<h2>Would an AI still call it a bird?</h2>
-<p>In the original photo, the bird stands out against the water and rock. In the edited photo, its colours and markings blend into the scene. <strong>The bird is in the same place. The clues that help you see it are harder to find.</strong></p>
-<p>That’s one test in <strong>ImageNet-LC</strong>. First, a tool draws a box around the bird in the original photo. We add camouflage inside that box and leave the rest of the photo alone. Then we ask an AI to name what’s in each picture. Can it still get the bird right?</p>
-<p>We tried this with many photos and 12 AI models. A model called <strong>DeiT</strong> made the fewest mistakes on the camouflage test.</p>
-<p>Remember Daisy the cow? In her portraits we changed the scenery and kept the animal fixed. Here we kept the scenery outside the box fixed and changed the clues inside it. If a model gets both pictures wrong, can we blame the camouflage?</p>
-<details><summary>Check the original first</summary><p>Only a correct answer on the original followed by a wrong answer on the edited photo shows a new mistake on this pair. Count those changes across many pairs to see how often the model loses a correct answer.</p></details>
 
-<p>The robot makes a note for its next trip. “Count the rocks. Wait for a blink. Count again.”</p>
-<p>These two photos come from the ImageNet-LC paper. <a href="https://doi.org/10.1007/978-3-032-31397-3_26">Read the paper</a> · <a href="https://www.kaggle.com/datasets/sanchitgupta10/imagenet-pc">Explore the dataset</a>.</p>
+<p>In <strong>ImageNet-LC</strong>, a tool draws a box around the bird. We add camouflage inside that box. The rest of the picture stays fixed. In <a href="shortcut-learning-spurious-correlation.md">Daisy’s portraits</a>, the scenery changed while the cow stayed the same. Together the two tests help us ask which visual clues a model depends on.</p>
+<p>These images come from our study of 12 models. DeiT made the fewest mistakes on the camouflage test. One pair lets you see the effect for yourself. To measure it, we need many pairs.</p>
+<details>
+<summary>If the model gets both photos wrong, did camouflage cause a new mistake?</summary>
+<p>No. Count cases where a correct identification becomes wrong after the edit. Start with the photos the model got right, report how many there were, and check how often it lost the correct answer. Then try a different change to see whether the pattern holds.</p>
+</details>
+<p class="sources"><a href="https://doi.org/10.1007/978-3-032-31397-3_26">Read the ImageNet-LC paper</a> · <a href="https://www.kaggle.com/datasets/sanchitgupta10/imagenet-pc">Explore the dataset</a></p>
+<aside class="coda">
+<p class="tag">Back by the lake</p>
+<p>“I wish I could see that bird up close,” says Tinku.</p>
+<p>GappuBot reaches for his tape measure. Piku holds her breath.</p>
+<p>He puts it away. “Would you like to borrow my binoculars?”</p>
+</aside>
 
-[Browse all eight comics](trustworthy-ai-in-comics.md)
+---
+
+[Start again · The genie who took a wish literally](alignment-in-ai-agents.md) · [All stories](trustworthy-ai-in-comics.md)

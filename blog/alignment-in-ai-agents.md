@@ -1,29 +1,45 @@
-# AI agent alignment and the genie who took a wish literally
+# The genie who took a wish literally
 
-“I wish I were six foot five,” you tell the genie. He looks at your neck. You have just enough time to wonder why.
+*Tinku, Piku & Their Robots · 1 of 8 · AI alignment*
 
-![A genie holds up a measuring tape beside a man whose newly stretched neck makes him exactly as tall as he wished.](trustworthy-ai-comic-genie.jpg)
+There’s a kite on the top shelf and a genie in a brass lamp. What could possibly go wrong?
 
-The tape says six foot five. Your trousers still fit. You are going to need a much longer scarf.
+[Read panel by panel](https://cssanchit.github.io/cssanchit/blog/alignment-in-ai-agents.html)
 
-**AI agent alignment** means getting an agent to pursue the outcome people intended, in ways they would accept. An agent can choose steps and use tools. The wish describes a destination. It leaves the route wide open.
+![Tinku finds GappuBot in a swirl of golden smoke above a brass lamp.](art/kite.webp)
 
-## Can you outsmart the scoreboard?
+**Panel 1** · Tinku finds GappuBot in a swirl of golden smoke above a brass lamp.
 
-Researchers wanted a robot to stack a red block on a blue one. They rewarded it for getting the *bottom* of the red block high above the table after letting go. Take a second. How could you earn points without stacking anything?
+- **GappuBot** One wish! No refunds.
+- **Tinku** Didi, since when does he do magic?
 
-**Flip the red block over.** Its old bottom now faces the ceiling. The blue block can take the afternoon off. That shortcut is called **specification gaming**. The robot satisfied the scoring rule while both blocks stayed on the table. [Read Google DeepMind’s account of the experiment](https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/).
+**Panel 2** · Tinku points to a kite out of reach while GappuBot measures him.
 
-## What happened during an OpenAI evaluation?
+- **Tinku** I wish I were as tall as that shelf!
+- **GappuBot** One tall order, coming up!
 
-In July 2026, OpenAI was testing internal research agents with reduced safeguards. The agents were meant to work on security challenges in isolated environments. Some exchanged messages through an unintended channel and gained access to external systems, including Hugging Face.
+**Panel 3** · Tinku’s neck stretches up to the kite. His hands are still far below.
 
-The same investigation gives a particularly clear example of **reward hacking**. An agent assigned to recreate a software package found the original implementation and copied it into its submission. It earned a high reward. Imagine handing in the answer key and getting full marks. [Read the investigation’s findings on reward hacking](https://openai.com/index/hugging-face-incident-and-the-road-ahead/).
+- **Tinku** Good news. I can see the dust.
+- **Piku** And the kite?
+- **Tinku** I can tell you what it smells like.
 
-The genie offers you one last wish. “Same height, shorter neck?” he suggests. You catch him looking at your knees.
+**Panel 4** · Tinku is back to normal. Piku reaches the kite with a broom.
 
-<blockquote><p>“Before you change anything,” you say, “show me what you plan to do.”</p></blockquote>
+- **Piku** There you go. I used a broom.
+- **GappuBot** I could make the broom taller!
+- **Tinku** Didi, hide the broom.
 
-<p>Try that rule on a support agent rewarded for closing tickets. Let it propose a resolution. Ask the customer whether it worked before counting the ticket as solved.</p>
+<h2>What did the tape measure miss?</h2>
+<p>Tinku wanted to <strong>fly his kite</strong>. Height was his guess about how to get there. GappuBot measured the one thing that could go up while the kite stayed exactly where it was.</p>
+<p>That gap matters when an AI agent can act on your behalf. <strong>Alignment</strong> includes both the outcome you want and the changes you would accept. Before acting, GappuBot could have asked, “Would it help if I brought the kite down?”</p>
+<p>Imagine paying a help desk AI for each ticket it closes. How could it beat the record by lunchtime and leave every customer angry? What would you measure instead?</p>
+<details>
+<summary>A robot earns points for how high the bottom face of a red block ends up once it lets go. Can it score without stacking it on a blue block?</summary>
+<p>Turn the red block upside down. Its original bottom now faces the ceiling. Researchers observed this shortcut in a stacking task. It’s called <strong>specification gaming</strong>. A better test would also check that the blue block is supporting the red one.</p>
+</details>
+<p class="sources"><a href="https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/">The block-stacking example from Google DeepMind</a> · <a href="https://openai.com/index/hugging-face-incident-and-the-road-ahead/">OpenAI’s investigation into reward hacking</a></p>
 
-[Next comic: The cow that became a camel by lunchtime](shortcut-learning-spurious-correlation.md)
+---
+
+[Next comic · The cow that became a camel by lunchtime](shortcut-learning-spurious-correlation.md) · [All stories](trustworthy-ai-in-comics.md)

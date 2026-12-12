@@ -1,17 +1,81 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Shortcut learning in AI explained with a camel and a cow | Sanchit Gupta</title>
-<meta name="description" content="Why would an AI call a cow a camel? Swap the backgrounds to see how shortcut learning and spurious correlations can fool an image classifier."><link rel="canonical" href="https://cssanchit.github.io/cssanchit/blog/shortcut-learning-spurious-correlation.html"><meta property="og:type" content="article"><meta property="og:title" content="Shortcut learning in AI explained with a camel and a cow | Sanchit Gupta"><meta property="og:description" content="Why would an AI call a cow a camel? Swap the backgrounds to see how shortcut learning and spurious correlations can fool an image classifier."><meta property="og:url" content="https://cssanchit.github.io/cssanchit/blog/shortcut-learning-spurious-correlation.html"><meta property="og:image" content="https://cssanchit.github.io/cssanchit/blog/trustworthy-ai-comic-camel.jpg"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "url": "https://cssanchit.github.io/cssanchit/blog/shortcut-learning-spurious-correlation.html", "headline": "Shortcut learning in AI explained with a camel and a cow", "description": "An illustrated guide to weight-space programming and an early experiment in which a larger AI directly edited a smaller model\u2019s weights.", "author": {"@type": "Person", "name": "Sanchit Gupta", "url": "https://github.com/cssanchit"}, "image": "https://cssanchit.github.io/cssanchit/blog/trustworthy-ai-comic-camel.jpg", "inLanguage": "en"}</script>
-<link rel="stylesheet" href="../comic.css"></head><body><a class="skip" href="#story">Skip to story</a><header><a class="brand" href="../index.html">Trustworthy AI <em>in Comics</em></a><a class="author" href="https://github.com/cssanchit">Sanchit Gupta</a></header><main id="story"><article><section class="intro"><div><p class="tag">Comic 2 of 8 / Shortcut learning</p><h1>The cow that became a camel by lunchtime</h1><p class="dek">Daisy sits for two portraits. The photographer files them under two different animals.</p></div><img src="trustworthy-ai-comic-camel.jpg" alt="A cow stands on sand and a camel grazes on grass. A robot holds earlier photos of a camel on sand and a cow on grass."></section><div class="prose"><p>Our fictional wildlife photographer learned from two photo albums. Every camel stood on sand. Every cow stood on grass. On test day it got fresh pictures from the same collection and named every animal correctly. The zoo hired it on Monday.</p>
-<h2>Tuesday is picture day at the zoo</h2>
-<p>The keeper photographs Daisy against a grassy backdrop. “Cow,” says the robot. Then she rolls a painted desert behind Daisy. Same cow, same pose, same camera. Only the scenery changes.</p>
-<p>Your turn. If the robot has learned “sand means camel,” what will it call Daisy now? And what happens when a real camel poses in front of the grass?</p>
-<details><summary>Reveal the robot’s guesses</summary><p>“Camel,” says the robot to Daisy. “Cow,” it tells the camel. “I’ll let you explain this to the milking team,” says Daisy.</p></details>
-<h2>Two rules could pass the first test</h2>
-<p>One rule uses the animal’s shape. Another uses the scenery. Both fit every photo in those albums. The original test gave the robot no reason to choose between them.</p>
-<p>The link between sand and the label “camel” is a <strong>spurious correlation</strong> for this task. It happens to predict the label in the collection. A cow can walk onto sand and still be a cow. When a model relies on an easy cue like that and fails as conditions change, researchers call it <strong>shortcut learning</strong>.</p>
-<h2>How would you catch the shortcut?</h2>
-<p>Give each animal two portraits, one on sand and one on grass. Keep the animal fixed and change only the background. Repeat with several cows and camels. If the labels keep following the scenery, you have evidence that the background influences the model. One funny photograph is a clue. The repeated swap is the test.</p>
-<p>Researchers have tried this idea on real image classifiers. Kai Xiao and colleagues placed the same foreground objects against different backgrounds and found that changing the scenery could change the prediction. <a href="https://gradientscience.org/background/">See their background-swap experiments</a>.</p>
-<p>For the next test the keeper sets aside fresh photos of both animals on both backgrounds. Then she thinks of one more test.</p>
-
-<p>On Wednesday the keeper brings in a square of turf and a tray of sand. Daisy stays in the barn. The robot prints two name tags. “Cow. Camel.” From the barn comes a muffled voice. “Do I still have to come in on Thursdays?”</p></div></article><nav aria-label="Continue reading"><a class="next" href="indirect-prompt-injection-resume.html"><div><p class="tag">Read the next comic</p><h2>The résumé that gave itself first prize</h2></div><span>→</span></a><a class="all" href="../index.html">Browse all eight stories</a></nav></main><footer><a href="https://github.com/cssanchit">Sanchit Gupta on GitHub</a></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The cow that became a camel by lunchtime | Shortcut learning | Sanchit Gupta</title>
+<meta name="description" content="Daisy sits for two portraits. The photographer files them under two different animals.">
+<link rel="canonical" href="https://cssanchit.github.io/cssanchit/blog/shortcut-learning-spurious-correlation.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The cow that became a camel by lunchtime | Shortcut learning | Sanchit Gupta">
+<meta property="og:description" content="Daisy sits for two portraits. The photographer files them under two different animals.">
+<meta property="og:url" content="https://cssanchit.github.io/cssanchit/blog/shortcut-learning-spurious-correlation.html">
+<meta property="og:image" content="https://cssanchit.github.io/cssanchit/blog/art/daisy.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "url": "https://cssanchit.github.io/cssanchit/blog/shortcut-learning-spurious-correlation.html", "headline": "The cow that became a camel by lunchtime", "description": "Daisy sits for two portraits. The photographer files them under two different animals.", "author": {"@type": "Person", "name": "Sanchit Gupta", "url": "https://github.com/cssanchit"}, "image": "https://cssanchit.github.io/cssanchit/blog/art/daisy.webp", "inLanguage": "en"}</script>
+<link rel="stylesheet" href="../comic.css?v=rooftop1">
+</head>
+<body>
+<a class="skip" href="#story">Skip to content</a>
+<header>
+<a class="brand" href="../index.html">Trustworthy AI <em>in Comics</em></a>
+<a class="author" href="https://github.com/cssanchit">Sanchit Gupta</a>
+</header>
+<main id="story">
+<article>
+<div class="intro">
+<p class="tag">Comic 2 of 8 · Shortcut learning</p>
+<h1>The cow that became a camel by lunchtime</h1>
+<p class="dek">Daisy sits for two portraits. The photographer files them under two different animals.</p>
+</div>
+<div class="strip">
+<figure class="panel">
+<div class="frame a"><img src="art/daisy.webp" alt="Tinku and GappuBot photograph Daisy in a green field." fetchpriority="high"></div>
+<figcaption class="lines">
+<p><strong class="speaker tinku">Tinku</strong> Daisy, say cheese!</p>
+<p><strong class="speaker gappu">GappuBot</strong> Cow. One hundred per cent sure.</p>
+<p><strong class="speaker piku">Piku</strong> Hold that pose.</p>
+</figcaption>
+</figure>
+<figure class="panel">
+<div class="frame b"><img src="art/daisy.webp" alt="The siblings put a painted desert behind the same cow."></div>
+<figcaption class="lines">
+<p><strong class="speaker piku">Piku</strong> Same cow. Same camera. New backdrop.</p>
+<p><strong class="speaker tinku">Tinku</strong> Daisy, you’re on holiday.</p>
+</figcaption>
+</figure>
+<figure class="panel">
+<div class="frame c"><img src="art/daisy.webp" alt="GappuBot shows a picture of a camel to an indignant Daisy."></div>
+<figcaption class="lines">
+<p><strong class="speaker gappu">GappuBot</strong> Camel. One hundred per cent sure.</p>
+<p><strong class="speaker tinku">Tinku</strong> Didi, put the grass back before milking time.</p>
+</figcaption>
+</figure>
+<figure class="panel">
+<div class="frame d"><img src="art/daisy.webp" alt="A tray of sand and a patch of grass pose for the robot as Daisy looks on."></div>
+<figcaption class="lines">
+<p><strong class="speaker tinku">Tinku</strong> Try it without Daisy.</p>
+<p><strong class="speaker gappu">GappuBot</strong> One cow. One camel.</p>
+<p><strong class="speaker piku">Piku</strong> I think we hired a landscape photographer.</p>
+</figcaption>
+</figure>
+</div>
+<section class="prose">
+<h2>What did GappuBot learn?</h2>
+<p>In his practice albums, every cow stood on grass and every camel stood on sand. The test photos were new, but they followed the same pattern. A rule based on scenery could get every answer right.</p>
+<p>That accidental link between a background and a label is a <strong>spurious correlation</strong>. Depending on it is one form of <strong>shortcut learning</strong>. A real classifier might use both the animal and the scenery.</p>
+<details>
+<summary>Why is the second portrait a better test than the empty tray?</summary>
+<p>The empty tray is funny, but a camera forced to choose between “cow” and “camel” must give it a label. In the portraits the correct answer stays the same. Swap backgrounds for several cows and camels and count how often the prediction changes.</p>
+</details>
+<p class="sources"><a href="https://gradientscience.org/background/">Background-swap experiments by Xiao and colleagues</a></p>
+</section>
+</article>
+<nav class="continue" aria-label="Continue reading">
+<a href="../index.html#comics">← All stories</a>
+<a class="button" href="indirect-prompt-injection-resume.html"><span>Next comic →</span>First prize for a piece of paper</a>
+</nav>
+</main>
+<footer><a href="../index.html#comics">All eight comics</a><a href="https://github.com/cssanchit">Sanchit Gupta on GitHub</a></footer>
+</body>
+</html>

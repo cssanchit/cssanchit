@@ -1,48 +1,68 @@
-# Precision, recall and the spam filter that earned 92%
+# The spam filter that wanted a medal
 
-The new spam filter wants a medal. “I got 92 out of 100 emails right.”
+*Tinku, Piku & Their Robots · 5 of 8 · Precision and recall*
 
-“Great. How many of the ten spam emails did you catch?”
+GappuBot has a score of 92 out of 100. Piku has a cardboard box.
 
-“Three. Is the medal already engraved?”
+[Read panel by panel](https://cssanchit.github.io/cssanchit/blog/choosing-the-right-ai-metric.html)
 
-![A robot holds up its medal while grinning spam envelopes run past the mail filter.](trustworthy-ai-comic-scoreboard.jpg)
+![GappuBot wears a gold medal while Tinku cheers.](art/inbox.webp)
 
-## Four emails went to spam. What was in the folder?
+**Panel 1** · GappuBot wears a gold medal while Tinku cheers.
 
-Three were spam. One was a perfectly good email. Meanwhile, seven spam emails sailed into the inbox. Here’s the whole test, all 100 emails accounted for.
+- **GappuBot** Ninety-two emails sorted correctly! I accept this medal.
+- **Tinku** Who gave it to you?
+- **GappuBot** I did. Saves time.
 
-| Where the filter sent it | Actual spam | Genuine email |
-| --- | ---: | ---: |
-| Spam folder | **3** caught | **1** false alarm |
-| Inbox | **7** missed | **89** delivered |
+**Panel 2** · Piku introduces a plain cardboard box to a suspicious GappuBot.
 
-Those four counts make up a **confusion matrix**. The filter’s medal is for **accuracy**. It caught 3 spam emails and correctly delivered 89 genuine ones. That really is **92 correct out of 100**.
+- **Piku** Meet your competition. It scored ninety.
+- **Tinku** You trained a box?
 
-## Precision and recall start in different places
+**Panel 3** · Piku drops all the envelopes into the box as Tarku keeps score.
 
-**For precision, open the spam folder.** You have four emails in front of you. Three belong there. When the filter flags an email, how often is it right? **3 out of 4 = 75% precision.**
+- **Piku** It puts everything in the inbox. Ninety real emails get through.
+- **Tarku 2.0** So do all ten spam emails.
+- **GappuBot** I caught three!
 
-**For recall, follow the ten spam emails.** Three ended up in the spam folder. Seven got away. Of all the spam that arrived, how much did the filter catch? **3 out of 10 = 30% recall.**
+**Panel 4** · GappuBot fishes a fancy invitation out of the junk mail.
 
-The same three emails count as successes both times. What changes is the group you start counting from.
+- **Tinku** Didi, why didn’t we get invited to the medal ceremony?
+- **GappuBot** Found it! In my spam folder.
+- **Piku** Ah. Your fourth catch.
 
-## What about false alarms and F1?
+<h2>How did the box get so close?</h2>
+<p>The box got a head start because 90 of the 100 emails were genuine. GappuBot caught three spam messages but lost one genuine invitation. That puts him just two correct decisions ahead.</p>
+<table>
+<thead>
+<tr>
+<th>Where the filter sent it</th>
+<th style="text-align: right;">Actual spam</th>
+<th style="text-align: right;">Genuine email</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spam folder</td>
+<td style="text-align: right;"><strong>3</strong> caught</td>
+<td style="text-align: right;"><strong>1</strong> false alarm</td>
+</tr>
+<tr>
+<td>Inbox</td>
+<td style="text-align: right;"><strong>7</strong> missed</td>
+<td style="text-align: right;"><strong>89</strong> delivered</td>
+</tr>
+</tbody>
+</table>
+<p>This table is a <strong>confusion matrix</strong>. Accuracy counts the 3 caught and 89 delivered. For the next two measures, follow those same three catches into two different groups.</p>
+<p><strong>Spam folder</strong> · 3 spam messages and 1 genuine invitation.<br><strong>All spam</strong> · 3 caught and 7 missed.</p>
+<p><strong>Precision</strong> asks how many messages in the spam folder belonged there (3/4, or 75%). <strong>Recall</strong> asks how many of all the spam messages he caught (3/10, or 30%). Their harmonic mean, <strong>F1</strong>, is about 43%. The false positive rate is 1 of 90 genuine messages, about 1.1%.</p>
+<details>
+<summary>If GappuBot rescues just the invitation, which score stays at 30%?</summary>
+<p>Recall. He still catches three of ten spam emails. Precision rises to 100% because all three messages left in the spam folder belong there. Seven spam emails still get through.</p>
+</details>
+<p class="sources"><a href="https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall">Google’s guide to classification metrics</a></p>
 
-Suppose you’re waiting for a job offer. You might care most about what happens to **genuine emails**. Of the 90 that arrived, one went to spam. That makes the **false positive rate** 1 out of 90, or **about 1.1%**. The same mistake also appears in precision, where it’s one of the four flagged messages.
+---
 
-**F1** combines precision and recall in a way that gives the lower score more influence. Technically, it’s their harmonic mean. With 75% precision and 30% recall, this filter scores **about 43% on F1**. You can see why the robot led with accuracy.
-
-## Did the filter earn its medal?
-
-A second contestant rolls up to the podium. It’s an empty cardboard box marked “Inbox”. Every email goes straight in. How many of the same 100 messages does the box get right?
-
-<details><summary>Check the cardboard box’s score</summary><p>The box delivers all 90 genuine emails and catches zero spam. It scores 90% accuracy. The robot caught three spam messages but misplaced one genuine email, so it beat the box by just two correct decisions.</p></details>
-
-“Where’s my invitation to the medal ceremony?” asks the robot.
-
-It was the one genuine email in the spam folder. [Google’s guide to classification metrics](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall)
-
-We’ve caught the mistake. Could a bigger AI fix a smaller model by changing its weights directly? [Read about weight-space programming](weight-space-programming.md)
-
-[Browse all eight comics](trustworthy-ai-in-comics.md)
+[Next comic · Let me double-check](weight-space-programming.md) · [All stories](trustworthy-ai-in-comics.md)

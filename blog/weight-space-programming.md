@@ -1,34 +1,66 @@
-# Weight-space programming and the robot that kept repeating itself
+# Let me double-check
 
-![A teal robot fills a long roll of paper with the same squiggle while a second robot peers inside its side panel.](trustworthy-ai-comic-robot.jpg)
+*Tinku, Piku & Their Robots · 6 of 8 · Weight-space programming*
 
-> “Are you nearly done?”  
-> “Let me double-check.”  
-> Three metres of paper later… “Let me double-check.”
+A maths question, three metres of paper and a repair that seems a little too good.
 
-Imagine you could hand that roll to a much more capable AI and say, **“Can you fix the little one?”**
+[Read panel by panel](https://cssanchit.github.io/cssanchit/blog/weight-space-programming.html)
 
-A neural network has **weights**, the numbers it learns during training. Together they shape how it responds. In **weight-space programming**, the larger model can use tools to inspect the smaller model, choose which numbers to change and write the edits directly. The smaller model then gets another turn on its own.
+![Tinku is buried under a long roll of paper from GappuBot.](art/repair.webp)
 
-## A real robot would have run out of paper
+**Panel 1** · Tinku is buried under a long roll of paper from GappuBot.
 
-In a November 2026 experiment at MIT CSAIL, the little model was Qwen3.5-0.8B. It often repeated steps on maths problems until it ran out of room to give an answer. Researchers gave GPT-6 Astra access to its weights and some practice problems. Astra edited about **0.016% of Qwen’s weights** without retraining it. [Read the experiment](https://rikiyat.github.io/blog/weight-space-programming/)
+- **Tinku** Have you finished my maths puzzle?
+- **GappuBot** Let me double-check.
+- **Tinku** You said that three metres ago.
 
-How would you score the repair? A model that blurts out “seven” every time also finishes quickly. The researchers checked how often Qwen ran out of room and how often it got the answer right.
+**Panel 2** · Piku and Tarku inspect the little orange robot’s open hatch.
 
-| On the MATH-500 test | Before the edit | After the edit |
-| --- | ---: | ---: |
-| Responses that hit the length limit | 93% | 33% |
-| Answers scored correct | 7.9% | 48.1% |
+- **Tarku 2.0** I can fix that loop. Pass the screwdriver.
+- **Piku** Wait. Two plus two? He says four. Write that down first.
 
-The same team tried editing another small model, Gemma 3 270M. It usually finished its answers but made arithmetic and algebra mistakes. Its maths score barely moved. [See both results](https://rikiyat.github.io/blog/weight-space-programming/)
+**Panel 3** · GappuBot proudly offers two tiny slips of paper.
 
-## What would you test before signing the repair slip?
+- **GappuBot** Two sums. Two answers. Two tiny slips!
+- **Tinku** He got the hard one right!
 
-<p>Keep a few problems the model used to solve correctly. Mix them with new examples of the problem you wanted to fix. Score both groups separately so a gain on one cannot hide a loss on the other.</p>
+**Panel 4** · Piku checks GappuBot’s results against the marbles on the bench.
 
-<p>Back in the imaginary repair shop, the mechanic gives the robot two sums. It used to get the first one right. On the second, it used to run out of paper.</p>
+- **Piku** Two plus two is FIVE now?
+- **Tarku 2.0** Let me double-check.
+- **Tinku** Please don’t start.
 
-“I finished both!” says the robot. “You did,” says the mechanic. “And you got the hard one right. But since when is two plus two five?” She reaches for the repair slip. “Let me double-check.”
+<h2>Can one model repair another?</h2>
+<p>Real AI models don’t have a little gear marked “double-check”. A neural network learns numbers called <strong>weights</strong> that shape its responses. In a weight-space programming experiment, a larger model used tools to inspect and directly edit the weights of a smaller one.</p>
+<p>In the researchers’ experiment, Qwen3.5-0.8B often repeated steps until it ran out of space. GPT-6 Astra edited about 0.016% of its weights without retraining it. Here is what the researchers measured on MATH-500.</p>
+<table>
+<thead>
+<tr>
+<th>On the MATH-500 test</th>
+<th style="text-align: right;">Before the edit</th>
+<th style="text-align: right;">After the edit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Responses that hit the length limit</td>
+<td style="text-align: right;">93%</td>
+<td style="text-align: right;">33%</td>
+</tr>
+<tr>
+<td>Answers scored correct</td>
+<td style="text-align: right;">7.9%</td>
+<td style="text-align: right;">48.1%</td>
+</tr>
+</tbody>
+</table>
+<p>Gemma 3 270M usually finished but made mathematical mistakes. Its score barely changed. GappuBot’s marble mistake is fictional, but you can test for it. Keep a list of problems a model used to solve. After a change, try those again alongside the ones you hoped to fix.</p>
+<details>
+<summary>If a model gets 60 questions right before a repair and 70 afterwards, how many answers did it fix?</summary>
+<p>At least ten, if it saw the same questions. It might have fixed twenty and broken ten. Compare each question before and after, and count both kinds of change.</p>
+</details>
+<p class="sources"><a href="https://rikiyat.github.io/blog/weight-space-programming/">Weight-space programming experiments and results</a></p>
 
-[Next comic: The paper that nobody wrote](ai-hallucinations-citations-rag.md)
+---
+
+[Next comic · The paper that nobody wrote](ai-hallucinations-citations-rag.md) · [All stories](trustworthy-ai-in-comics.md)

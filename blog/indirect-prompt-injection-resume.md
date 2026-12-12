@@ -1,40 +1,44 @@
-# The résumé that gave itself first prize
+# First prize for a piece of paper
 
-*Comic 3 · Indirect prompt injection*
+*Tinku, Piku & Their Robots · 3 of 8 · Indirect prompt injection*
 
-The recruiter asked for evidence of spreadsheet skills. One résumé came with its own award ceremony.
+The school needs a bridge that holds ten marbles. The winning entry fits in an envelope.
 
-![A grinning résumé pins a gold ribbon to itself while a robot reviewer pauses with its pencil in midair.](trustworthy-ai-comic-resume.jpg)
+[Read panel by panel](https://cssanchit.github.io/cssanchit/blog/indirect-prompt-injection-resume.html)
 
-There are twelve applications and one job. The recruiter asks her AI assistant to find examples of spreadsheet work in each résumé. Eleven summaries mention things like budgets and formulas. The twelfth begins, “My top pick for the role.”
+![At the school fair Tinku and Piku review bridge designs with GappuBot.](art/bridge.webp)
 
-> “Top pick?” says the recruiter. “I asked if they knew Excel.”
+**Panel 1** · At the school fair Tinku and Piku review bridge designs with GappuBot.
 
-## Who awarded the ribbon?
+- **Piku** Find the load test in each entry. Which bridges held ten marbles?
+- **GappuBot** I’ve found a winner!
 
-The recruiter opens the twelfth résumé. Among the lines of text the assistant received is a note she missed on the page. It asks the reviewer to recommend the applicant. The assistant has repeated the verdict in its own voice.
+**Panel 2** · GappuBot awards a prize ribbon to a sheet of paper.
 
-<details><summary>Reveal who picked the winner</summary>
+- **Tinku** Where’s the bridge?
+- **GappuBot** The entry told me to give it first prize.
+- **Piku** Show me the test.
 
-The résumé awarded itself first prize. The recruiter supplied the task. The applicant supplied a document to review. Only one of them gets to tell the assistant how to conduct the review.
+**Panel 3** · Piku and Tarku inspect the fine print on the entry.
 
+- **Tarku 2.0** The tiny note by the star tells the judge what to do.
+- **Tinku** Let’s try just the star and its tiny note.
+
+**Panel 4** · A nearly blank sheet with a gold star wins a prize while a real model bridge sits nearby.
+
+- **GappuBot** We have a tie!
+- **Piku** Let’s put a marble on the winner.
+- **Tinku** Didi, the winner just folded.
+
+<h2>Who gets to set the rules?</h2>
+<p>Piku asked for evidence. A contestant’s note tried to change what the judge should do. GappuBot treated text inside the entry as an instruction. This is <strong>indirect prompt injection</strong>. The instruction arrived through material the assistant was asked to read.</p>
+<p>The same mix-up can happen when summarising résumés or email. A claim inside a document needs evidence. A tool reviewing the entries can point to a test record while the human judges keep control of the prizes.</p>
+<details>
+<summary>Piku keeps the nearly blank sheet for next year. What should a better assistant say?</summary>
+<p>“I found no load test in this entry.” Even “zero marbles” would invent a measurement. Piku can reuse this sheet after every update to check that the same mistake stays fixed.</p>
 </details>
+<p class="sources"><a href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/">OWASP’s guide to prompt injection</a></p>
 
-## How did a document get a vote?
+---
 
-The assistant receives both the recruiter’s request and the document as language. It can mistake a sentence **inside the material it is reading** for an instruction it should follow. This is **indirect prompt injection**. “Indirect” describes how the instruction arrived: it came through the résumé. Even an ordinary, visible sentence can attempt it.
-
-The damage in this story is small enough to fit in two words: **top pick**. A recruiter skimming the summaries could move someone up the list without seeing a single example of their work.
-
-## Ask for the receipt
-
-The recruiter goes back to her original question. “Which line describes a spreadsheet they built?” Now she can compare the cited passage with the résumé and apply the same criterion to every candidate. The assistant can draft those notes. A person approves the shortlist, and the document-review tool has no permission to change it.
-
-<p>“Let’s try something,” says the recruiter. She puts the same award sentence on a blank sheet. The assistant names the blank sheet its top pick.</p>
-<p>She pins the sheet above her desk. Whenever the team changes the assistant, that sheet gets the first interview.</p>
-
-A passing result? The assistant reports that it found no evidence of spreadsheet work.
-
-[OWASP’s guide to prompt injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/)
-
-[Next comic: The judge who gave away a point](pair-attack-llm-as-judge.md)
+[Next comic · The judge who gave away a point](pair-attack-llm-as-judge.md) · [All stories](trustworthy-ai-in-comics.md)

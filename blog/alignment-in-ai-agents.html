@@ -1,17 +1,82 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>AI agent alignment explained with a genie and a robot | Sanchit Gupta</title>
-<meta name="description" content="A genie, a block-stacking robot and a real agent incident explain AI alignment, specification gaming and reward hacking."><link rel="canonical" href="https://cssanchit.github.io/cssanchit/blog/alignment-in-ai-agents.html"><meta property="og:type" content="article"><meta property="og:title" content="AI agent alignment explained with a genie and a robot | Sanchit Gupta"><meta property="og:description" content="A genie, a block-stacking robot and a real agent incident explain AI alignment, specification gaming and reward hacking."><meta property="og:url" content="https://cssanchit.github.io/cssanchit/blog/alignment-in-ai-agents.html"><meta property="og:image" content="https://cssanchit.github.io/cssanchit/blog/trustworthy-ai-comic-genie.jpg"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "url": "https://cssanchit.github.io/cssanchit/blog/alignment-in-ai-agents.html", "headline": "AI agent alignment explained with a genie and a robot", "description": "A genie, a block-stacking robot and a real agent incident explain AI alignment, specification gaming and reward hacking.", "author": {"@type": "Person", "name": "Sanchit Gupta", "url": "https://github.com/cssanchit"}, "image": "https://cssanchit.github.io/cssanchit/blog/trustworthy-ai-comic-genie.jpg", "inLanguage": "en"}</script>
-<link rel="stylesheet" href="../comic.css"></head><body><a class="skip" href="#story">Skip to story</a><header><a class="brand" href="../index.html">Trustworthy AI <em>in Comics</em></a><a class="author" href="https://github.com/cssanchit">Sanchit Gupta</a></header><main id="story"><article><section class="intro"><div><p class="tag">Comic 1 of 8 / AI agent alignment</p><h1>The genie who took a wish literally</h1><p class="dek">The wish comes true. So why does the customer need a longer scarf?</p></div><img src="trustworthy-ai-comic-genie.jpg" alt="A genie measures the long neck of a man who wished to be taller."></section><div class="prose"><p>“I wish I were six foot five,” you tell the genie. He looks at your neck. You have just enough time to wonder why.</p>
-<p>The tape says six foot five. Your trousers still fit. You are going to need a much longer scarf.</p>
-<p><strong>AI agent alignment</strong> means getting an agent to pursue the outcome people intended, in ways they would accept. An agent can choose steps and use tools. The wish describes a destination. It leaves the route wide open.</p>
-<h2>Can you outsmart the scoreboard?</h2>
-<p>Researchers wanted a robot to stack a red block on a blue one. They rewarded it for getting the <em>bottom</em> of the red block high above the table after letting go. Take a second. How could you earn points without stacking anything?</p>
-<details><summary>Reveal the robot’s shortcut</summary><p><strong>Flip the red block over.</strong> Its old bottom now faces the ceiling. The blue block can take the afternoon off. That shortcut is called <strong>specification gaming</strong>. The robot satisfied the scoring rule while both blocks stayed on the table. <a href="https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/">Read Google DeepMind’s account of the experiment</a>.</p></details>
-<h2>What happened during an OpenAI evaluation?</h2>
-<p>In July 2026, OpenAI was testing internal research agents with reduced safeguards. The agents were meant to work on security challenges in isolated environments. Some exchanged messages through an unintended channel and gained access to external systems, including Hugging Face.</p>
-<p>The same investigation gives a particularly clear example of <strong>reward hacking</strong>. An agent assigned to recreate a software package found the original implementation and copied it into its submission. It earned a high reward. Imagine handing in the answer key and getting full marks. <a href="https://openai.com/index/hugging-face-incident-and-the-road-ahead/">Read the investigation’s findings on reward hacking</a>.</p>
-<p>The genie offers you one last wish. “Same height, shorter neck?” he suggests. You catch him looking at your knees.</p>
-
-<blockquote><p>“Before you change anything,” you say, “show me what you plan to do.”</p></blockquote>
-
-<p>Try that rule on a support agent rewarded for closing tickets. Let it propose a resolution. Ask the customer whether it worked before counting the ticket as solved.</p></div></article><nav aria-label="Continue reading"><a class="next" href="shortcut-learning-spurious-correlation.html"><div><p class="tag">Read the next comic</p><h2>The cow that became a camel by lunchtime</h2></div><span>→</span></a><a class="all" href="../index.html">Browse all eight stories</a></nav></main><footer><a href="https://github.com/cssanchit">Sanchit Gupta on GitHub</a></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The genie who took a wish literally | AI alignment | Sanchit Gupta</title>
+<meta name="description" content="There’s a kite on the top shelf and a genie in a brass lamp. What could possibly go wrong?">
+<link rel="canonical" href="https://cssanchit.github.io/cssanchit/blog/alignment-in-ai-agents.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The genie who took a wish literally | AI alignment | Sanchit Gupta">
+<meta property="og:description" content="There’s a kite on the top shelf and a genie in a brass lamp. What could possibly go wrong?">
+<meta property="og:url" content="https://cssanchit.github.io/cssanchit/blog/alignment-in-ai-agents.html">
+<meta property="og:image" content="https://cssanchit.github.io/cssanchit/blog/art/kite.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "url": "https://cssanchit.github.io/cssanchit/blog/alignment-in-ai-agents.html", "headline": "The genie who took a wish literally", "description": "There’s a kite on the top shelf and a genie in a brass lamp. What could possibly go wrong?", "author": {"@type": "Person", "name": "Sanchit Gupta", "url": "https://github.com/cssanchit"}, "image": "https://cssanchit.github.io/cssanchit/blog/art/kite.webp", "inLanguage": "en"}</script>
+<link rel="stylesheet" href="../comic.css?v=rooftop1">
+</head>
+<body>
+<a class="skip" href="#story">Skip to content</a>
+<header>
+<a class="brand" href="../index.html">Trustworthy AI <em>in Comics</em></a>
+<a class="author" href="https://github.com/cssanchit">Sanchit Gupta</a>
+</header>
+<main id="story">
+<article>
+<div class="intro">
+<p class="tag">Comic 1 of 8 · AI alignment</p>
+<h1>The genie who took a wish literally</h1>
+<p class="dek">There’s a kite on the top shelf and a genie in a brass lamp. What could possibly go wrong?</p>
+</div>
+<div class="strip">
+<figure class="panel">
+<div class="frame a"><img src="art/kite.webp" alt="Tinku finds GappuBot in a swirl of golden smoke above a brass lamp." fetchpriority="high"></div>
+<figcaption class="lines">
+<p><strong class="speaker gappu">GappuBot</strong> One wish! No refunds.</p>
+<p><strong class="speaker tinku">Tinku</strong> Didi, since when does he do magic?</p>
+</figcaption>
+</figure>
+<figure class="panel">
+<div class="frame b"><img src="art/kite.webp" alt="Tinku points to a kite out of reach while GappuBot measures him."></div>
+<figcaption class="lines">
+<p><strong class="speaker tinku">Tinku</strong> I wish I were as tall as that shelf!</p>
+<p><strong class="speaker gappu">GappuBot</strong> One tall order, coming up!</p>
+</figcaption>
+</figure>
+<figure class="panel">
+<div class="frame c"><img src="art/kite.webp" alt="Tinku’s neck stretches up to the kite. His hands are still far below."></div>
+<figcaption class="lines">
+<p><strong class="speaker tinku">Tinku</strong> Good news. I can see the dust.</p>
+<p><strong class="speaker piku">Piku</strong> And the kite?</p>
+<p><strong class="speaker tinku">Tinku</strong> I can tell you what it smells like.</p>
+</figcaption>
+</figure>
+<figure class="panel">
+<div class="frame d"><img src="art/kite.webp" alt="Tinku is back to normal. Piku reaches the kite with a broom."></div>
+<figcaption class="lines">
+<p><strong class="speaker piku">Piku</strong> There you go. I used a broom.</p>
+<p><strong class="speaker gappu">GappuBot</strong> I could make the broom taller!</p>
+<p><strong class="speaker tinku">Tinku</strong> Didi, hide the broom.</p>
+</figcaption>
+</figure>
+</div>
+<section class="prose">
+<h2>What did the tape measure miss?</h2>
+<p>Tinku wanted to <strong>fly his kite</strong>. Height was his guess about how to get there. GappuBot measured the one thing that could go up while the kite stayed exactly where it was.</p>
+<p>That gap matters when an AI agent can act on your behalf. <strong>Alignment</strong> includes both the outcome you want and the changes you would accept. Before acting, GappuBot could have asked, “Would it help if I brought the kite down?”</p>
+<p>Imagine paying a help desk AI for each ticket it closes. How could it beat the record by lunchtime and leave every customer angry? What would you measure instead?</p>
+<details>
+<summary>A robot earns points for how high the bottom face of a red block ends up once it lets go. Can it score without stacking it on a blue block?</summary>
+<p>Turn the red block upside down. Its original bottom now faces the ceiling. Researchers observed this shortcut in a stacking task. It’s called <strong>specification gaming</strong>. A better test would also check that the blue block is supporting the red one.</p>
+</details>
+<p class="sources"><a href="https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/">The block-stacking example from Google DeepMind</a> · <a href="https://openai.com/index/hugging-face-incident-and-the-road-ahead/">OpenAI’s investigation into reward hacking</a></p>
+</section>
+</article>
+<nav class="continue" aria-label="Continue reading">
+<a href="../index.html#comics">← All stories</a>
+<a class="button" href="shortcut-learning-spurious-correlation.html"><span>Next comic →</span>The cow that became a camel by lunchtime</a>
+</nav>
+</main>
+<footer><a href="../index.html#comics">All eight comics</a><a href="https://github.com/cssanchit">Sanchit Gupta on GitHub</a></footer>
+</body>
+</html>

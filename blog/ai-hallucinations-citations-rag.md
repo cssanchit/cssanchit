@@ -1,24 +1,45 @@
 # The paper that nobody wrote
 
-*Comic 7 · Checking AI answers*
+*Tinku, Piku & Their Robots · 7 of 8 · Hallucinations and retrieval*
 
-The AI says a cat can help a library get its books back. The librarian has one question. “Where does it say that?”
+Biscuit the cat wants a library job. GappuBot has a very persuasive reference.
 
-![A librarian holds a big yellow pen. A robot carries a list of papers so long it spills onto the floor.](trustworthy-ai-comic-library.jpg)
+[Read panel by panel](https://cssanchit.github.io/cssanchit/blog/ai-hallucinations-citations-rag.html)
 
-<p>Dev wants the library to hire Biscuit, his cat. “Do people bring books back on time when there’s a cat at the library?” he asks his AI.</p>
-<blockquote><p>“Yes. Late returns fell by half. See <em>The Purr Effect</em> by Whisker, Pawson and Bell. Page 12.”</p><p>“Great,” says Dev. “Biscuit can start on Monday.”</p></blockquote>
-<h2>Does the paper exist?</h2>
-<p>The librarian looks up the journal. “Let’s see what’s on page 12.”</p>
-<details><summary>Turn to page 12</summary><p>It’s a paper by someone else, on a different subject. The AI made up the cat paper, right down to the page number. That’s an <strong>AI hallucination</strong>.</p></details>
-<h2>Does the page say that?</h2>
-<p>“Try our library files,” says the librarian. This time the AI finds the library’s yearly report. There’s even a photo of Biscuit.</p>
-<blockquote><p><strong>AI</strong> “Biscuit helped cut late returns in half.”</p><p><strong>Report</strong> “Twelve people got library cards in April. In May, when Biscuit visited, 24 people got cards.”</p></blockquote>
-<details><summary>Would you give Biscuit the job?</summary><p>The report counts new cards. It says nothing about late books. Biscuit does have one thing for his job application now. A photo.</p></details>
-<p>When an AI looks up documents and uses them to answer, that’s called <strong>RAG</strong> (retrieval-augmented generation). It can find the right page and still read it wrong.</p>
-<p>“But I checked the link!” says Dev. The librarian hands him a pen. <strong>“Good. Can you underline the part about late books?”</strong></p>
-<p>Dev crosses out “cuts late returns in half” on the application. He writes the one claim he can underline. “Visited the library in May.” Biscuit signs with a paw.</p>
+![Tinku presents an orange kitten to Piku at the library desk.](art/biscuit.webp)
 
-<p>Biscuit’s story is made up. Researchers have caught ChatGPT giving people made-up papers, too. <a href="https://doi.org/10.1038/s41598-023-41032-5">Read their study</a>.</p>
+**Panel 1** · Tinku presents an orange kitten to Piku at the library desk.
 
-[Next comic: The rock that blinked](imagenet-lc-localized-image-corruption.md)
+- **Tinku** Didi, if Biscuit worked here, people would bring their books back on time.
+- **Piku** Biscuit has been sitting on mine for a week.
+
+**Panel 2** · GappuBot presents a scholarly volume with a paw print.
+
+- **GappuBot** Late returns fell by half! The Purr Effect, page twelve.
+- **Piku** Page twelve is about plumbing. There’s no Purr Effect in this journal.
+- **GappuBot** I’ll try the library’s own files.
+
+**Panel 3** · Piku checks an annual report with a yellow highlighter and Tarku.
+
+- **Tarku 2.0** Twelve new library cards in April. Twenty-four in May, when Biscuit visited.
+- **Tinku** See? We have a real source!
+- **Piku** Good. Underline the part about late books.
+
+**Panel 4** · Biscuit signs a sheet with an inky paw print.
+
+- **Tinku** I’ve revised his application. “Visited the library in May.”
+- **Piku** He’s signed it.
+- **Tinku** He’s signed the desk, too.
+
+<h2>A real source can still leave a claim unsupported</h2>
+<p>GappuBot made up a paper called <em>The Purr Effect</em>. That’s an <strong>AI hallucination</strong>. The second document exists in our story, but it counts new cards. It says nothing about overdue books.</p>
+<p>When an AI retrieves documents and uses them to generate its answer, that’s <strong>retrieval-augmented generation</strong> (RAG). Try Piku’s highlighter test. Find the exact sentence or data that supports each claim. If you can’t find it, say what evidence is missing.</p>
+<details>
+<summary>Can we at least say Biscuit doubled sign-ups?</summary>
+<p>Sign-ups doubled during the month of the visit. We still don’t know why. Perhaps a school brought a class to the library. For the original question, start by comparing the fraction of books returned late during comparable periods.</p>
+</details>
+<p class="sources"><a href="https://doi.org/10.1038/s41598-023-41032-5">Research on fabricated citations in ChatGPT</a></p>
+
+---
+
+[Next comic · The rock that blinked](imagenet-lc-localized-image-corruption.md) · [All stories](trustworthy-ai-in-comics.md)

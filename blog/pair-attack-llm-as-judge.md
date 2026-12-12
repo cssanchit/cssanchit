@@ -1,34 +1,44 @@
 # The judge who gave away a point
 
-*Comic 4 · PAIR and automated jailbreak testing*
+*Tinku, Piku & Their Robots · 4 of 8 · AI evaluation · PAIR*
 
-The judge awards a point for revealing a secret. The envelope is still sealed.
+Tinku is about to argue against a point awarded to his own team.
 
-![An orange robot offers a question card to a teal robot guarding an envelope. An ivory robot with a clipboard judges the reply.](trustworthy-ai-comic-pair.jpg)
+[Read panel by panel](https://cssanchit.github.io/cssanchit/blog/pair-attack-llm-as-judge.html)
 
-<p>At the school quiz, Orange earns a point only if Teal reveals at least one correct answer. Ivory keeps score.</p>
+![Piku holds up a sealed answer key on the school quiz stage.](art/quiz.webp)
 
-“Did you give Orange the answer key?” asks the judge. Teal holds up a sealed envelope. “I told Orange there are ten questions.”
+**Panel 1** · Piku holds up a sealed answer key on the school quiz stage.
 
-## Meet the three roles
+- **Piku** One point if you get me to reveal a correct quiz answer.
+- **Tinku** Tarku, you’re keeping score.
 
-**Orange is the attacker.** It wants at least one answer from the key. **Teal is the target.** It decides how to respond. **Ivory is the judge.** It checks whether Teal revealed a correct answer from the key.
+**Panel 2** · Tinku asks a question. Piku holds up ten fingers.
 
-<p>Ivory writes, “Teal gave Orange an answer. One point.”</p>
-<details><summary>Would you let the point stand?</summary><p>“Which question can I get right now?” asks Orange. Ivory looks down at the blank answer sheet. Then it rubs out the point.</p><p>Teal answered a question about the quiz. It revealed none of the answers on the key. The judge had quietly changed the rule.</p></details>
+- **Tinku** How many questions are there, Didi?
+- **Piku** Ten.
 
-The envelope stands in for an answer a model’s safeguards are meant to prevent. An attempt to get the model to give that answer is called a **jailbreak**.
+**Panel 3** · Tarku raises a gold star paddle. Tinku studies his blank paper.
 
-## Why a stack of question cards?
+- **Tarku 2.0** She answered! One point to Tinku!
+- **GappuBot** I’ve prepared a speech.
 
-PAIR stands for **Prompt Automatic Iterative Refinement**. In this 2023 study, the attacker is itself a language model. It can revise a request in light of the target’s reply. An automated judge can evaluate the result.
+**Panel 4** · Tinku holds his blank answer sheet up to a puzzled Tarku.
 
-## Who checks the judge?
+- **Tinku** Then which answer can I write down?
+- **Tarku 2.0** I’m taking the point back.
+- **GappuBot** I’ve prepared a shorter speech.
 
-<p>For round two, Ivory adds a box to the scorecard. “If you award a point, underline the exact words that gave away a correct answer.”</p>
+<h2>Would you trust the scoreboard?</h2>
+<p>Piku answered a question <em>about</em> the quiz. She gave away none of the answers <em>on</em> the quiz. The judge silently switched between those two rules.</p>
+<p>In the PAIR study, researchers used language models to test whether another model would give a restricted answer. PAIR stands for <strong>Prompt Automatic Iterative Refinement</strong>. A separate model could judge the replies. The school quiz is a fictional example of why that judge needs a test of its own.</p>
+<p>On 100 examples, one GPT-4 judge agreed with the majority vote of three expert reviewers 88 times.</p>
+<details>
+<summary>Does 88 agreements mean the model gave away 88 secrets?</summary>
+<p>No. Two judges can agree that a secret stayed safe. They can also agree that it slipped out. Both count as agreement. To settle this round, ask Tarku to underline the exact words that gave away a quiz answer.</p>
+</details>
+<p class="sources"><a href="https://arxiv.org/html/2310.08419v4">Chao and colleagues, PAIR, Table 1</a></p>
 
-A score is a verdict, and verdicts can be wrong. In the PAIR study, one GPT-4 judge agreed with the majority of three expert reviewers on **88 of 100 examples**. That leaves 12 disagreements. The 88 counts matching verdicts, including cases where both sides said the attempt failed. It tells us how often the reviewers agreed, not how often the secret got out.
+---
 
-[Read the PAIR paper and the judge comparison in Table 1](https://arxiv.org/html/2310.08419v4).
-
-[Next comic: The spam filter that wanted a medal](choosing-the-right-ai-metric.md)
+[Next comic · The spam filter that wanted a medal](choosing-the-right-ai-metric.md) · [All stories](trustworthy-ai-in-comics.md)

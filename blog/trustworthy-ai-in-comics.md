@@ -1,69 +1,41 @@
-# Trustworthy AI in Comics
+# Tinku, Piku & Their Robots
 
-## 1. The genie grants the wish
+*Trustworthy AI in Comics · Sanchit Gupta*
 
-![A genie measures a man whose neck has stretched after he wished to be taller.](trustworthy-ai-comic-genie.jpg)
+![Tinku, in glasses and a red shirt, opens his schoolbag on the rooftop. A tiny orange robot pops out as his older sister Piku and a teal robot investigate.](art/rooftop.webp)
 
-“I wish I were taller,” says the man. The genie stretches his neck. The measuring tape says he got his wish.
+Tinku has a wish. His big sister Piku has a broom. GappuBot, the orange robot, grants wishes. Tarku 2.0, the teal one, checks the results. Can you catch a mistake before they do?
 
-An AI agent can do something similar. Ask it to close support tickets as quickly as possible and it might close them before anyone’s problem is fixed. That’s an **alignment problem**. The assigned goal leaves out something we actually care about.
+[Read the illustrated series](https://cssanchit.github.io/cssanchit/)
 
-[Read more about alignment in AI agents](alignment-in-ai-agents.md)
+## 1. [The genie who took a wish literally](alignment-in-ai-agents.md)
 
-## 2. The cow that became a camel by lunchtime
+**AI alignment** · There’s a kite on the top shelf and a genie in a brass lamp. What could possibly go wrong?
 
-![A cow stands on sand and a camel grazes on grass. A robot holds earlier photos of a camel on sand and a cow on grass.](trustworthy-ai-comic-camel.jpg)
+## 2. [The cow that became a camel by lunchtime](shortcut-learning-spurious-correlation.md)
 
-Daisy sits for two portraits. The photographer files them under two different animals. There are two ways to ace a test full of camels on sand and cows on grass. Which one did the robot learn?
+**Shortcut learning** · Daisy sits for two portraits. The photographer files them under two different animals.
 
-[Try the background-swap puzzle](shortcut-learning-spurious-correlation.md)
+## 3. [First prize for a piece of paper](indirect-prompt-injection-resume.md)
 
-## 3. The résumé that gave itself first prize
+**Indirect prompt injection** · The school needs a bridge that holds ten marbles. The winning entry fits in an envelope.
 
-![A grinning résumé pins a gold ribbon to itself while a robot reviewer pauses with its pencil in midair.](trustworthy-ai-comic-resume.jpg)
+## 4. [The judge who gave away a point](pair-attack-llm-as-judge.md)
 
-The recruiter asked for evidence of spreadsheet skills. One résumé came with its own award ceremony. [Find out who awarded the ribbon](indirect-prompt-injection-resume.md).
+**AI evaluation · PAIR** · Tinku is about to argue against a point awarded to his own team.
 
-## 4. The judge who gave away a point
+## 5. [The spam filter that wanted a medal](choosing-the-right-ai-metric.md)
 
-![An orange robot offers a question card to a teal robot guarding an envelope. An ivory robot with a clipboard judges the reply.](trustworthy-ai-comic-pair.jpg)
+**Precision and recall** · GappuBot has a score of 92 out of 100. Piku has a cardboard box.
 
-The judge awards a point for revealing a secret. The envelope is still sealed. [Read the PAIR comic](pair-attack-llm-as-judge.md).
+## 6. [Let me double-check](weight-space-programming.md)
 
-## 5. The scoreboard gives out a medal
+**Weight-space programming** · A maths question, three metres of paper and a repair that seems a little too good.
 
-![A robot celebrates its medal as orange spam envelopes slip past a mail filter.](trustworthy-ai-comic-scoreboard.jpg)
+## 7. [The paper that nobody wrote](ai-hallucinations-citations-rag.md)
 
-The spam filter scores **92% accuracy** and asks for a medal. There were ten spam emails in the test. Seven of them went straight to the inbox.
+**Hallucinations and retrieval** · Biscuit the cat wants a library job. GappuBot has a very persuasive reference.
 
-**Recall** asks how much of the spam we caught. **Precision** asks how much of what we flagged really was spam. Which one matters more depends on what it costs to miss spam or block a legitimate message.
+## 8. [The rock that blinked](imagenet-lc-localized-image-corruption.md)
 
-[Read more about choosing AI evaluation metrics](choosing-the-right-ai-metric.md)
-
-## 6. What if one AI could repair another?
-
-![One robot writes the same squiggle on a looping scroll while another inspects its internal gears.](trustworthy-ai-comic-robot.jpg)
-
-The little robot keeps writing the same line. The other robot opens its side panel for a look.
-
-Here’s a possible future direction. **Give a powerful AI access to a smaller model’s weights, and ask it to change some of those numbers directly.** The hope is that it can fix a specific behaviour without retraining the smaller model.
-
-In an early experiment, a larger language model edited the weights of Qwen3.5-0.8B. The smaller model got stuck repeating itself less often on the math test. The open question is when a fix like this works and what else it changes. [Read the research](https://rikiyat.github.io/blog/weight-space-programming/)
-
-[Read more about weight-space programming](weight-space-programming.md)
-
-## 7. The paper that nobody wrote
-
-![A librarian holds a big yellow pen. A robot carries a list of papers so long it spills onto the floor.](trustworthy-ai-comic-library.jpg)
-
-The AI says a cat can help a library get its books back. The librarian has one question. “Where does it say that?” [Read the comic](ai-hallucinations-citations-rag.md).
-
-## 8. The rock that blinked
-
-![A little bird sits on a rock beside a robot looking the other way with binoculars.](trustworthy-ai-comic-bird.jpg)
-
-A robot goes birdwatching. It counts three rocks. Then one of them blinks. [Read the comic](imagenet-lc-localized-image-corruption.md).
-
----
-
-The next time an AI system looks impressive, ask four questions. **What goal did we give it? What did we measure? Could a targeted edit fix the behaviour? Which clue did the model use?**
+**ImageNet-LC · Visual robustness** · One last outing before sunset. Three rocks, two robots and a very patient bird.
