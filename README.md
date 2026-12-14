@@ -42,7 +42,7 @@ ImageNet-LC measures how well classifiers recognize objects when only part of an
 
 REMEDII uses iterative adversarial training to improve malware detection under adversarial conditions.
 
-ICISS 2024 · [Code](https://github.com/cssanchit/REMEDII-Malware-Detection)
+[ICISS 2024](https://iciss.isrdc.in/2024/) · [Code](https://github.com/cssanchit/REMEDII-Malware-Detection)
 
 ### Earlier publications
 
