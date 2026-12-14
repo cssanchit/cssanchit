@@ -34,7 +34,7 @@ FaceSM combines source separation and mirror fusion to study whether adversarial
 
 ImageNet-LC measures how well classifiers recognize objects when only part of an image is corrupted.
 
-ICPR 2026 · [Code](https://github.com/muskanny/ImageNet-LC) · [Dataset](https://www.kaggle.com/datasets/sanchitgupta10/imagenet-pc)
+[ICPR 2026](https://icpr2026.org/) · [Code](https://github.com/muskanny/ImageNet-LC) · [Dataset](https://www.kaggle.com/datasets/sanchitgupta10/imagenet-pc)
 
 ### Malware detection
 
