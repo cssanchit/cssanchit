@@ -54,11 +54,8 @@ Priyansh Singh, Shashikala Tapaswi, **Sanchit Gupta**<br>
 
 [**Malware Characterization Using Windows API Call Sequences**](https://doi.org/10.13052/2245-1439.741)<br>
 **Sanchit Gupta**, Harshit Sharma, Sarvjeet Kaur<br>
-*Journal of Cyber Security and Mobility*, 2018 · [River Publishers](https://journals.riverpublishers.com/index.php/JCSANDM/article/view/5309)
-
-[**Malware Characterization Using Windows API Call Sequences**](https://doi.org/10.1007/978-3-319-49445-6_15)<br>
-**Sanchit Gupta**, Harshit Sharma, Sarvjeet Kaur<br>
-SPACE 2016 · [Springer LNCS](https://link.springer.com/chapter/10.1007/978-3-319-49445-6_15)
+*Journal of Cyber Security and Mobility*, 2018 · [River Publishers](https://journals.riverpublishers.com/index.php/JCSANDM/article/view/5309)<br>
+[SPACE 2016](https://doi.org/10.1007/978-3-319-49445-6_15) · [Springer LNCS](https://link.springer.com/chapter/10.1007/978-3-319-49445-6_15)
 
 [**Impact of Machine Learning Algorithms on Analysis of Stream Ciphers**](https://doi.org/10.1109/ICM2CS.2009.5397953)<br>
 Shri Kant, Naveen Kumar, **Sanchit Gupta**, Amit Singhal, Rachit Dhasmana<br>
