@@ -30,7 +30,7 @@ FaceSM combines source separation and mirror fusion to study whether adversarial
 
 ### Image classification robustness
 
-**[ImageNet-LC: A Benchmark for Object-Centric Robustness Under Localized Corruptions](https://link.springer.com/chapter/10.1007/978-3-032-31397-3_26)**
+**[ImageNet-LC: A Benchmark for Object-Centric Robustness Under Localized Corruptions](https://doi.org/10.1007/978-3-032-31397-3_26)**
 
 ImageNet-LC measures how well classifiers recognize objects when only part of an image is corrupted.
 
@@ -38,7 +38,7 @@ ImageNet-LC measures how well classifiers recognize objects when only part of an
 
 ### Malware detection
 
-**[REMEDII: Robust Malware Detection with Iterative and Intelligent Adversarial Training](https://dl.acm.org/doi/10.1007/978-3-031-80020-7_14)**
+**[REMEDII: Robust Malware Detection with Iterative and Intelligent Adversarial Training](https://doi.org/10.1007/978-3-031-80020-7_14)**
 
 REMEDII uses iterative adversarial training to improve malware detection under adversarial conditions.
 
@@ -46,11 +46,11 @@ REMEDII uses iterative adversarial training to improve malware detection under a
 
 ### Earlier publications
 
-- **[Characterizing and Classifying Android Malware: A High-Level Feature Approach](https://ieeexplore.ieee.org/document/10391357).** iQ-CCHESS 2023.
+- **[Characterizing and Classifying Android Malware: A High-Level Feature Approach](https://doi.org/10.1109/IQ-CCHESS56596.2023.10391357).** iQ-CCHESS 2023.
 - **[LFSR Next Bit Prediction through Deep Learning](https://doi.org/10.54060/JIEEE/002.02.022).** Journal of Informatics Electrical and Electronics Engineering, 2021.
 - **[Malware Detection in PDF and Office Documents: A Survey](https://doi.org/10.1080/19393555.2020.1723747).** Information Security Journal: A Global Perspective, 2020.
-- **[Malware Characterization Using Windows API Call Sequences](https://link.springer.com/chapter/10.1007/978-3-319-49445-6_15).** SPACE 2016 · Journal of Cyber Security and Mobility, 2018.
-- **[Impact of Machine Learning Algorithms on Analysis of Stream Ciphers](https://ieeexplore.ieee.org/document/5397953).** ICM2CS 2009.
+- **[Malware Characterization Using Windows API Call Sequences](https://doi.org/10.1007/978-3-319-49445-6_15).** SPACE 2016 · [Journal of Cyber Security and Mobility, 2018](https://doi.org/10.13052/2245-1439.741).
+- **[Impact of Machine Learning Algorithms on Analysis of Stream Ciphers](https://doi.org/10.1109/ICM2CS.2009.5397953).** ICM2CS 2009.
 
 ## Education
 
