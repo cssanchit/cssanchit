@@ -38,11 +38,9 @@ ImageNet-LC measures how well classifiers recognize objects when only part of an
 
 ### Malware detection
 
-**[REMEDII: Robust Malware Detection with Iterative and Intelligent Adversarial Training](https://doi.org/10.1007/978-3-031-80020-7_14)**
-
-REMEDII uses iterative adversarial training to improve malware detection under adversarial conditions.
-
-[ICISS 2024](https://iciss.isrdc.in/2024/) · [Code](https://github.com/cssanchit/REMEDII-Malware-Detection)
+[**REMEDII: Robust Malware Detection with Iterative and Intelligent Adversarial Training**](https://doi.org/10.1007/978-3-031-80020-7_14)<br>
+Sanchit Gupta, Vireshwar Kumar<br>
+[ICISS 2024](https://iciss.isrdc.in/2024/) · [Springer](https://link.springer.com/chapter/10.1007/978-3-031-80020-7_14) · [Code](https://github.com/cssanchit/REMEDII-Malware-Detection)
 
 ### Earlier publications
 
