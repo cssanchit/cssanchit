@@ -46,7 +46,8 @@ iQ-CCHESS 2023 · [<img src="assets/icons/paper.svg" width="16" height="16" alt=
 
 [**LFSR Next Bit Prediction through Deep Learning**](https://doi.org/10.54060/JIEEE/002.02.022)<br>
 **Sanchit Gupta**, Priyansh Singh, Noopur Shrotriya, Tanvi Baweja<br>
-*Journal of Informatics Electrical and Electronics Engineering*, 2021 · [<img src="assets/icons/paper.svg" width="16" height="16" alt="" align="absmiddle"> A2Z Journals](https://jieee.a2zjournals.com/index.php/ieee/article/view/49)
+*Journal of Informatics Electrical and Electronics Engineering*, 2021 · [<img src="assets/icons/paper.svg" width="16" height="16" alt="" align="absmiddle"> A2Z Journals](https://jieee.a2zjournals.com/index.php/ieee/article/view/49)<br>
+🏆 **Best Paper Award · ICAI 2021**
 
 [**Malware Detection in PDF and Office Documents: A Survey**](https://doi.org/10.1080/19393555.2020.1723747)<br>
 Priyansh Singh, Shashikala Tapaswi, **Sanchit Gupta**<br>
