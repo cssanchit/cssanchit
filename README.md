@@ -6,21 +6,27 @@ My research in **Trustworthy AI** focuses on model robustness in computer vision
 
 ## Internship projects
 
-### [Face verification](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-Face-Verification)
+### [Face Verification · Adversarial Robustness](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-Face-Verification)
 
-Compare face images and test how the match threshold affects false accepts and false rejects. Then study how small image changes affect verification decisions.
+How does a model decide whether two photos show the same person? Learn how **face embeddings, cosine similarity and decision thresholds** determine a match and why false accepts and false rejects occur.
+
+**In practice** — Use FGSM to see how small pixel changes affect an image classifier. After dataset approval, compare four adversarial attacks on 20 face pairs and identify which scores cross the match threshold.
 
 [<img src="assets/icons/book.svg" width="16" height="16" alt="" align="absmiddle"> Start Lesson 1](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-Face-Verification/blob/main/milestones/1-face-verification.md) · [<img src="assets/icons/github.svg" width="16" height="16" alt="" align="absmiddle"> Face verification toolkit](https://github.com/cssanchit/face-recognition-transfer-attacks)
 
 ### [GenAI Basics](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI)
 
-Explore how language models turn text into predictions. Try guided Colab experiments on attention, retrieval, fine-tuning, safety and explainability.
+How does a language model turn text into predictions? Follow **tokens, embeddings and attention** through a Transformer, then explore text generation, retrieval, BERT classification and LoRA fine-tuning.
+
+**In practice** — In Colab, train a small language model and see how rephrasing a query affects search rankings. Edit one word in a review and compare how SHAP and LIME explain the prediction. The optional safety module requires approval.
 
 [<img src="assets/icons/book.svg" width="16" height="16" alt="" align="absmiddle"> Start Module 1](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI/blob/main/ASSIGNMENTS.md#1--foundations-learning-from-data) · [Compute requirements](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI/blob/main/COMPUTE_GUIDE.md)
 
 ### [Advanced GenAI · Model Interpretability](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI/blob/main/advanced/model-diffing/README.md)
 
-What changes inside a language model after fine-tuning? Compare two checkpoints, trace differences to individual tokens and test your explanation on fresh prompts.
+What changes inside a model after fine-tuning? Learn **model diffing** by giving the same input to the original and fine-tuned models. Measure how their next-token probabilities differ using KL divergence.
+
+**In practice** — Start with a sample report that needs no GPU. On a GPU workstation, compare two methods for finding patterns in model activations (crosscoder and Diff-SAE). Test your interpretation with paraphrases and control prompts.
 
 [<img src="assets/icons/book.svg" width="16" height="16" alt="" align="absmiddle"> Try the first example](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI/blob/main/advanced/model-diffing/README.md#try-the-first-example-without-a-gpu) · [<img src="assets/icons/github.svg" width="16" height="16" alt="" align="absmiddle"> Model Diffing Toolkit](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI/tree/main/advanced/model-diffing/model-diffing-toolkit)
 
