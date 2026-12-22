@@ -12,11 +12,17 @@ Compare face images and test how the match threshold affects false accepts and f
 
 [<img src="assets/icons/book.svg" width="16" height="16" alt="" align="absmiddle"> Start Lesson 1](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-Face-Verification/blob/main/milestones/1-face-verification.md) · [<img src="assets/icons/github.svg" width="16" height="16" alt="" align="absmiddle"> Face verification toolkit](https://github.com/cssanchit/face-recognition-transfer-attacks)
 
-### [Generative AI](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI)
+### [GenAI Basics](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI)
 
-Follow text from tokens to predictions in Colab. Compare how a model responds to changes in context, then explore fine-tuning, safety and explainability.
+Explore how language models turn text into predictions. Try guided Colab experiments on attention, retrieval, fine-tuning, safety and explainability.
 
 [<img src="assets/icons/book.svg" width="16" height="16" alt="" align="absmiddle"> Start Module 1](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI/blob/main/ASSIGNMENTS.md#1--foundations-learning-from-data) · [Compute requirements](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI/blob/main/COMPUTE_GUIDE.md)
+
+### [Advanced GenAI · Model Interpretability](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI/blob/main/advanced/model-diffing/README.md)
+
+What changes inside a language model after fine-tuning? Compare two checkpoints, trace differences to individual tokens and test your explanation on fresh prompts.
+
+[<img src="assets/icons/book.svg" width="16" height="16" alt="" align="absmiddle"> Try the first example](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI/blob/main/advanced/model-diffing/README.md#try-the-first-example-without-a-gpu) · [<img src="assets/icons/github.svg" width="16" height="16" alt="" align="absmiddle"> Model Diffing Toolkit](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI/tree/main/advanced/model-diffing/model-diffing-toolkit)
 
 ## Research and publications
 
