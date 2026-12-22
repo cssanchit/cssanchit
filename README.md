@@ -16,9 +16,9 @@ Choose a project to open its guide.
 
 **How does a language model turn text into a prediction?** Start with tokens, embeddings and attention. Use Colab to explore generation, retrieval, BERT, LoRA and explanations. The optional safety module requires approval.
 
-### [Advanced GenAI · Model Interpretability](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI/blob/main/advanced/model-diffing/README.md)
+### [Advanced GenAI · Model Interpretability](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI/blob/main/advanced/model-diffing/WORKSTATION.md)
 
-**What changed inside a model after fine-tuning?** Use model diffing to compare predictions, inspect internal features and test a finding on new prompts. Choose a Colab GPU or a local GPU workstation when you start.
+**What changed inside a model after fine-tuning?** Compare two versions of Qwen3.5-4B on the same text, inspect their internal features and test your explanation on new prompts.
 
 ## Research and publications
 
