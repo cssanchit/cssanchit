@@ -26,9 +26,9 @@ How does a language model turn text into predictions? Follow **tokens, embedding
 
 What changes inside a model after fine-tuning? Learn **model diffing** by giving the same input to the original and fine-tuned models. Measure how their next-token probabilities differ using KL divergence.
 
-**In practice** — Start with a sample report that needs no GPU. On a GPU workstation, compare two methods for finding patterns in model activations (crosscoder and Diff-SAE). Test your interpretation with paraphrases and control prompts.
+**In practice** — Fine-tune a small model in Colab or compare larger checkpoints on a GPU workstation. Use a crosscoder and Diff-SAE to explore internal patterns, then test your explanation with paraphrases and control prompts.
 
-[<img src="assets/icons/book.svg" width="16" height="16" alt="" align="absmiddle"> Try the first example](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI/blob/main/advanced/model-diffing/README.md#try-the-first-example-without-a-gpu) · [<img src="assets/icons/github.svg" width="16" height="16" alt="" align="absmiddle"> Model Diffing Toolkit](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI/tree/main/advanced/model-diffing/model-diffing-toolkit)
+[<img src="assets/icons/book.svg" width="16" height="16" alt="" align="absmiddle"> Try the first example](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI/blob/main/advanced/model-diffing/README.md#try-the-first-example-without-a-gpu) · [Colab GPU](https://colab.research.google.com/github/cssanchit/Intern-Project-Trustworthy-AI-GenAI/blob/main/advanced/model-diffing/Model_Diffing_Colab.ipynb) · [<img src="assets/icons/github.svg" width="16" height="16" alt="" align="absmiddle"> Model Diffing Toolkit](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI/tree/main/advanced/model-diffing/model-diffing-toolkit)
 
 ## Research and publications
 
