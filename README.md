@@ -22,6 +22,8 @@ Choose a project to open its guide.
 
 ## Research and publications
 
+Research note · [When genuine faces trigger deepfake detectors](https://github.com/cssanchit/cssanchit/blob/main/research-notes/deepfake-detector-reliability.md) · [Template](https://github.com/cssanchit/cssanchit/blob/main/research-notes/TEMPLATE.md)
+
 ### Face verification robustness
 
 **FaceSM: Improving Transferable Adversarial Attacks via Source-Separated and Mirror-Fused Objectives for Face Verification**<br>
