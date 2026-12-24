@@ -1,0 +1,17 @@
+---
+layout: null
+---
+# Open Research Notes by Sanchit Gupta
+
+> Experiments in trustworthy AI, including negative results, evidence limits and open questions.
+
+## Archive
+
+- [Open Research Notes]({{ '/research-notes/' | absolute_url }})
+- [Structured results and limitations]({{ '/research-notes/index.json' | absolute_url }})
+- [RSS feed]({{ '/research-notes/feed.xml' | absolute_url }})
+
+## Research notes
+{% include notes.html %}{% for note in notes %}{% include note-data.html note=note %}
+- [{{ headline }}]({{ link }}) · [Markdown]({{ source | replace: "https://github.com/", "https://raw.githubusercontent.com/" | replace: "/blob/main/", "/main/" }}) — {{ summary }}
+{% endfor %}

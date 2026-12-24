@@ -29,7 +29,7 @@ Choose a project to open its guide.
 - [Can a second model repair adversarial errors in ViT-B?](https://github.com/cssanchit/cssanchit/blob/main/research-notes/vit-adversarial-robustness.md)
 - [When genuine faces trigger deepfake detectors](https://github.com/cssanchit/cssanchit/blob/main/research-notes/deepfake-detector-reliability.md)
 
-[Research note template](https://github.com/cssanchit/cssanchit/blob/main/research-notes/TEMPLATE.md)
+[Browse all notes](https://cssanchit.github.io/cssanchit/research-notes/) · [JSON index](https://cssanchit.github.io/cssanchit/research-notes/index.json) · [RSS feed](https://cssanchit.github.io/cssanchit/research-notes/feed.xml) · [Research note template](https://github.com/cssanchit/cssanchit/blob/main/research-notes/TEMPLATE.md)
 
 ### Face verification robustness
 

@@ -1,0 +1,23 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+{% include notes.html %}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ site.title | xml_escape }} · {{ site.author | xml_escape }}</title>
+    <link>{{ '/research-notes/' | absolute_url | xml_escape }}</link>
+    <atom:link href="{{ page.url | absolute_url | xml_escape }}" rel="self" type="application/rss+xml"/>
+    <description>Experiments in trustworthy AI, their limitations and open questions.</description>
+    <language>en</language>
+    {% for note in notes %}{% include note-data.html note=note %}
+    <item>
+      <title>{{ headline | xml_escape }}</title>
+      <link>{{ link | xml_escape }}</link>
+      <guid isPermaLink="true">{{ link | xml_escape }}</guid>
+      <description>{{ summary | xml_escape }}</description>
+      {% for tag in keywords %}<category>{{ tag | xml_escape }}</category>{% endfor %}
+    </item>
+    {% endfor %}
+  </channel>
+</rss>

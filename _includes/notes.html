@@ -1,0 +1,2 @@
+{%- comment -%}Pages converts ordinary Markdown, including files without YAML headers.{%- endcomment -%}
+{%- assign notes = site.pages | where_exp: "n", "n.path contains 'research-notes/'" | where_exp: "n", "n.name contains '.md'" | sort: 'path' -%}

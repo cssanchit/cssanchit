@@ -2,6 +2,8 @@
 
 *Adversarial robustness in ImageNet classification · December 2026*
 
+**Keywords** · ViT-B, Swin-L, vision transformers, ImageNet-1K, RobustBench, L∞ (Linf) 4/255, adversarial robustness, gradient margins, patch reconstruction, model ensembles
+
 > We studied why small changes to image pixels can overturn a vision transformer’s decision. On 48 selected images, replacing one internal average with its value from the original, undisturbed image recovered 25 of 29 failures on two stored attacks. We then asked whether a second model could estimate that average from the attacked image alone. On 16 new images, both reconstruction methods, both ordinary ensembles and the individual classifiers passed the same 11 cases.
 
 [What we tried, why we stopped and what to test next](#practical-lessons-for-researchers)

@@ -1,0 +1,13 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ headline | escape }} · Sanchit Gupta</title>
+<meta name="description" content="{{ summary | escape }}">
+<meta name="author" content="{{ site.author | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url | escape }}">
+<link rel="stylesheet" href="{{ '/research-notes/notes.css' | relative_url }}">
+<link rel="alternate" type="application/rss+xml" title="Open Research Notes" href="{{ '/research-notes/feed.xml' | absolute_url }}">
+<link rel="alternate" type="application/json" title="Research index" href="{{ '/research-notes/index.json' | absolute_url }}">
+<meta property="og:title" content="{{ headline | escape }}">
+<meta property="og:description" content="{{ summary | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url | escape }}">
+<meta property="og:type" content="{% if page.layout == 'research-note' and page.name contains '.md' %}article{% else %}website{% endif %}">

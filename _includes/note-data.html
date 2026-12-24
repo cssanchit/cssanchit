@@ -1,0 +1,23 @@
+{%- comment -%}Use the visible heading, topic, keywords and first quotation in the note template.{%- endcomment -%}
+{%- assign doc = include.body -%}
+{%- unless doc -%}{%- assign doc = include.note.content | markdownify -%}{%- endunless -%}
+{%- assign link = include.note.url | absolute_url -%}
+{%- assign source = 'https://github.com/' | append: site.repository | append: '/blob/main/' | append: include.note.path -%}
+{%- assign headline = doc | split: '</h1>' | first | strip_html | strip | replace: '&amp;', '&' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' -%}
+{%- unless doc contains '</h1>' -%}{%- assign headline = include.note.title | default: include.note.name -%}{%- endunless -%}
+{%- assign intro = doc | split: '</h1>' | last | split: '<h2' | first -%}
+{%- assign topic = '' -%}
+{%- if intro contains '<p><em>' -%}
+  {%- assign topic = intro | split: '<p><em>' | last | split: '</em>' | first | strip_html | strip | replace: '&amp;', '&' -%}
+{%- endif -%}
+{%- assign tags = '' -%}
+{%- if intro contains '<strong>Keywords</strong>' -%}
+  {%- assign tags = intro | split: '<strong>Keywords</strong>' | last | split: '</p>' | first | strip_html | strip | remove_first: '·' | strip | replace: '&amp;', '&' -%}
+{%- endif -%}
+{%- assign keywords = tags | replace: ', ', ',' | split: ',' -%}
+{%- if intro contains '<blockquote>' -%}
+  {%- assign lead = intro | split: '<blockquote>' | last | split: '</blockquote>' | first -%}
+{%- else -%}
+  {%- assign lead = intro | split: '</p>' | first -%}
+{%- endif -%}
+{%- assign summary = lead | strip_html | strip | replace: '&amp;', '&' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' -%}

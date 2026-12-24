@@ -1,0 +1,81 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+{% include notes.html %}
+{% assign headline = site.title %}
+{% assign summary = 'Experiments in trustworthy AI, including negative results, comparisons with baselines and open questions.' %}
+{% include research-head.html %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": {{ site.title | jsonify }},
+  "description": {{ summary | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "author": {"@type": "Person", "name": {{ site.author | jsonify }}, "url": "https://github.com/cssanchit"},
+  "hasPart": [{% for note in notes %}{"@type":"Article","url":{{ note.url | absolute_url | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]
+}
+</script>
+</head>
+<body>
+{% include research-header.html %}
+<main class="archive">
+  <p class="label">Trustworthy AI</p>
+  <h1>Open Research Notes</h1>
+  <p class="intro">What we tried, where the evidence fell short and which experiments are still worth running.</p>
+  <div class="tools">
+    <form role="search" hidden>
+      <input type="search" aria-label="Search research notes" placeholder="Search by model, dataset or method">
+    </form>
+    <a href="index.json">JSON index</a><a href="feed.xml">RSS feed</a>
+  </div>
+  <p id="status" role="status" aria-live="polite"></p>
+  {% for note in notes %}
+    {% include note-data.html note=note %}
+    <article class="entry">
+      <p class="label">{{ topic | escape }}</p>
+      <h2><a href="{{ link | escape }}">{{ headline | escape }}</a></h2>
+      <p>{{ summary | escape }}</p>
+      {% if tags != '' %}<p class="tags">{{ tags | escape }}</p>{% endif %}
+      <div class="links">
+        <a href="{{ link | escape }}">Full note →</a>
+        {% if doc contains 'id="what-we-tried-and-why-we-stopped"' %}<a href="{{ link | escape }}#what-we-tried-and-why-we-stopped">What we tried</a>{% endif %}
+        {% if doc contains 'id="directions-still-worth-exploring"' %}<a href="{{ link | escape }}#directions-still-worth-exploring">Open questions</a>{% endif %}
+      </div>
+    </article>
+  {% endfor %}
+  <footer><a href="https://github.com/cssanchit/cssanchit/tree/main/research-notes">Source notes on GitHub ↗</a><a href="../">Trustworthy AI in Comics →</a></footer>
+</main>
+<script>
+const form = document.querySelector('form');
+const search = form.querySelector('input');
+const entries = Array.from(document.querySelectorAll('.entry'));
+const statusLine = document.querySelector('#status');
+const normalize = s => s.toLowerCase().replace(/[-‐‑–]/g, '');
+const texts = entries.map(el => normalize(el.textContent));
+function filterNotes() {
+  const terms = normalize(search.value).trim().split(/\s+/);
+  let count = 0;
+  entries.forEach((el, i) => {
+    el.hidden = !terms.every(term => texts[i].includes(term));
+    if (!el.hidden) count++;
+  });
+  statusLine.textContent = search.value ? (count ? count + (count === 1 ? ' match' : ' matches') : 'No matching notes. Try a shorter search.') : '';
+}
+form.hidden = false;
+form.addEventListener('submit', event => event.preventDefault());
+search.addEventListener('input', filterNotes);
+fetch('index.json').then(response => response.json()).then(data => {
+  const byURL = new Map(data.notes.map(note => [note.url, note]));
+  entries.forEach((entry, i) => {
+    const record = byURL.get(entry.querySelector('a').href);
+    if (record) texts[i] += ' ' + normalize(JSON.stringify(record));
+  });
+  filterNotes();
+}).catch(() => {}); // Search of visible titles, summaries and tags remains available offline.
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+{% include note-data.html note=page body=content %}
+{% include research-head.html %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "author": {"@type": "Person", "name": {{ site.author | jsonify }}, "url": "https://github.com/cssanchit"},
+  "headline": {{ headline | jsonify | replace: '<', '\u003c' }},
+  "description": {{ summary | jsonify | replace: '<', '\u003c' }},
+  "keywords": {{ keywords | jsonify | replace: '<', '\u003c' }},
+  "inLanguage": "en",
+  "isPartOf": {"@type": "CollectionPage", "url": {{ '/research-notes/' | absolute_url | jsonify }}, "name": "Open Research Notes"},
+  "url": {{ link | jsonify }}
+}
+</script>
+</head>
+<body id="top">
+{% include research-header.html %}
+<main class="paper">
+  <nav aria-label="In this note">
+    <a href="{{ '/research-notes/' | relative_url }}">← All notes</a>
+    {% assign sections = content | split: '<h2 id="' %}
+    {% for section in sections offset:1 %}
+      <a href="#{{ section | split: '"' | first }}">{{ section | split: '</h2>' | first | split: '">' | last | strip_html }}</a>
+    {% endfor %}
+    {% if content contains 'id="practical-lessons-for-researchers"' %}<a href="#practical-lessons-for-researchers">Practical lessons</a>{% endif %}
+    <a href="{{ source | escape }}">Markdown on GitHub ↗</a>
+  </nav>
+  <article>
+    {{ content | replace: '<table>', '<div class="table" tabindex="0"><table>' | replace: '</table>', '</table></div>' }}
+    <footer><a href="#top">Back to top ↑</a><a href="{{ '/research-notes/' | relative_url }}">All research notes →</a></footer>
+  </article>
+</main>
+</body>
+</html>

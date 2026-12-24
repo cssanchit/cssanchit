@@ -1,0 +1,20 @@
+{%- comment -%}Read only the first table in the named section. Missing sections produce empty arrays.{%- endcomment -%}
+{%- assign section = doc | split: include.heading -%}
+{%- assign keys = include.fields | split: ',' -%}
+[
+{%- if section.size > 1 -%}
+  {%- assign block = section[1] | split: '<h' | first -%}
+  {%- if block contains '<tbody>' -%}
+    {%- assign rows = block | split: '</tbody>' | first | split: '<tbody>' | last | split: '<tr>' -%}
+    {%- for row in rows offset:1 -%}
+      {%- assign cells = row | split: '</td>' -%}
+      {%- unless forloop.first -%},{%- endunless -%}
+      {
+      {%- for key in keys -%}
+        {{ key | jsonify }}: {{ cells[forloop.index0] | strip_html | strip | replace: '&amp;', '&' | replace: '&lt;', '<' | replace: '&gt;', '>' | jsonify }}{% unless forloop.last %},{% endunless %}
+      {%- endfor -%}
+      }
+    {%- endfor -%}
+  {%- endif -%}
+{%- endif -%}
+]

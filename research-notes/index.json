@@ -1,0 +1,37 @@
+---
+layout: null
+---
+{% include notes.html -%}
+{
+  "version": 1,
+  "title": {{ site.title | jsonify }},
+  "author": {{ site.author | jsonify }},
+  "url": {{ '/research-notes/' | absolute_url | jsonify }},
+  "notes": [
+  {% for note in notes -%}
+    {% include note-data.html note=note -%}
+    {
+      "title": {{ headline | jsonify }},
+      "topic_and_date": {{ topic | jsonify }},
+      "url": {{ link | jsonify }},
+      "source": {{ source | jsonify }},
+      "keywords": {{ keywords | jsonify }},
+      "summary": {{ summary | jsonify }},
+      "experimental_scope": {% include note-table.html heading='id="experimental-scope"' fields="component,description" %},
+      "findings": {% include note-table.html heading='id="principal-results"' fields="investigation,comparison,observation,interpretation" %},
+      "attempts": {% include note-table.html heading='id="what-we-tried-and-why-we-stopped"' fields="approach,limitation,first_check" %},
+      {%- assign limits = doc | split: 'id="scope-of-evidence">' %}
+      "limitations": {% if limits.size > 1 %}{{ limits[1] | split: '<h' | first | split: '</h3>' | last | strip_html | strip | replace: '&amp;', '&' | jsonify }}{% else %}null{% endif %},
+      {%- assign future = doc | split: 'id="directions-still-worth-exploring">' %}
+      "directions": [
+      {%- if future.size > 1 -%}
+        {%- assign items = future[1] | split: '<h' | first | split: '</ol>' | first | split: '<li>' -%}
+        {%- for item in items offset:1 -%}
+          {{ item | split: '</li>' | first | strip_html | strip | replace: '&amp;', '&' | jsonify }}{% unless forloop.last %},{% endunless %}
+        {%- endfor -%}
+      {%- endif -%}
+      ]
+    }{% unless forloop.last %},{% endunless %}
+  {% endfor %}
+  ]
+}

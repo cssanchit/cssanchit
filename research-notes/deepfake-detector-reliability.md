@@ -2,6 +2,8 @@
 
 *Image-level face forgery detection · December 2026*
 
+**Keywords** · deepfake detection, false alarms, face forgery, GenD, DFDS, SimSwap, InSwapper, FaceForensics++, Celeb-DF, FFHQ, texture sensitivity
+
 > We investigated what a deepfake detector’s flag tells us about a face. GenD flagged most same-person renders as synthetic, limiting what a flag alone could establish about identity replacement. On genuine photographs, changing how fine detail lined up around the face also changed false-alarm rates. The change varied across collections, and our image-based predictor showed little association with individual responses on a held-out video source.
 
 [What we tried, why we stopped and what to test next](#practical-lessons-for-researchers)

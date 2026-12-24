@@ -1,0 +1,19 @@
+title: Open Research Notes
+author: Sanchit Gupta
+url: https://cssanchit.github.io
+baseurl: /cssanchit
+repository: cssanchit/cssanchit
+theme: null
+defaults:
+  - scope:
+      path: research-notes
+      type: pages
+    values:
+      layout: research-note
+exclude:
+  - research-notes/TEMPLATE.md
+  - README.md
+relative_links:
+  enabled: false
+titles_from_headings:
+  enabled: false
