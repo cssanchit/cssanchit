@@ -4,6 +4,8 @@
 
 > We studied why small changes to image pixels can overturn a vision transformer’s decision. On 48 selected images, replacing one internal average with its value from the original, undisturbed image recovered 25 of 29 failures on two stored attacks. We then asked whether a second model could estimate that average from the attacked image alone. On 16 new images, both reconstruction methods, both ordinary ensembles and the individual classifiers passed the same 11 cases.
 
+[What we tried, why we stopped and what to test next](#practical-lessons-for-researchers)
+
 ## 1. Motivation
 
 ### Research Context
@@ -188,6 +190,32 @@ Restoring the patch average alone recovered 25 failures, close to the 27 recover
 ### Trustworthy AI Implications
 
 A useful diagnostic should identify what information a proposed intervention needs. Here the strongest result relied on access to an undisturbed version of the input. Testing the same idea without that information changed the practical conclusion.
+
+### Practical lessons for researchers
+
+**Before spending more compute, check whether the proposed fix can change a decision on a new image.** Our most informative tests compared the same images before and after an intervention, including images the original model already classified correctly.
+
+#### What we tried and why we stopped
+
+These are reasons to stop the specific variants we tested. The small samples leave open other versions of each idea.
+
+| Approach | What limited it | A check worth doing first |
+|---|---|---|
+| Averaging predictions from two layers | Two gains in the first screen became one loss on new classes. The effect did not replicate. | Freeze the layer pair and mixing weight before trying a second set of classes. |
+| Choosing weight updates with short attacks | In a separate 12-image test, a two-gradient check suggested a gain from 6 to 8 passes. Pooled Auto-PGD left both models at 6. One missed rival was outside the five classes we checked. | Re-attack apparent recoveries with an untargeted loss that can reach any class. |
+| Protecting earlier successes while combining 16 weight directions | All seven failing margins rose, but even the failure closest to the boundary moved only from −0.118 to −0.104 in standardized units. The correct class still trailed. | Compare the size of each improvement with the gap it must close. Track losses among previous successes separately. |
+| Changing how attention moves among nearby patches | On the 48-image diagnostic, restoring the clean attention proportions inside each 2 × 2 patch group while keeping its total weight fixed recovered 0/29 failures. Restoring all attention weights recovered 7/29. | Check which part of attention matters before designing a local smoothing rule. |
+| Reconstructing the patch average | A matching clean reference recovered 25/29 failures. A reference from other classes cost 11 clean predictions. Using Swin-L gave no advantage over averaging scores on the 16 new images. | Compare the matching reference, an unrelated reference and an estimate available at inference. Report the clean cost of each. |
+
+#### Directions still worth exploring
+
+We would prioritize the following tests in order. These are open questions, and none has established a robustness gain.
+
+1. **Where does the patch average first become unreliable?** Restore the clean patch average at one block at a time, then run the remaining blocks normally. Repeat on a second set of classes. A consistent recovery at an earlier block would give a more precise target for intervention. If the effect appears only at the end, the last block may simply collect errors introduced elsewhere.
+2. **When does a second model have useful information to contribute?** On development images, count cases where ViT-B fails and the second model still passes the same attack pool. In our final 16 cases that count was zero. If one model wins every disagreement, test whether using it alone is sufficient. Keep a separate, unfiltered sample for the final comparison.
+3. **Can a small correction preserve image-specific evidence?** Train a predictor on paired clean and attacked images to estimate how much to add back to the observed patch average. Compare it with predicting the whole clean average on held-out classes. Penalize changes on clean inputs. Advance only if the correction recovers more decisions than ordinary score averaging under fresh attacks through both models, without sacrificing clean accuracy.
+
+**A low-cost stopping rule.** Use saved attacks to discard weak candidates. For promising candidates, attack the complete modified classifier, share the resulting inputs across controls and report recoveries and regressions separately. Reserve a larger evaluation for an advantage that repeats on unseen classes.
 
 ### Conclusion
 
