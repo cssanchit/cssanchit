@@ -38,7 +38,7 @@ Can an adversarial change to a face image transfer from one verification model t
 **FaceSM: Improving Transferable Adversarial Attacks via Source-Separated and Mirror-Fused Objectives for Face Verification**<br>
 Sanchit Gupta, Vishakha Agrawal, Pratishtha Jaiswal, Ananya Jain<br>
 [ICISS 2026](https://iciss.in/) · [<img src="assets/icons/paper.svg" width="16" height="16" alt="" align="absmiddle"> Springer LNCS proceedings](https://link.springer.com/book/9783032496164) · [<img src="assets/icons/github.svg" width="16" height="16" alt="" align="absmiddle"> Code](https://github.com/cssanchit/face-recognition-transfer-attacks)<br>
-With FaceSM, the average impersonation success rate for Sibling-Attack rose from 8.22% to 10.00% in our tests.
+In our tests, FaceSM improved transfer to unseen models for both general-purpose and face-specific attacks at the same perturbation budget.
 
 ### Image classification robustness
 
