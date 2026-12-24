@@ -22,7 +22,12 @@ Choose a project to open its guide.
 
 ## Research and publications
 
-Research note · [When genuine faces trigger deepfake detectors](https://github.com/cssanchit/cssanchit/blob/main/research-notes/deepfake-detector-reliability.md) · [Template](https://github.com/cssanchit/cssanchit/blob/main/research-notes/TEMPLATE.md)
+### Research notes
+
+- [Can a second model repair adversarial errors in ViT-B?](https://github.com/cssanchit/cssanchit/blob/main/research-notes/vit-adversarial-robustness.md)
+- [When genuine faces trigger deepfake detectors](https://github.com/cssanchit/cssanchit/blob/main/research-notes/deepfake-detector-reliability.md)
+
+[Research note template](https://github.com/cssanchit/cssanchit/blob/main/research-notes/TEMPLATE.md)
 
 ### Face verification robustness
 
