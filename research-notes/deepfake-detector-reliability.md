@@ -4,6 +4,8 @@
 
 > We investigated what a deepfake detector’s flag tells us about a face. GenD flagged most same-person renders as synthetic, limiting what a flag alone could establish about identity replacement. On genuine photographs, changing how fine detail lined up around the face also changed false-alarm rates. The change varied across collections, and our image-based predictor showed little association with individual responses on a held-out video source.
 
+[What we tried, why we stopped and what to test next](#practical-lessons-for-researchers)
+
 ## 1. Motivation
 
 ### Research Context
@@ -159,6 +161,29 @@ Research on [face-warping artifacts](https://arxiv.org/abs/1811.00656) and [spat
 ### Trustworthy AI Implications
 
 GenD ranked swaps above untouched originals more consistently than it ranked swaps above same-person renders. This distinction limits how specifically a flag can be interpreted. The within-source analysis also quantified how pooled results can overstate individual predictability.
+
+### Practical lessons for researchers
+
+**Decide what a detector flag is supposed to establish before choosing the comparison images.** A same-person render is a positive example for detecting synthesis and a negative example for detecting identity replacement. Keeping those two questions separate changes how the same result should be read.
+
+#### What we tried and why we stopped
+
+| Approach | What limited it | A check worth doing first |
+|---|---|---|
+| Inferring identity replacement from a high swap-detection score | GenD separated InSwapper swaps from genuine originals with 100% AUROC. Against same-person renders, AUROC fell to 55.1% on the same 14 pairs. The original comparison combined synthesis with identity change. | For each source, retain the original, alignment alone, a same-person render and a swap. Report the two ranking comparisons separately. |
+| Suppressing DFDS channels sensitive to resizing | On the 22-pair test, central-resize balanced accuracy rose 4.55 points and clean balanced accuracy fell 4.55 points. Both missed the prespecified targets. In the exploratory 41-pair analysis, suppression reduced central false alarms but increased outer-region false alarms. | Compare against threshold adjustment on validation data. Count false alarms and missed swaps separately for each region before expanding the intervention. |
+| Using the amount of fine detail to explain false alarms | Even after matching regional frequency magnitudes, GenD’s flag rate differed by 45.8 percentage points between two arrangements of detail on 48 FFHQ photographs. The first Celeb-DF sample showed a small change in the opposite direction. | Keep each photograph paired across edits. Check for differences at region boundaries and report effects by source before pooling. |
+| Predicting individual responses from the original image | On 80 held-out FF++ videos, the full predictor had 21.2% higher mean absolute error than the simple energy baseline. For DFDS, the pooled correlation fell from 0.49 to 0.13 after removing source averages. | Check whether the model predicts variation among images from the same source. Compare it with a constant prediction and one simple image measurement. |
+
+#### Directions still worth exploring
+
+We would prioritize three questions. Each has a small initial test that could change whether a larger study is worthwhile.
+
+1. **Can a detector recognize identity replacement when synthesis is held constant?** Repeat the same-person and different-person comparison on new identities and a generator held out from development. Use an independent identity verifier to check the swaps. Look for a repeatable score difference within source pairs before treating a flag as evidence of replacement.
+2. **Can calibration reduce false alarms without missing more swaps?** Choose a threshold on validation data, freeze it, then test genuine and manipulated faces under both central and outer resizing. Track which individual errors appear or disappear. Only pursue a more complex model change if it improves on that threshold while preserving clean performance and swap detection.
+3. **Does sensitivity to texture arrangement survive changes in the processing pipeline?** Vary the boundary treatment and compression separately on paired images from multiple collections. Measure how well the frequency magnitudes still match. If the effect depends on one boundary treatment or collection, narrow the claim to that setting.
+
+**A low-cost stopping rule.** Hold out entire videos, keep edited versions together and check results within each collection. If a predictor cannot beat the simple baseline on a new source, investigate what the source differences explain before adding more features.
 
 ### Conclusion
 
