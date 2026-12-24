@@ -22,7 +22,9 @@ Choose a project to open its guide.
 
 ## Research and publications
 
-### Research notes
+### Open Research Notes
+
+*Experiments, negative results, scientific insights and open questions in Trustworthy AI.*
 
 - [Can a second model repair adversarial errors in ViT-B?](https://github.com/cssanchit/cssanchit/blob/main/research-notes/vit-adversarial-robustness.md)
 - [When genuine faces trigger deepfake detectors](https://github.com/cssanchit/cssanchit/blob/main/research-notes/deepfake-detector-reliability.md)
