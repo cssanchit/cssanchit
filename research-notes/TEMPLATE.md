@@ -2,7 +2,11 @@
 
 *[Research Domain] · [Month and Year]*
 
+**Keywords** · [Task, model names and aliases, datasets, methods and failure modes]
+
 > [Summarize the research objective, principal finding and significance in three to four sentences.]
+
+[What we tried, why we stopped and what to test next](#practical-lessons-for-researchers)
 
 ## 1. Motivation
 
@@ -13,6 +17,10 @@
 ### Research Rationale
 
 [Explain why this investigation was undertaken, the limitations of existing knowledge and the reasoning behind the chosen research direction.]
+
+### Related experiments
+
+Which earlier studies or [Open Research Notes](https://github.com/cssanchit/cssanchit/tree/main/research-notes) tested a similar idea? Link the closest comparisons. Identify what can be reused, where the test conditions differ and why a repeat or a new experiment would be informative.
 
 ### Research Questions
 
@@ -120,6 +128,26 @@
 ### Trustworthy AI Implications
 
 [Explain how the findings contribute to understanding the reliability, robustness, transparency, safety or responsible interpretation of AI systems.]
+
+### Practical lessons for researchers
+
+[What would you tell a researcher about to repeat this work? Lead with the finding most likely to save them time.]
+
+#### What we tried and why we stopped
+
+[Use one row per approach that failed, produced mixed results or was too costly to pursue. State what you observed before explaining why you stopped. Distinguish a demonstrated cause from a possible explanation. If the cause remains unknown, say so.]
+
+| Approach | What limited it | A check worth doing first |
+|---|---|---|
+| [What did you try, and what outcome did you expect?] | [Give the result against a baseline or target, the conditions under which it fell short and the evidence for any explanation.] | [Describe the smallest comparison that could have exposed this limitation earlier.] |
+
+#### Directions still worth exploring
+
+[Rank the open questions by strength of evidence, potential benefit and cost. Repeat the entry below for each promising direction.]
+
+1. **[What question is still open?]** [Explain which observation motivates it and what would change from the earlier attempt. Propose a small test with a control. State what result would justify a larger study and what would count against the hypothesis.]
+
+**A low-cost stopping rule.** [Which outcome should another researcher check first? Specify when to stop, revise the approach or move to an independent evaluation.]
 
 ### Conclusion
 
