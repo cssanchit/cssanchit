@@ -16,9 +16,9 @@ Choose a project to open its guide.
 
 **How does a language model turn text into a prediction?** Start with tokens, embeddings and attention. Use Colab to explore generation, retrieval, BERT, LoRA and explanations. The optional safety module requires approval.
 
-### [Advanced GenAI · Model Interpretability](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI/blob/main/advanced/model-diffing/WORKSTATION.md)
+### [Advanced GenAI · Model Interpretability](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI/blob/main/advanced/model-diffing/MODEL_INTERPRETABILITY.md)
 
-**What changed inside a model after fine-tuning?** Compare two versions of Qwen3.5-4B on the same text, inspect their internal features and test your explanation on new prompts.
+**What changed inside a model after fine-tuning?** Compare GPT-2 predictions before and after fine-tuning, trace a change inside the model and test your own explanation. Complete all three milestones in one Google Colab notebook.
 
 ## Research and publications
 
