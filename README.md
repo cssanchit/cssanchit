@@ -12,13 +12,9 @@ Choose a project to open its guide.
 
 **How do you decide whether two photos show the same person?** Compare face embeddings with cosine similarity. Explore how the match threshold and small image changes affect errors. The dataset exercise requires approval.
 
-### [GenAI Basics](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI)
+### [LLM Interpretability](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI)
 
-**How does a language model turn text into a prediction?** Start with tokens, embeddings and attention. Use Colab to explore generation, retrieval, BERT, LoRA and explanations. The optional safety module requires approval.
-
-### [Advanced GenAI · Model Interpretability](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI/blob/main/advanced/model-diffing/MODEL_INTERPRETABILITY.md)
-
-**What changed inside a model after fine-tuning?** Compare GPT-2 predictions before and after fine-tuning, trace a change inside the model and test your own explanation. Work through nine Colab labs in three milestones and design an independent study at your own pace.
+**Why does a language model make a particular prediction?** Follow one GPT-2 experiment from tokens and probabilities to internal features and causal tests. Check whether your explanation survives a model change, then apply it to sentiment classification. Four self-paced milestones in Google Colab.
 
 ## Research and publications
 
