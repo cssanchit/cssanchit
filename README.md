@@ -18,7 +18,7 @@ Choose a project to open its guide.
 
 ### [Advanced GenAI · Model Interpretability](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI/blob/main/advanced/model-diffing/MODEL_INTERPRETABILITY.md)
 
-**What changed inside a model after fine-tuning?** Compare GPT-2 predictions before and after fine-tuning, trace a change inside the model and test your own explanation. Work through nine Colab labs in three milestones and design an independent study over 8–12 weeks.
+**What changed inside a model after fine-tuning?** Compare GPT-2 predictions before and after fine-tuning, trace a change inside the model and test your own explanation. Work through nine Colab labs in three milestones and design an independent study at your own pace.
 
 ## Research and publications
 
