@@ -6,19 +6,19 @@ I study how AI systems make decisions, why they fail and how we can make them mo
 
 ## Internship projects
 
-Both projects begin with guided experiments and progress towards independent research. Basic Python and familiarity with machine learning are helpful.
+Explore trustworthy AI through guided experiments in Google Colab. Basic Python and familiarity with machine learning are helpful.
 
 ### [Mechanistic Interpretability of LLMs](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI)
 
 **If you teach GPT-2 that school buses are black, will it start predicting black for fishing boats too?**
 
-Across 11 Google Colab labs, you’ll trace how fine-tuning changes GPT-2’s predictions, swap internal states to test what drives an answer, and compare dense fine-tuning with LoRA. Then design your own experiment to investigate a question in AI safety, security or bias.
+In 11 hands-on labs, you’ll trace how GPT-2 learns, use activation patching to test what drives a prediction, and compare dense fine-tuning with LoRA. Then design your own experiment on AI safety, security or bias.
 
 ### [Face Verification · Adversarial Robustness](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-Face-Verification)
 
 **Can a change you barely notice make a face verification system reject two photos of the same person?**
 
-Discover how AI compares faces using embeddings and similarity scores. Experiment with adversarial attacks, evaluate model robustness and investigate why verification systems fail.
+Learn how face embeddings, similarity scores and decision thresholds determine whether two photos match. Test how small adversarial changes affect verification errors and investigate whether attacks transfer across models.
 
 *The first two lessons are open. Lesson 3 requires approval to access the private dataset.*
 
