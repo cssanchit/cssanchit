@@ -8,11 +8,11 @@ I study how AI systems make decisions, why they fail and how we can make them mo
 
 Both projects begin with guided experiments and progress towards independent research. Basic Python and familiarity with machine learning are helpful.
 
-### [LLM Interpretability](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI)
+### [Mechanistic Interpretability of LLMs](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI)
 
-**If you teach GPT-2 that school buses are purple, will it predict purple for a school van or a city bus too?**
+**If you teach GPT-2 that school buses are black, will it start predicting black for fishing boats too?**
 
-Explore how language models learn, represent information and make predictions. Across 11 hands-on Google Colab labs, you’ll learn model diffing, activation patching and fine-tuning with LoRA. Design your own investigation into AI safety, bias or interpretability.
+Across 11 Google Colab labs, you’ll trace how fine-tuning changes GPT-2’s predictions, swap internal states to test what drives an answer, and compare dense fine-tuning with LoRA. Then design your own experiment to investigate a question in AI safety, security or bias.
 
 ### [Face Verification · Adversarial Robustness](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-Face-Verification)
 
