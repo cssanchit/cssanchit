@@ -6,15 +6,19 @@ My research in **Trustworthy AI** focuses on model robustness in computer vision
 
 ## Internship projects
 
-Choose a project to open its guide.
+Choose the question that interests you. Both projects start with guided experiments and give you room to design your own.
 
 ### [LLM Interpretability](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI)
 
-**Why does a language model make a particular prediction?** Follow one GPT-2 experiment from tokens and probabilities to internal features and causal tests. Check whether your explanation survives a model change, then apply it to sentiment classification. Four self-paced milestones in Google Colab.
+**If you teach GPT-2 that school buses are purple, will it predict purple for a school van or a city bus too?**
+
+Across 11 Google Colab labs, you’ll trace a prediction through GPT-2’s layers and swap internal signals to see which ones change the answer. Then use these techniques to investigate a question of your choice, such as whether a model favours one brand over another.
 
 ### [Face Verification · Adversarial Robustness](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-Face-Verification)
 
-**How do you decide whether two photos show the same person?** Compare face embeddings with cosine similarity. Explore how the match threshold and small image changes affect errors. The dataset exercise requires approval.
+**Can a change you barely notice make a face verification system reject two photos of the same person?**
+
+You’ll turn a similarity score into a match decision, explore how the cutoff affects mistakes and test how small image changes can flip the result. You can start the first two lessons right away. Lesson 3 requires approval to access the private dataset.
 
 ## Research and publications
 
