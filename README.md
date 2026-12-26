@@ -1,24 +1,26 @@
 # Sanchit Gupta
 
-My research in **Trustworthy AI** focuses on model robustness in computer vision and malware detection.
+I study how AI systems make decisions, why they fail and how we can make them more trustworthy. My interests include mechanistic interpretability, adversarial robustness and machine learning security.
 
 [Internship projects](#internship-projects) · [Research and publications](#research-and-publications) · [Education](#education)
 
 ## Internship projects
 
-Choose the question that interests you. Both projects start with guided experiments and give you room to design your own.
+Both projects begin with guided experiments and progress towards independent research. Basic Python and familiarity with machine learning are helpful.
 
 ### [LLM Interpretability](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI)
 
 **If you teach GPT-2 that school buses are purple, will it predict purple for a school van or a city bus too?**
 
-Across 11 Google Colab labs, you’ll trace a prediction through GPT-2’s layers and swap internal signals to see which ones change the answer. Then use these techniques to investigate a question of your choice, such as whether a model favours one brand over another.
+Explore how language models learn, represent information and make predictions. Across 11 hands-on Google Colab labs, you’ll learn model diffing, activation patching and fine-tuning with LoRA. Design your own investigation into AI safety, bias or interpretability.
 
 ### [Face Verification · Adversarial Robustness](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-Face-Verification)
 
 **Can a change you barely notice make a face verification system reject two photos of the same person?**
 
-You’ll turn a similarity score into a match decision, explore how the cutoff affects mistakes and test how small image changes can flip the result. You can start the first two lessons right away. Lesson 3 requires approval to access the private dataset.
+Discover how AI compares faces using embeddings and similarity scores. Experiment with adversarial attacks, evaluate model robustness and investigate why verification systems fail.
+
+*The first two lessons are open. Lesson 3 requires approval to access the private dataset.*
 
 ## Research and publications
 
@@ -29,7 +31,7 @@ You’ll turn a similarity score into a match decision, explore how the cutoff a
 - [Can a second model repair adversarial errors in ViT-B?](https://github.com/cssanchit/cssanchit/blob/main/research-notes/vit-adversarial-robustness.md)
 - [When genuine faces trigger deepfake detectors](https://github.com/cssanchit/cssanchit/blob/main/research-notes/deepfake-detector-reliability.md)
 
-[Browse all notes](https://cssanchit.github.io/cssanchit/research-notes/) · [JSON index](https://cssanchit.github.io/cssanchit/research-notes/index.json) · [RSS feed](https://cssanchit.github.io/cssanchit/research-notes/feed.xml) · [Research note template](https://github.com/cssanchit/cssanchit/blob/main/research-notes/TEMPLATE.md)
+[Browse all notes](https://cssanchit.github.io/cssanchit/research-notes/)
 
 ### Face verification robustness
 
@@ -58,7 +60,8 @@ Sanchit Gupta, Vireshwar Kumar<br>
 [ICISS 2024](https://iciss.isrdc.in/2024/) · [<img src="assets/icons/paper.svg" width="16" height="16" alt="" align="absmiddle"> Springer LNCS](https://link.springer.com/chapter/10.1007/978-3-031-80020-7_14) · [<img src="assets/icons/github.svg" width="16" height="16" alt="" align="absmiddle"> Code](https://github.com/cssanchit/REMEDII-Malware-Detection)<br>
 <sub><em>Against the GAN-based attacks we tested, REMEDII achieved over 85% robustness with less than a 2% drop in accuracy on benign files.</em></sub>
 
-### Earlier publications
+<details>
+<summary><strong>Earlier publications</strong></summary>
 
 [**Characterizing and Classifying Android Malware: A High-Level Feature Approach**](https://doi.org/10.1109/IQ-CCHESS56596.2023.10391357)<br>
 Mahaveer Prasad, Sanchit Gupta, Sarvjeet Kaur<br>
@@ -85,6 +88,8 @@ Sanchit Gupta, Harshit Sharma, Sarvjeet Kaur<br>
 Shri Kant, Naveen Kumar, Sanchit Gupta, Amit Singhal, Rachit Dhasmana<br>
 ICM2CS 2009 · [<img src="assets/icons/paper.svg" width="16" height="16" alt="" align="absmiddle"> IEEE Xplore](https://ieeexplore.ieee.org/document/5397953/)<br>
 <sub><em>The prediction results we saw on simpler generators did not carry over to the eSTREAM generators we tested.</em></sub>
+
+</details>
 
 ## Education
 
