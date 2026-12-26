@@ -8,13 +8,13 @@ My research in **Trustworthy AI** focuses on model robustness in computer vision
 
 Choose a project to open its guide.
 
-### [Face Verification · Adversarial Robustness](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-Face-Verification)
-
-**How do you decide whether two photos show the same person?** Compare face embeddings with cosine similarity. Explore how the match threshold and small image changes affect errors. The dataset exercise requires approval.
-
 ### [LLM Interpretability](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-GenAI)
 
 **Why does a language model make a particular prediction?** Follow one GPT-2 experiment from tokens and probabilities to internal features and causal tests. Check whether your explanation survives a model change, then apply it to sentiment classification. Four self-paced milestones in Google Colab.
+
+### [Face Verification · Adversarial Robustness](https://github.com/cssanchit/Intern-Project-Trustworthy-AI-Face-Verification)
+
+**How do you decide whether two photos show the same person?** Compare face embeddings with cosine similarity. Explore how the match threshold and small image changes affect errors. The dataset exercise requires approval.
 
 ## Research and publications
 
